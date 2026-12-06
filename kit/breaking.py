@@ -41,6 +41,13 @@ for n in c.get('news', []):
 
 out.sort(key=lambda x: x['at'], reverse=True)
 doc = {'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'items': out[:3]}
+try:
+    prev = json.load(open(ROOT + '/breaking.json', encoding='utf-8'))
+except Exception:
+    prev = None
+if prev is not None and prev.get('items') == doc['items']:
+    print('breaking.json: unchanged (%d item(s)), timestamp kept' % len(doc['items']))
+    sys.exit(0)
 open(ROOT + '/breaking.json', 'w', encoding='utf-8').write(
     json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
 print('breaking.json: %d item(s)' % len(doc['items']))

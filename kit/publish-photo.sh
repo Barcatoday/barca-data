@@ -4,6 +4,7 @@
 # Then add the photo to content.json "photos" with src = that absolute URL (+ alt, pos, who, author, license, page = Commons file page) and run apply/publish as usual.
 # Only Wikimedia Commons images with a free licence and a verified single subject.
 set -e; F=$1; T=$2; N=$3; R=Barcatoday/barca-data
+python3 "$(dirname "$0")/pages-wait.py" "$T" 65 || true
 python3 - "$F" "$T" "$N" "$R" <<'PY'
 import sys,json,base64,urllib.request
 f,t,n,r=sys.argv[1:5]; tok=open(t).read().strip(); raw=open(f,'rb').read()
