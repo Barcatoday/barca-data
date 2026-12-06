@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:25:08Z",
+ "updated": "2026-12-06T14:24:45Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-e368eb9d",
+   "team": "real",
+   "title": "مبابي يبدأ بديلًا لأول مرة هذا الموسم بسبب مضايقات في ساقه اليسرى",
+   "summary": "استيقظ كيليان مبابي صباح الأحد بمضايقات بسيطة في ساقه اليسرى، ففضّل الجهاز الفني لريال مدريد عدم المخاطرة به في مواجهة أتلتيك بلباو، ليجلس على مقاعد البدلاء لأول مرة هذا الموسم، بحسب ماركا.",
+   "at": "2026-12-06T14:15:30.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+   "comp": "الليجا"
+  },
   {
    "id": "real-848ed1a1",
    "team": "real",
