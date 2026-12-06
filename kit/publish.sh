@@ -23,6 +23,8 @@ set -e
 D=$1; T=$2; R=Barcatoday/barca-data
 python3 "$D/kit/sync-data.py" "$D"
 python3 "$D/kit/breaking.py" "$D"
+# بوابة تحريرية: خبر يقرر غيابًا أو توفرًا دون بيان النادي أو تقرير الحصة لا يُنشر (kit/editorial-rules.md)
+python3 "$D/kit/editorial-check.py" "$D"
 node "$D/tools/build-static.mjs"
 n=1
 while [ "$n" -le 3 ]; do
@@ -36,7 +38,8 @@ H = {'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json',
      'User-Agent': 'barca-app', 'Content-Type': 'application/json'}
 API = 'https://api.github.com/repos/' + r
 SITE = 'https://barcatoday.github.io/barca-data/'
-TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh']
+TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh',
+           'kit/editorial-check.py', 'kit/editorial-rules.md']
 
 
 def call(path, body=None, method='GET'):
