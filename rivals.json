@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:49:51Z",
+ "updated": "2026-12-06T22:31:13Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-dd1e21a5",
+   "team": "atletico",
+   "title": "بيتيس يهزم أتلتيكو 6-5 في مباراة من أحد عشر هدفًا وعبده يحسمها في الدقيقة 99",
+   "summary": "خسر أتلتيكو مدريد على ملعب ميتروبوليتانو أمام ريال بيتيس 6-5 في الجولة 15 من الليجا، في مباراة سُجل فيها أحد عشر هدفًا. سجل لأتلتيكو بويبيل وجوليانو (30) وأليكس باينا (63) وجوناثان ديفيد (66) وغرامالدو من ركلة جزاء (80)، وسجل لبيتيس إيسكو (38) وعبده (45 و99) وتشوتشو هيرنانديز (50) وديوسا (54) وتروي باروت (85). وبهذه النتيجة يبتعد أتلتيكو أحد عشر نقطة عن برشلونة المتصدر.",
+   "at": "2026-12-06T22:04:00.000Z",
+   "source": "Cadena SER",
+   "href": "https://cadenaser.com/nacional/2026/12/06/atletico-de-madrid-5-6-real-betis-resumen-resultado-y-goles-del-partido-de-la-jornada-15-de-laliga-cadena-ser/",
+   "comp": "الليجا"
+  },
   {
    "id": "real-73bab631",
    "team": "real",
@@ -239,15 +249,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259434/riquelme-vuelve-metropolitano-media-europa-pendiente.html",
    "comp": "الليجا"
-  },
-  {
-   "id": "atletico-09c7c3b3",
-   "team": "atletico",
-   "title": "أتلتيكو أمام معضلة أديمولا لوكمان قبل الميركاتو الشتوي",
-   "summary": "سيكون مستقبل أديمولا لوكمان أحد الملفات التي تكسب وزنًا في أجندة أتلتيكو مدريد في الأسابيع القليلة قبل فتح سوق الانتقالات الشتوية.",
-   "at": "2026-12-05T09:05:56.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259425/atletico-serio-dilema-ademola-lookman.html"
   }
  ]
 }
