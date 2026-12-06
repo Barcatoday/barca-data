@@ -88,7 +88,7 @@ const head = (o) => `<!doctype html>
 <meta property="og:description" content="${esc(o.desc)}">
 <meta property="og:url" content="${esc(o.canonical)}">
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
+<script>if(!/(^|[?&])src=app(&|$)/.test(location.search)){var a=document.createElement('script');a.async=true;a.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}';a.crossOrigin='anonymous';document.head.appendChild(a)}</script>
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<link rel="stylesheet" href="${o.css}">
 </head>
 <body>
@@ -201,7 +201,7 @@ if (fs.readFileSync(idxPath, 'utf8') !== idx) { fs.writeFileSync(idxPath, idx); 
 
 // ads.js: publisher id only, ads stay off
 let ads = read('ads.js');
-ads = ads.replace(/^window\.ADS=\{.*\};$/m, "window.ADS={enabled:false,client:'" + ADS + "',slots:{news:'',article:''}};");
+ads = ads.replace(/^window\.ADS=\{[^\n]*$/m, "window.ADS={enabled:false,client:'" + ADS + "',slots:{news:'',article:''},app:/(^|[?&])src=app(&|$)/.test(location.search)};if(window.ADS.app)window.ADS.enabled=false;");
 write('ads.js', ads);
 
 write('static.css', CSS.trim() + '\n');
