@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:24:45Z",
+ "updated": "2026-12-06T15:16:26Z",
  "teams": [
   {
    "id": "real",
@@ -21,6 +21,16 @@
    "at": "2026-12-06T14:15:30.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+   "comp": "الليجا"
+  },
+  {
+   "id": "atletico-c73e8660",
+   "team": "atletico",
+   "title": "كوتي روميرو يعود إلى قائمة أتلتيكو أمام بيتيس وبويبيل يخرج من الإيقاف",
+   "summary": "أعلن دييغو سيميوني قائمة أتلتيكو مدريد لمواجهة ريال بيتيس مساء الأحد في الميتروبوليتانو، وفيها عودة المدافع الأرجنتيني كوتي روميرو بعد غيابه عن تسع مباريات بسبب إصابة عضلية انتكس فيها، وعودة مارك بويبيل بعد انتهاء إيقافه، بينما يستمر غياب لوكمان وسورلوث، بحسب Mundo Deportivo.",
+   "at": "2026-12-06T12:15:28.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004259767/convocatoria-atletico-recibir-betis.html",
    "comp": "الليجا"
   },
   {
@@ -215,16 +225,6 @@
    "at": "2026-12-04T22:48:55.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html"
-  },
-  {
-   "id": "atletico-07619697",
-   "team": "atletico",
-   "title": "رئيس أروسا يؤكد أن مباراة أتلتيكو في كأس الملك ستُقام في ألومبا",
-   "summary": "وصف مانويل أباولو، رئيس نادي أروسا وعشيق ريال مدريد، قرعة مواجهة أتلتيكو مدريد في دور الـ32 بكأس الملك بأنها \"الجائزة الثانية\" في يانصيب عيد الميلاد الخاص بناديه، وأكد أن المباراة ستُقام في ملعب ألومبا بفياغارثيا دي أروسا.",
-   "at": "2026-12-04T21:14:56.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261204/1004259326/madridista-presidente-arosa-confirma-partido-jugara-lomba.html",
-   "comp": "كأس الملك"
   },
   {
    "id": "real-22d4a660",
