@@ -39,19 +39,19 @@ const bodyParas = (n) => (Array.isArray(n.body) ? n.body : String(n.body || '').
 const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n) > 40 ? s.lastIndexOf(' ', n) : n) + '…'; };
 
 const CSS = `
-:root{--ink:#12161f;--mut:#5b6472;--line:#e4e1da;--paper:#fbfaf8;--garnet:#A50044;--blue:#004D98}
+:root{--ink:#f3f6fb;--body:#cfd7e4;--mut:#8d9bb2;--line:#1c2638;--paper:#070a12;--card:#101725;--garnet:#A50044;--blue:#004D98;--gold:#e8b64a}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 "Segoe UI",Tahoma,system-ui,sans-serif}
-a{color:var(--garnet);text-decoration:none}
+body{margin:0;background:var(--paper);color:var(--body);font:16px/1.9 PlexAr,"Segoe UI",Tahoma,system-ui,sans-serif}
+a{color:var(--gold);text-decoration:none}
 a:hover{text-decoration:underline}
-.sh{border-bottom:1px solid var(--line);background:#fff}
+.sh{border-bottom:1px solid var(--line);background:#0a1120}
 .sh .w{max-width:820px;margin:0 auto;padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.sh b{font-size:19px}
+.sh b{font-size:19px;color:#fff}
 .sh nav a{font-size:13.5px;color:var(--mut);margin-inline-start:12px}
 main{max-width:820px;margin:0 auto;padding:22px 18px 40px}
-h1{font-size:27px;line-height:1.5;margin:10px 0 12px}
+h1{font-size:27px;line-height:1.5;margin:10px 0 12px;color:#fff}
 .meta{color:var(--mut);font-size:13px;margin:0 0 16px}
-.meta span+span::before{content:" · ";color:#b9b3a8}
+.meta span+span::before{content:" · ";color:#3d4a63}
 figure{margin:0 0 18px}
 figure img{width:100%;height:auto;border-radius:10px;display:block}
 figcaption{font-size:11.5px;color:var(--mut);margin-top:6px}
@@ -65,11 +65,11 @@ aside h2{font-size:15px;margin:0 0 10px}
 aside ul{list-style:none;padding:0;margin:0}
 aside li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 aside li:last-child{border:0}
-footer{border-top:1px solid var(--line);background:#fff;color:var(--mut);font-size:12.5px}
+footer{border-top:1px solid var(--line);background:#0a1120;color:var(--mut);font-size:12.5px}
 footer .w{max-width:820px;margin:0 auto;padding:16px 18px}
 .grid{list-style:none;padding:0;margin:0}
 .grid li{padding:14px 0;border-bottom:1px solid var(--line)}
-.grid b{display:block;font-size:16.5px;line-height:1.6}
+.grid b{display:block;font-size:16.5px;line-height:1.6;color:var(--ink)}
 .grid small{color:var(--mut);font-size:12.5px}
 .pg{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;font-size:14px}
 `;
@@ -116,7 +116,7 @@ function articlePage(n, latest) {
   const meta = [fmtDate(n.at), n.category, n.source && `<a href="${esc(n.href || '#')}" target="_blank" rel="noopener">${esc(n.source)}</a>`].filter(Boolean);
   const html = head({ title: n.title + ' | ' + SITE, desc: cut(n.summary || paras[0] || n.title, 155), canonical: canon, image: p ? BASE + p.src : '', css: '../static.css', home: '../index.html', newsHome: 'index.html', appHome: '../#/news', jsonld: ld })
     + `<article>\n<h1>${esc(n.title)}</h1>\n<p class="meta"><span>${esc(meta[0] || '')}</span>${meta[1] ? `<span>${esc(meta[1])}</span>` : ''}${meta[2] ? `<span>${meta[2]}</span>` : ''}</p>\n`
-    + (p ? `<figure><img src="../${esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${p.author ? `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>` : ''}</figure>\n` : '')
+    + (p ? `<figure><img src="${/^https?:\/\//.test(p.src) ? esc(p.src) : '../' + esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${p.author ? `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>` : ''}</figure>\n` : '')
     + paras.map((x) => `<p>${esc(x)}</p>`).join('\n') + '\n'
     + ((n.context && n.context.length) ? `<aside class="key"><b>سياق وأرقام</b><ul>${n.context.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></aside>\n` : '')
     + `<p class="src">المصدر: <bdi>${esc(n.source || '')}</bdi> · الصياغة لنا${n.href ? ` — <a href="${esc(n.href)}" target="_blank" rel="noopener">الخبر الأصلي لدى المصدر ↗</a>` : ''}</p>\n`
