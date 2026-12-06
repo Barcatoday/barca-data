@@ -18,6 +18,75 @@
  ],
  "news": [
   {
+   "id": 126,
+   "category": "مباريات",
+   "title": "رافينيا يدخل نادي المئة هدف مع برشلونة بثنائيته أمام سيلتا فيغو",
+   "date": "الأحد 6 ديسمبر",
+   "at": "2026-12-06T05:10:00Z",
+   "summary": "وصل رافينيا إلى هدفه رقم 100 مع برشلونة بهدفيه في مرمى سيلتا فيغو، في 196 مباراة رسمية، وهو الهداف الأول في الليجا هذا الموسم بـ21 هدفًا.",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259653/100-goles-raphinha-barca-doblete.html",
+   "photo": "raphinha8",
+   "body": [
+    "وصل رافينيا إلى هدفه رقم 100 بقميص برشلونة بعد ثنائيته في مرمى سيلتا فيغو مساء السبت في الجولة 15 من الليجا.",
+    "وتوزعت الأهداف المئة على 65 هدفًا في الليجا، و23 في دوري أبطال أوروبا، وهدف واحد في الدوري الأوروبي، و5 في كأس الملك، و6 في كأس السوبر الإسباني، في 196 مباراة رسمية بمعدل 0.51 هدف في المباراة.",
+    "ودخل رافينيا بديلًا في الشوط الثاني، وسجل الهدف الثالث بتمريرة فيرمين لوبيز، والرابع بتمريرة كريم أديمي.",
+    "وهو الهداف الأول في الليجا هذا الموسم بـ21 هدفًا بفارق سبعة أهداف عن كيليان مبابي، وله 25 هدفًا في كل المسابقات.",
+    "وأصبح واحدًا من 23 لاعبًا فقط في تاريخ النادي وصلوا إلى 100 هدف، وأمامه في قائمة الهدافين إيفاريستو دي ماسيدو ونيمار بـ105 أهداف لكل منهما، ورايفالدو بـ130.",
+    "وأشاد هانسي فليك به بعد المباراة ووصفه بالمذهل، بحسب ESPN."
+   ],
+   "title_en": "Raphinha joins Barcelona's 100-goal club with his double against Celta Vigo",
+   "summary_en": "Raphinha reached his 100th Barcelona goal with his two strikes against Celta Vigo, in 196 competitive matches, and he leads La Liga scoring this season with 21.",
+   "body_en": [
+    "Raphinha reached his 100th goal for Barcelona with his double against Celta Vigo on Saturday night in La Liga round 15.",
+    "The hundred break down as 65 in La Liga, 23 in the Champions League, one in the Europa League, five in the Copa del Rey and six in the Spanish Super Cup, across 196 competitive matches at 0.51 goals per game.",
+    "Raphinha came on as a substitute in the second half and scored the third goal from a Fermín López pass and the fourth from a Karim Adeyemi pass.",
+    "He leads La Liga scoring this season with 21 goals, seven clear of Kylian Mbappé, and has 25 in all competitions.",
+    "He is one of only 23 players in the club's history to reach 100 goals, with Evaristo de Macedo and Neymar next on 105 each and Rivaldo on 130.",
+    "Hansi Flick praised him after the match and called him amazing, according to ESPN."
+   ],
+   "title_fr": "Raphinha entre dans le club des 100 buts du Barça avec son doublé face au Celta Vigo",
+   "summary_fr": "Raphinha a atteint son 100e but sous le maillot du Barça grâce à son doublé face au Celta Vigo, en 196 matches officiels, et il mène le classement des buteurs de Liga cette saison avec 21 buts.",
+   "body_fr": [
+    "Raphinha a atteint son 100e but avec le Barça grâce à son doublé face au Celta Vigo samedi soir lors de la 15e journée de Liga.",
+    "Ces cent buts se répartissent en 65 en Liga, 23 en Ligue des champions, un en Ligue Europa, cinq en Coupe du Roi et six en Supercoupe d'Espagne, en 196 matches officiels, soit 0,51 but par match.",
+    "Raphinha est entré en jeu en seconde période et a marqué le troisième but sur une passe de Fermín López, puis le quatrième sur une passe de Karim Adeyemi.",
+    "Il mène le classement des buteurs de Liga cette saison avec 21 buts, sept de plus que Kylian Mbappé, et compte 25 buts toutes compétitions confondues.",
+    "Il fait partie des 23 seuls joueurs de l'histoire du club à avoir atteint 100 buts, avec Evaristo de Macedo et Neymar à 105 et Rivaldo à 130 devant lui.",
+    "Hansi Flick l'a salué après le match et l'a qualifié d'extraordinaire, selon ESPN."
+   ],
+   "title_arz": "رافينيا دخل نادي المية هدف مع برشلونة بثنائيته قدام سيلتا فيغو",
+   "summary_arz": "رافينيا وصل لهدفه رقم 100 مع برشلونة بهدفيه في مرمى سيلتا فيغو، في 196 ماتش رسمي، وهو هداف الليجا الموسم ده بـ21 هدف.",
+   "body_arz": [
+    "رافينيا وصل لهدفه رقم 100 بقميص برشلونة بعد ثنائيته في مرمى سيلتا فيغو السبت في الجولة 15 من الليجا.",
+    "المية هدف اتوزعوا على 65 في الليجا، و23 في دوري الأبطال، وهدف واحد في الدوري الأوروبي، و5 في كأس الملك، و6 في السوبر الإسباني، في 196 ماتش رسمي بمعدل 0.51 هدف في الماتش.",
+    "ورافينيا دخل بدل في الشوط التاني، وسجل الهدف التالت بباس فيرمين لوبيز، والرابع بباس كريم أديمي.",
+    "وهو هداف الليجا الموسم ده بـ21 هدف بفارق سبعة أهداف عن كيليان مبابي، وعنده 25 هدف في كل المسابقات.",
+    "وبقى واحد من 23 لاعب بس في تاريخ النادي وصلوا لـ100 هدف، وقدامه في القايمة إيفاريستو دي ماسيدو ونيمار بـ105 أهداف ورايفالدو بـ130.",
+    "وهانسي فليك أشاد بيه بعد الماتش ووصفه بالمذهل، حسب ESPN."
+   ],
+   "title_ary": "رافينيا دخل نادي المية هدف مع برشلونة بثنائيتو ضد سيلتا فيغو",
+   "summary_ary": "رافينيا وصل لهدفو رقم 100 مع برشلونة بجوج الأهداف ديالو فمرمى سيلتا فيغو، ف196 ماتش رسمي، وهو هداف الليغا هاد الموسم بـ21 هدف.",
+   "body_ary": [
+    "رافينيا وصل لهدفو رقم 100 بقميص برشلونة من بعد الثنائية ديالو فمرمى سيلتا فيغو نهار السبت فالجولة 15 ديال الليغا.",
+    "المية هدف تقسمو على 65 فالليغا، و23 فدوري أبطال أوروبا، وهدف واحد فالدوري الأوروبي، و5 فكأس الملك، و6 فالسوبر الإسباني، ف196 ماتش رسمي بمعدل 0.51 هدف فالماتش.",
+    "ورافينيا دخل فبلاصة واحد آخر فالشوط الثاني، وسجل الهدف الثالث بپاس ديال فيرمين لوبيز، والرابع بپاس ديال كريم أديمي.",
+    "وهو هداف الليغا هاد الموسم بـ21 هدف بفارق سبعة أهداف على كيليان مبابي، وعندو 25 هدف فكل المسابقات.",
+    "وولى واحد من 23 لاعب برك فتاريخ النادي وصلو لـ100 هدف، وقدامو فقائمة الهدافين إيفاريستو دي ماسيدو ونيمار بـ105 أهداف ورايفالدو بـ130.",
+    "وهانسي فليك أشاد بيه من بعد الماتش ووصفو بالمذهل، حسب ESPN."
+   ],
+   "title_arq": "رافينيا يدخل نادي المئة هدف مع برشلونة بثنائيته أمام سيلتا فيغو",
+   "summary_arq": "وصل رافينيا إلى هدفه رقم 100 مع برشلونة بهدفيه في مرمى سيلتا فيغو، في 196 مباراة رسمية، وهو الهداف الأول في الليجا هذا الموسم بـ21 هدفًا.",
+   "body_arq": [
+    "وصل رافينيا إلى هدفه رقم 100 بقميص برشلونة بعد ثنائيته في مرمى سيلتا فيغو مساء السبت في الجولة 15 من الليجا.",
+    "وتوزعت الأهداف المئة على 65 هدفًا في الليجا، و23 في دوري أبطال أوروبا، وهدف واحد في الدوري الأوروبي، و5 في كأس الملك، و6 في كأس السوبر الإسباني، في 196 مباراة رسمية بمعدل 0.51 هدف في المباراة.",
+    "ودخل رافينيا بديلًا في الشوط الثاني، وسجل الهدف الثالث بتمريرة فيرمين لوبيز، والرابع بتمريرة كريم أديمي.",
+    "وهو الهداف الأول في الليجا هذا الموسم بـ21 هدفًا بفارق سبعة أهداف عن كيليان مبابي، وله 25 هدفًا في كل المسابقات.",
+    "وأصبح واحدًا من 23 لاعبًا فقط في تاريخ النادي وصلوا إلى 100 هدف، وأمامه في قائمة الهدافين إيفاريستو دي ماسيدو ونيمار بـ105 أهداف لكل منهما، ورايفالدو بـ130.",
+    "وأشاد هانسي فليك به بعد المباراة ووصفه بالمذهل، بحسب ESPN."
+   ]
+  },
+  {
    "id": 125,
    "category": "مباريات",
    "title": "برشلونة يكتسح سيلتا فيغو 4-1 بثنائية لرافينيا في الجولة 15",
@@ -7986,9 +8055,18 @@
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+  },
+  "raphinha8": {
+   "src": "https://barcatoday.github.io/barca-data/photos/raphinha8.jpg",
+   "alt": "رافينيا بقميص منتخب البرازيل من الخلف",
+   "pos": "50% 25%",
+   "who": "رافينيا",
+   "author": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-181.jpg"
   }
  },
- "updatedAt": "2026-12-05T22:06:00Z",
+ "updatedAt": "2026-12-06T05:10:00Z",
  "stories": [
   {
    "id": 1,
