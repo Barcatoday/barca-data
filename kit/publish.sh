@@ -39,7 +39,8 @@ H = {'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json',
 API = 'https://api.github.com/repos/' + r
 SITE = 'https://barcatoday.github.io/barca-data/'
 TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh',
-           'kit/editorial-check.py', 'kit/editorial-rules.md']
+           'kit/editorial-check.py', 'kit/editorial-rules.md',
+           'kit/rivals-drafts.json']
 
 
 def call(path, body=None, method='GET'):
