@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:56:47Z",
+ "updated": "2026-12-06T17:31:44Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-f7a3b422",
+   "team": "real",
+   "title": "فينيسيوس يغضب مجددًا بعد استبداله في سان ماميس",
+   "summary": "أخرج مورينيو فينيسيوس جونيور مع أردا غولر ليبحث عن تعديل النتيجة أمام أتلتيك بلباو في سان ماميس، فلم يتقبل البرازيلي القرار وظهر عليه الغضب وهو يهمس بكلمات غاضبة باتجاه مقاعد البدلاء. هذه المرة سلم على مورينيو لكن ببرود، وبقي على مقاعد البدلاء بدلًا من مغادرة الملعب كما فعل في مناسبة سابقة، بحسب Mundo Deportivo.",
+   "at": "2026-12-06T16:58:34.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259934/vinicius-vuelve-quejarse-sustituido-reaccion.html",
+   "comp": "الليجا"
+  },
+  {
+   "id": "atletico-8e87b388",
+   "team": "atletico",
+   "title": "سيريزو ينهي جدل تصريحات سيميوني: «شائعات لا تؤدي إلى شيء»",
+   "summary": "قبل مواجهة ريال بيتيس، قال رئيس أتلتيكو مدريد إنريكي سيريزو في إذاعة أوندا ثيرو إن كلام سيميوني بعد الخسارة أمام برشلونة، ومنه أن الفريق يبدو قريبًا وهو في الحقيقة أبعد، وأن النادي لن يتعاقد مع رونالدو أو ميسي أو مبابي، «شائعات وقصص لا تؤدي إلى شيء سوى عدم استقرار الفريق». وأشار إلى تشكيلة تضم 16 دوليًا ومدربًا فاز بدوريات وكؤوس كثيرة، وذكّر بأن غريزمان كان يُقارن برونالدو وميسي، بحسب Mundo Deportivo.",
+   "at": "2026-12-06T16:31:28.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004259915/cerezo-responde-polemica-palabras-cholo-son-rumores-no-conducen.html",
+   "comp": "الليجا"
+  },
   {
    "id": "real-7c48e377",
    "team": "real",
@@ -210,15 +230,6 @@
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259425/atletico-serio-dilema-ademola-lookman.html"
   },
   {
-   "id": "atletico-4801ac49",
-   "team": "atletico",
-   "title": "أتلتيكو: رقم قياسي في الإيرادات وأكبر خسارة منذ الجائحة",
-   "summary": "أغلق أتلتيكو مدريد موسم 2025-26 بعجز 41 مليون يورو قبل الضرائب، وفق ما نشرته كلوب أوريا، وهو العام الثاني على التوالي بخسائر وأسوأ رقم منذ موسم 2020-21، في المقابل سجّل النادي رقمًا قياسيًا في حجم الأعمال.",
-   "at": "2026-12-05T08:21:08.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259414/record-ingresos-25-26-peor-balance-perdidas-pandemia.html"
-  },
-  {
    "id": "real-c4aa13e8",
    "team": "real",
    "title": "ريال مدريد تي في يرد على ديكو في قضية نيغرييرا: \"يعرفون ذلك جيدًا\"",
@@ -235,16 +246,6 @@
    "at": "2026-12-04T22:48:55.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/04/bellingham-ultima-pieza-blindaje.html"
-  },
-  {
-   "id": "real-22d4a660",
-   "team": "real",
-   "title": "ريال أفيلا وريال مدريد: الخميس 17 ديسمبر في دور الـ32 لكأس الملك",
-   "summary": "يستضيف ريال أفيلا، من الدرجة الثانية الفدرالية، ريال مدريد يوم الخميس 17 ديسمبر في الحادية عشرة مساءً بتوقيت مكة، ضمن دور الـ32 لكأس الملك.",
-   "at": "2026-12-04T18:47:23.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261204/1004259277/hay-dia-hora-avila-real-madrid.html",
-   "comp": "كأس الملك"
   }
  ]
 }
