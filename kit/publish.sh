@@ -92,7 +92,7 @@ head = call('/git/ref/heads/main')['object']['sha']
 tree = call('/git/trees/' + head + '?recursive=1')
 remote = {x['path']: x['sha'] for x in tree.get('tree', []) if x.get('type') == 'blob'}
 
-base = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'index.html', 'sitemap.xml', 'ads.js', 'static.css']
+base = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'index.html', 'sitemap.xml', 'ads.js', 'static.css', 'app.js']
 paths = [p for p in base + TOOLING if os.path.exists(os.path.join(d, p))]
 adir = os.path.join(d, 'article')
 if os.path.isdir(adir):
