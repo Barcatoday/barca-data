@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:16:26Z",
+ "updated": "2026-12-06T16:56:47Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-7c48e377",
+   "team": "real",
+   "title": "طرد تشواميني بالبطاقة الحمراء بعد مراجعة الفار في سان ماميس",
+   "summary": "بعد الدقيقة الثلاثين من مواجهة أتلتيك بلباو، دخل أوريلين تشواميني بتدخل بأسفل الحذاء على كاحل غيرينابارينا فمنحه الحكم غارثيا فيردورا بطاقة صفراء، لكن الفار استدعاه إلى الشاشة فعدل قراره إلى حمراء، ليكمل ريال مدريد المباراة بعشرة لاعبين. وفي احتجاج اللعبة طُرد أيضًا سامي خضيرة مساعد مورينيو، بحسب Mundo Deportivo.",
+   "at": "2026-12-06T16:07:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259899/var-expulsa-tchouameni-entrada-tacos-delante.html",
+   "comp": "الليجا"
+  },
   {
    "id": "real-e368eb9d",
    "team": "real",
@@ -235,15 +245,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261204/1004259277/hay-dia-hora-avila-real-madrid.html",
    "comp": "كأس الملك"
-  },
-  {
-   "id": "real-b0cf375d",
-   "team": "real",
-   "title": "رسميًا: ريال مدريد يجدّد عقد قائده فالفيردي حتى 2031",
-   "summary": "أعلن ريال مدريد تجديد عقد قائده فيدي فالفيردي حتى 2031، بعامين إضافيين على عقده السابق.",
-   "at": "2026-12-04T11:06:37.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html"
   }
  ]
 }
