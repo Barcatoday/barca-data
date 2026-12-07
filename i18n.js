@@ -116,3 +116,14 @@ var R3=[
 ];for(var i=R3.length-1;i>=0;i--)R.unshift(R3[i]);
 B.W['إسبانيا']='Spain';B.W['المغرب']='Morocco';B.W['مصر']='Egypt';B.W['الأرجنتين']='Argentina';B.W['البرازيل']='Brazil';B.W['أوروغواي']='Uruguay';B.W['فرنسا']='France';B.W['ألمانيا']='Germany';B.W['إنجلترا']='England';B.W['البرتغال']='Portugal';B.W['هولندا']='Netherlands';B.W['السنغال']='Senegal';B.W['نيجيريا']='Nigeria';
 })();
+
+/* i18n gap patch 3: fixtures live note, Wikimedia word */
+(function(){var B=window.TRB;if(!B)return;var UI=B.UI,R=B.RULES;var A={
+"النتيجة والدقيقة والتشكيلة تُحدَّث تلقائيًا كل ٣٠ ثانية ما دامت الصفحة مفتوحة، والمصدر ESPN. نحدّثها عندنا كل ٣٠ ثانية أيضًا.":"The score, the minute and the line-up update on their own every 30 seconds while the page is open, from ESPN. We refresh it every 30 seconds too."
+};for(var k in A)UI[k]=A[k];
+var R3=[[new RegExp("ويكيميديا",'g'),"Wikimedia"]];
+for(var i=R3.length-1;i>=0;i--)R.push(R3[i]);
+})();
+
+/* i18n patch 4: fixtures live note (exact) */
+(function(){var B=window.TRB;if(!B)return;B.UI["النتيجة والدقيقة والتشكيلة تُحدَّث تلقائيًا كل ٣٠ ثانية ما دامت الصفحة مفتوحة، والمصدر ESPN. الأسماء العربية للاعبي برشلونة من قائمة الفريق في الموقع."]="The score, the minute and the line-up update by themselves every 30 seconds while the page is open, from ESPN. The Arabic names of the Barcelona players come from the squad list on the site.";})();

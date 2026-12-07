@@ -7979,7 +7979,8 @@
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Raphinha_(2025).png",
    "who_en": "Raphinha",
-   "who_fr": "Raphinha"
+   "who_fr": "Raphinha",
+   "author_en": "Unknown author"
   },
   "yamal": {
    "src": "photos/yamal.jpg",
@@ -8012,7 +8013,8 @@
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_(2025).png",
    "who_en": "Robert Lewandowski",
-   "who_fr": "Robert Lewandowski"
+   "who_fr": "Robert Lewandowski",
+   "author_en": "Unknown author"
   },
   "flick": {
    "src": "photos/flick.jpg",
@@ -8529,7 +8531,8 @@
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Neymar_Jr._with_Al_Hilal,_3_October_2023_-_05.jpg",
    "who_en": "Neymar",
-   "who_fr": "Neymar"
+   "who_fr": "Neymar",
+   "author_en": "Meghdad Madadi"
   },
   "yamal4": {
    "src": "photos/yamal4.jpg",
@@ -8815,7 +8818,8 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%85-%D8%B9%D9%85%D8%B1-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D8%AC%D9%88%D9%86%D9%8A%D9%88%D8%B1-%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7.jpg",
    "who_en": "Neymar",
-   "who_fr": "Neymar"
+   "who_fr": "Neymar",
+   "author_en": "Neymar"
   },
   "metropolitano2": {
    "src": "photos/metropolitano2.jpg",
@@ -9519,7 +9523,8 @@
    "page": "https://commons.wikimedia.org/wiki/File:Yuri-Alberto-Corinthians-2024.jpg",
    "src": "photos/yurialberto.jpg",
    "who_en": "Yuri Alberto",
-   "who_fr": "Yuri Alberto"
+   "who_fr": "Yuri Alberto",
+   "author_en": "Wikimedia Commons"
   },
   "raphinha7": {
    "src": "https://barcatoday.github.io/barca-data/photos/raphinha7.jpg",

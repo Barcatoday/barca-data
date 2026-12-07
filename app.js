@@ -6,6 +6,7 @@ var TWIN=/_(en|fr|arz|ary|arq)$/;function loc(o){if(Array.isArray(o))return o.ma
 function nt(n){var e=n.nodeType===1?n:n.parentNode;return e&&e.closest&&e.closest('[data-nt]')}
 function trNode(n){if(nt(n))return;var v=n.nodeValue;if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)n.nodeValue=t}}
 function trTree(root){if(LANG==='ar'||!root)return;if(root.nodeType===3){trNode(root);return}if(root.nodeType!==1||nt(root))return;var w=document.createTreeWalker(root,4),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(trNode);var at=['aria-label','placeholder','alt','title'];(root.querySelectorAll?root.querySelectorAll('[aria-label],[placeholder],[alt],[title]'):[]).forEach(function(x){at.forEach(function(a){var v=x.getAttribute(a);if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)x.setAttribute(a,t)}})})}
+function pauth(p){return (LANG==='ar')?((p&&p.author)||''):((p&&(p.author_en||p.author))||'')}
 function pwho(p){return (LANG==='ar')?((p&&p.who)||''):((p&&(p.who_en||p.who))||'')}
 function pn(p){return (LANG==='ar')?((p&&(p.ar||p.name))||''):((p&&(p.name||p.ar))||'')}
 function setLang(l){LANG=l;window.__LANG=l;try{localStorage.setItem('barca-lang',l)}catch(x){}var h=document.documentElement,M=LANGS[l];h.lang=M.h;h.dir=M.d;var ltr=M.d==='ltr';h.classList.toggle('en',ltr);h.classList.toggle('fr',l==='fr');try{var cn=document.querySelector('link[rel=canonical]'),ou=document.querySelector('meta[property="og:url"]'),u='https://barcatoday.github.io/barca-data/'+(l==='ar'?'':'?lang='+l);if(cn)cn.href=u;if(ou)ou.content=u}catch(x){}var AT='برشلونة اليوم | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربية';document.title=l==='en'?'Barça Today | Barcelona news, fixtures, results and stories':(l==='ar'?AT:window.TRX(AT));var lb=document.getElementById('lg');if(lb)lb.textContent=M.c}
@@ -19,7 +20,7 @@ function setFts(){var el=document.getElementById('fts');if(el){el.textContent=ft
 function stamp(){try{if(D.updatedAt){return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',weekday:'long',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,numberingSystem:'latn',calendar:'gregory'}).format(new Date(D.updatedAt)).replace('،',' ')+' بتوقيت مكة'}}catch(x){}return D.CHECKED}
 
 function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function cred(p){return '<span class="cred">صورة: '+e(pwho(p))+'، <bdi>'+e(p.author)+'</bdi> · <bdi>'+e(p.license)+'</bdi> · <a href="'+e(p.page)+'" target="_blank" rel="noopener">ويكيميديا</a></span>'}
+function cred(p){return '<span class="cred">صورة: '+e(pwho(p))+'، <bdi>'+e(pauth(p))+'</bdi> · <bdi>'+e(p.license)+'</bdi> · <a href="'+e(p.page)+'" target="_blank" rel="noopener">ويكيميديا</a></span>'}
 function img(p,c){return '<img '+(c?'class="'+c+'" ':'')+'src="'+e(p.src)+'" alt="'+e(p.alt)+'" style="object-position:'+e(p.pos)+'" loading="lazy" decoding="async">'}
 function sec(k,t,to,more){return '<div class="sec"><div><small>'+k+'</small><h2>'+t+'</h2></div>'+(to?'<a href="#'+to+'">'+more+'</a>':'')+'</div>'}
 
@@ -654,7 +655,7 @@ pages['/table']=tablePageLive;pages['/squad']=squadPage;
 function gNorm(s){return String(s||'').replace(/[إأآا]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[\u064B-\u0652\u0640]/g,'').replace(/\s+/g,' ').trim()}
 function gMatch(xi,who){var a=gNorm(xi),b=gNorm(who);if(!a||!b)return false;if(b.indexOf(a)>=0||a.indexOf(b)>=0)return true;var la=a.split(' '),lb=b.split(' ');for(var i=0;i<la.length;i++){if(la[i].length>2&&lb.indexOf(la[i])>=0)return true}return false}
 function galPhotos(){var out=[],ph=D.photos||{};for(var k in ph){var p=ph[k];if(p&&p.src)out.push(p)}out.sort(function(a,b){return String(a.who||'').localeCompare(String(b.who||''),'ar')});return out}
-function galCard(p){return '<a class="galc" href="'+e(p.page||'#')+'" target="_blank" rel="noopener"><img src="'+e(p.src)+'" alt="'+e(p.alt||pwho(p)||'')+'" loading="lazy" decoding="async" style="object-position:'+e(p.pos||'50% 30%')+'"><span class="galn"><b>'+e(pwho(p))+'</b><small>'+e(p.author||'')+' · '+e(p.license||'')+' · ويكيميديا</small></span></a>'}
+function galCard(p){return '<a class="galc" href="'+e(p.page||'#')+'" target="_blank" rel="noopener"><img src="'+e(p.src)+'" alt="'+e(p.alt||pwho(p)||'')+'" loading="lazy" decoding="async" style="object-position:'+e(p.pos||'50% 30%')+'"><span class="galn"><b>'+e(pwho(p))+'</b><small>'+e(pauth(p))+' · '+e(p.license||'')+' · ويكيميديا</small></span></a>'}
 function galleryPage(id){var all=galPhotos(),sub='',list=all,back='';
  if(id){var M=(D.results||[]).filter(function(x){return String(x.id)===String(id)})[0]||(D.fixtures||[]).filter(function(x){return String(x.id)===String(id)})[0];
   var L=(D.lineups||[])[0];

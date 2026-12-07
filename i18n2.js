@@ -61,3 +61,18 @@ window.TRX=function(s){
  return AR.test(e)?out:e;
 };
 })();
+
+/* i18n gap patch 3: French sentence rules mirroring the English ones */
+(function(){var X=window.__I2,L=window.TRL;if(!X)return;
+var FR=[["^تحليل: ","Analyse : "],
+["^(\\d+) مباريات قادمة في ملف واحد\\. يفتح في تقويم جوجل أو آبل أو Outlook، وفيه تنبيه قبل كل مباراة بساعة\\.$","$1 prochains matchs dans un seul fichier. Il s’ouvre dans Google Agenda, Calendrier Apple ou Outlook, avec un rappel une heure avant chaque match."],
+["^في آخر (\\d+) مباريات: (\\d+) انتصارات\\.$","Lors des $1 derniers matchs : $2 victoires."],
+["(\\d+) فقرة · نحو (\\d+) دقيقة · يُقرأ من نص أخبار الموقع نفسه","$1 rubriques · environ $2 minutes · lu à partir des actus du site"],
+["^· (\\d+) صورة$","· $1 photos"],["^(\\d+) صورة$","$1 photos"],
+["^([^.]+) لعب (\\d+) مباراة\\.$","$1 a joué $2 matchs."],
+["^الفريق\\. ","Équipe. "],["^مباريات\\. ","Matchs. "],["^انتقالات \\(إشاعة\\)\\. ","Transferts (rumeur). "],
+["^المباراة القادمة\\. ","Prochain match. "],["^آخر نتيجة\\. ","Dernier résultat. "],["^الترتيب\\. ","Classement. "],
+["^الإصابات\\. ","Blessures. "],["^مقدمة\\. ","Intro. "],["^ختام\\. ","Outro. "],
+["ويكيميديا","Wikimédia"]];
+if(X.FRR){for(var i=FR.length-1;i>=0;i--)X.FRR.unshift([new RegExp(FR[i][0],'g'),FR[i][1]]);}
+})();
