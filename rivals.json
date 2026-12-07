@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:05:16Z",
+ "updated": "2026-12-07T08:36:47Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,15 @@
   }
  ],
  "items": [
+  {
+   "id": "real-816c6057",
+   "team": "real",
+   "title": "تسجيل الفار: كيف تحولت صفراء تشواميني إلى حمراء في سان ماميس",
+   "summary": "كشف تسجيل حوار غرفة الفار في مباراة أتلتيك بلباو وريال مدريد، بحسب «موندو ديبورتيفو»، أن حكم الفيديو أوصى بمراجعة تدخل تشواميني على غيرينابارينا في الدقيقة 30، وقال إن اللاعب دخل «باستخدام قوة مفرطة وخطر عالٍ لإصابة اللاعب الآخر». وبعد مشاهدة اللقطة بالسرعة العادية قال الحكم فيكتور غارسيا فيردورا: «أرى استخدام قوة مفرطة، وهناك التواء. أغيّر البطاقة الصفراء إلى الحمراء».",
+   "at": "2026-12-07T08:26:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260092/audio-var-roja-tchouameni-san-mames-veo-fuerza-excesiva-hay-torsion.html"
+  },
   {
    "id": "real-d8d46c4a",
    "team": "real",
@@ -228,16 +237,6 @@
    "at": "2026-12-05T11:49:22.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259466/simeone-sobre-revuelo-palabras-estaban-escondidos-arena-esperando-tranquilo.html",
-   "comp": "الليجا"
-  },
-  {
-   "id": "real-88254344",
-   "team": "real",
-   "title": "ريال مدريد يعرف موعد أول مباراة له في 2027",
-   "summary": "أعلنت الليجا مواعيد الجولة 18، أولى جولات العام الجديد، ويستقبل ريال مدريد فيها خيتافي في البرنابيو مساء الأحد 3 يناير، في ديربي مدريدي يشهد عودة داني كارباخال إلى ملعبه السابق.",
-   "at": "2026-12-05T11:47:30.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259465/real-madrid-fecha-hora-primer-partido-ano.html",
    "comp": "الليجا"
   },
   {
