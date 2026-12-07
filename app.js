@@ -420,7 +420,7 @@ function gPool(){return (ST().squad||[]).filter(function(p){return p&&pn(p)&&p.s
 function gBest(k){return +(localStorage.getItem(k)||0)}
 function gSetBest(k,v){if(v>gBest(k)){try{localStorage.setItem(k,String(v))}catch(x){}}return gBest(k)}
 var CCAR={Belgium:'بلجيكا',Brazil:'البرازيل',Croatia:'كرواتيا',Denmark:'الدنمارك',Egypt:'مصر',England:'إنجلترا',France:'فرنسا',Germany:'ألمانيا',Israel:'إسرائيل',Netherlands:'هولندا',Poland:'بولندا',Portugal:'البرتغال',Spain:'إسبانيا',Sweden:'السويد'};
-function ctar(c){return CCAR[c]||''}
+function ctar(c){if(LANG==='en'||LANG==='fr'){try{return new Intl.DisplayNames([LANG],{type:'region'}).of(c)||CCAR[c]||''}catch(e){}}return CCAR[c]||''}
 var GQN=5;
 function guessCard(){return '<div class="card gm"><div class="b"><h3 class="gt">من هو اللاعب؟</h3><p class="gmin">خمسة لاعبين من الفريق الأول. اقرأ القرائن الثلاثة واختر الاسم الصحيح.</p><div class="gq" id="gq">اضغط «ابدأ» للعب</div><div class="gopts" id="gopts"></div><p class="gfb" id="gfb"></p><button class="gbtn" id="gnext">ابدأ</button><p class="sm" id="gbest2">أفضل نتيجة لك: '+gBest('gq_best')+' من '+GQN+'</p></div></div>'}
 function initGuess(){var q=document.getElementById('gq');if(!q)return;var op=document.getElementById('gopts'),fb=document.getElementById('gfb'),nx=document.getElementById('gnext'),bs=document.getElementById('gbest2');
@@ -673,7 +673,7 @@ function ST(){return window.STATS||{standings:[],squad:[],updated:'',season:'',s
 function stDate(){var s=ST();if(!s.updated)return '';try{return new Intl.DateTimeFormat('ar-EG',{timeZone:'Asia/Riyadh',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true,numberingSystem:'latn',calendar:'gregory'}).format(new Date(s.updated))+' بتوقيت مكة'}catch(x){return ''}}
 function num(v){return (v===null||v===undefined||isNaN(v))?'—':Math.round(v)}
 function pById(id){var L=ST().squad||[];for(var i=0;i<L.length;i++)if(String(L[i].id)===String(id))return L[i];return null}
-function posAr(p){var m={G:'حارس مرمى',D:'مدافع',M:'وسط',F:'مهاجم'};return m[p.pos]||p.posName||p.pos||''}
+function posAr(p){var m=(LANG==='en')?{G:'Goalkeeper',D:'Defender',M:'Midfielder',F:'Forward'}:(LANG==='fr')?{G:'Gardien',D:'Défenseur',M:'Milieu',F:'Attaquant'}:{G:'حارس مرمى',D:'مدافع',M:'وسط',F:'مهاجم'};return m[p.pos]||p.posName||p.pos||''}
 function monogram(name){var w=String(name||'').trim().split(/\s+/);return (w[0]||'').charAt(0)+(w[1]?w[1].charAt(0):'')}
 function trow(r){var me=(r.name||'').toLowerCase().indexOf('barcelona')>-1;return '<tr class="'+(me?'me':'')+'"><td class="pos">'+e(r.rank)+'</td><td class="tm"><span class="ab">'+e(r.abbr||'')+'</span> '+e(r.name)+'</td><td>'+num(r.p)+'</td><td>'+num(r.w)+'</td><td>'+num(r.d)+'</td><td>'+num(r.l)+'</td><td>'+num(r.gf)+'</td><td>'+num(r.ga)+'</td><td>'+(r.gd>0?'+':'')+num(r.gd)+'</td><td class="pts">'+num(r.pts)+'</td></tr>'}
 function espnRows(d){var g=(d.children&&d.children[0]&&d.children[0].standings)||d.standings;var E=(g&&g.entries)||[];var out=[];E.forEach(function(e){var t=e.team||{},m={};e.stats.forEach(function(x){m[x.name]=x.value});out.push({id:t.id,name:t.displayName||t.name,short:t.shortDisplayName,abbr:t.abbreviation,rank:Math.round(m.rank||0),p:Math.round(m.gamesPlayed||0),w:Math.round(m.wins||0),d:Math.round(m.ties||0),l:Math.round(m.losses||0),gf:Math.round(m.pointsFor||0),ga:Math.round(m.pointsAgainst||0),gd:Math.round(m.pointDifferential||0),pts:Math.round(m.points||0)})});out.sort(function(a,b){return a.rank-b.rank||b.pts-a.pts});return out}
