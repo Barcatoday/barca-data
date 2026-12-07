@@ -82,12 +82,19 @@ const head = (o) => `<!doctype html>
 <title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.desc)}">
 <link rel="canonical" href="${esc(o.canonical)}">
+<link rel="icon" href="https://barcatoday.github.io/barca-data/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="https://barcatoday.github.io/barca-data/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://barcatoday.github.io/barca-data/icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://barcatoday.github.io/barca-data/apple-touch-icon.png">
+<meta name="theme-color" content="#0b1730">
 <meta property="og:type" content="${o.type || 'article'}">
 <meta property="og:site_name" content="${esc(SITE)}">
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.desc)}">
 <meta property="og:url" content="${esc(o.canonical)}">
-${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${esc(o.image || 'https://barcatoday.github.io/barca-data/og.png')}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${esc(o.image || 'https://barcatoday.github.io/barca-data/og.png')}">
 <script>if(!/(^|[?&])src=app(&|$)/.test(location.search)){var a=document.createElement('script');a.async=true;a.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}';a.crossOrigin='anonymous';document.head.appendChild(a)}</script>
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<link rel="stylesheet" href="${o.css}">
 </head>
@@ -109,12 +116,13 @@ function articlePage(n, latest) {
     '@context': 'https://schema.org', '@type': 'NewsArticle',
     headline: n.title, datePublished: n.at, dateModified: n.at, inLanguage: 'ar',
     mainEntityOfPage: canon, articleSection: n.category || '',
-    publisher: { '@type': 'Organization', name: SITE },
+    publisher: { '@type': 'Organization', name: SITE, logo: { '@type': 'ImageObject', url: 'https://barcatoday.github.io/barca-data/icon-512.png', width: 512, height: 512 } },
     isBasedOn: n.href || undefined
   };
-  if (p) ld.image = [BASE + p.src];
+  const imgAbs = p ? (/^https?:\/\//.test(p.src) ? p.src : BASE + p.src) : '';
+  if (p) ld.image = [imgAbs];
   const meta = [fmtDate(n.at), n.category, n.source && `<a href="${esc(n.href || '#')}" target="_blank" rel="noopener">${esc(n.source)}</a>`].filter(Boolean);
-  const html = head({ title: n.title + ' | ' + SITE, desc: cut(n.summary || paras[0] || n.title, 155), canonical: canon, image: p ? BASE + p.src : '', css: '../static.css', home: '../index.html', newsHome: 'index.html', appHome: '../#/news', jsonld: ld })
+  const html = head({ title: n.title + ' | ' + SITE, desc: cut(n.summary || paras[0] || n.title, 155), canonical: canon, image: imgAbs, css: '../static.css', home: '../index.html', newsHome: 'index.html', appHome: '../#/news', jsonld: ld })
     + `<article>\n<h1>${esc(n.title)}</h1>\n<p class="meta"><span>${esc(meta[0] || '')}</span>${meta[1] ? `<span>${esc(meta[1])}</span>` : ''}${meta[2] ? `<span>${meta[2]}</span>` : ''}</p>\n`
     + (p ? `<figure><img src="${/^https?:\/\//.test(p.src) ? esc(p.src) : '../' + esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${p.author ? `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>` : ''}</figure>\n` : '')
     + paras.map((x) => `<p>${esc(x)}</p>`).join('\n') + '\n'
