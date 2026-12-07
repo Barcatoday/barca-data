@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:36:47Z",
+ "updated": "2026-12-07T09:52:48Z",
  "teams": [
   {
    "id": "real",
@@ -14,6 +14,15 @@
  ],
  "items": [
   {
+   "id": "real-c06a5947",
+   "team": "real",
+   "title": "ستة موقوفين في فرنسا على خلفية محاولات استهداف منزل مبابي",
+   "summary": "أوقف ستة شبان تتراوح أعمارهم بين 15 و18 عامًا في فرنسا يوم 30 نوفمبر، للاشتباه في ضلوعهم في محاولات اقتحام منازل أشخاص أثرياء بينهم كيليان مبابي، بحسب ما نقلت «ماركا» عن صحيفة «لوباريزيان». وذكرت الصحيفة الفرنسية أن التحقيق بدأ في 25 أبريل بعد محاولة دخول منزل صائغ في نويي سور سين، وأن الشبكة كانت تُوجَّه عبر «سناب شات» من داخل السجن.",
+   "at": "2026-12-07T09:01:00.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/07/trama-secuestrar-mbappe-implicaba-seis-jovenes-15-18-anos.html"
+  },
+  {
    "id": "real-816c6057",
    "team": "real",
    "title": "تسجيل الفار: كيف تحولت صفراء تشواميني إلى حمراء في سان ماميس",
@@ -21,6 +30,15 @@
    "at": "2026-12-07T08:26:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260092/audio-var-roja-tchouameni-san-mames-veo-fuerza-excesiva-hay-torsion.html"
+  },
+  {
+   "id": "real-d9499351",
+   "team": "real",
+   "title": "مبابي يخضع لفحوص اليوم ومشاركته أمام أرسنال غير مضمونة",
+   "summary": "شعر كيليان مبابي بمضايقات في آخر دقائق تدريب ريال مدريد قبل مواجهة أتلتيك بلباو، ولم يستطع الجهاز الطبي إجراء فحوص له في ذلك الوقت، بحسب «موندو ديبورتيفو». ويجري اللاعب فحوصًا اليوم الاثنين، 48 ساعة بعد الحادثة، لتحديد إمكان مشاركته في مباراة أرسنال يوم الأربعاء في لندن ضمن دوري الأبطال، فيما ذكرت «إي إس بي إن» أن مشاركته غير مضمونة.",
+   "at": "2026-12-07T07:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004259968/mbappe-pone-aprietos-madrid-visita-emirates.html"
   },
   {
    "id": "real-d8d46c4a",
@@ -188,26 +206,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259502/simeone-vuelve-enfriar-tema-renovacion.html",
    "comp": "الليجا"
-  },
-  {
-   "id": "real-8804a0da",
-   "team": "real",
-   "title": "فيكتور غارسيا فيردورا حكمًا لمباراة أتلتيك بلباو وريال مدريد",
-   "summary": "أعلنت لجنة الحكام تعيين البارسلوني فيكتور غارسيا فيردورا لقيادة مباراة ريال مدريد غدًا في سان ماميس أمام أتلتيك بلباو، وهي المرة الثانية له مع الفريقين هذا الموسم، وسيحمل الشارة الدولية من مطلع يناير.",
-   "at": "2026-12-05T13:54:33.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259499/conoce-arbitro-partido-athletic-club-real-madrid.html",
-   "comp": "الليجا"
-  },
-  {
-   "id": "real-59af2586",
-   "team": "real",
-   "title": "أرقام طريفة قبل مواجهة ريال آبيلا وريال مدريد في الكأس",
-   "summary": "تجاوز عدد سكان آبيلا 60 ألف نسمة للمرة الأولى بحسب بيانات المعهد الوطني للإحصاء، وهو رقم لا يملأ سانتياغو برنابيو، في معطى طريف قبل مواجهة الفريقين في كأس الملك.",
-   "at": "2026-12-05T13:05:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259458/curiosidades-real-avila-real-madrid-inedito-historia.html",
-   "comp": "كأس الملك"
   },
   {
    "id": "atletico-69845bd9",
