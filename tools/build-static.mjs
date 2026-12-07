@@ -200,6 +200,22 @@ if (!idx.includes('google-site-verification')) {
 }
 if (fs.readFileSync(idxPath, 'utf8') !== idx) { fs.writeFileSync(idxPath, idx); CHANGED.push('index.html'); }
 
+// --- cache stamp: version every script tag and the service-worker cache name so a
+// deploy is picked up by returning visitors instead of a stale cached copy ---
+{
+  const ver = 'v' + Date.now().toString(36);
+  let page = fs.readFileSync(idxPath, 'utf8');
+  const stamped = page.replace(/(src=")(app|i18n|i18n2|data|stats|videos|audio|history|ads|breaking|rivals)\.js(")/g,
+    (m, a, name, b) => a + name + '.js?' + ver + b);
+  if (stamped !== page) { fs.writeFileSync(idxPath, stamped); CHANGED.push('index.html'); }
+  const swPath = path.join(ROOT, 'sw.js');
+  if (fs.existsSync(swPath)) {
+    const sw = fs.readFileSync(swPath, 'utf8');
+    const sw2 = sw.replace(/const V='[^']*';/, "const V='barca-" + ver + "';");
+    if (sw2 !== sw) { fs.writeFileSync(swPath, sw2); CHANGED.push('sw.js'); }
+  }
+}
+
 // ads.js: publisher id only, ads stay off
 let ads = read('ads.js');
 ads = ads.replace(/^window\.ADS=\{[^\n]*$/m, "window.ADS={enabled:false,client:'" + ADS + "',slots:{news:'',article:''},app:/(^|[?&])src=app(&|$)/.test(location.search)};if(window.ADS.app)window.ADS.enabled=false;");
