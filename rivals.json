@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:31:13Z",
+ "updated": "2026-12-07T07:05:16Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,15 @@
   }
  ],
  "items": [
+  {
+   "id": "real-d8d46c4a",
+   "team": "real",
+   "title": "اتحاد الحكام الإسباني «أيساف» يقرر اليوم ما إذا كان سيشتكي مورينيو",
+   "summary": "يجتمع اتحاد الحكام الإسباني «أيساف» يوم الاثنين 7 ديسمبر 2026 ليقرر ما إذا كان سيقدّم شكوى رسمية ضد جوزيه مورينيو مدرب ريال مدريد، على خلفية تصريحاته بعد تعادل فريقه 1-1 مع أتلتيك بلباو في سان ماميس يوم الأحد 6 ديسمبر. واعتبر مورينيو طرد تشواميني في الدقيقة 30 عادلًا، لكنه تساءل عن عدم تدخل حكم الفيديو نفسه الذي أدار مباراة إلتشي. وبحسب «موندو ديبورتيفو»، لم يتحرك الاتحاد بعد تصريحات سابقة له عقب مباراة ريال سوسيداد في أنويتا.",
+   "at": "2026-12-07T06:57:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260075/sindicato-arbitros-aesaf-decidira-lunes-denuncia-jose-mouriho.html"
+  },
   {
    "id": "atletico-dd1e21a5",
    "team": "atletico",
@@ -230,15 +239,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261205/1004259465/real-madrid-fecha-hora-primer-partido-ano.html",
    "comp": "الليجا"
-  },
-  {
-   "id": "real-12e52303",
-   "team": "real",
-   "title": "بيلينغهام و\"جود\": معركة على علامة تجارية باسمه الأول",
-   "summary": "رفض مكتب الملكية الفكرية في الاتحاد الأوروبي اعتراض شركة جود بيلينغهام على تسجيل علامة تجارية تستخدم اسمه الأول، في ملف يعيد إلى الأذهان حالات كريستيانو وميسي ونيمار.",
-   "at": "2026-12-05T10:02:06.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/05/bellingham-batalla-jude-negocio-nombre-le-pertenece-exclusiva.html"
   },
   {
    "id": "atletico-1393af0b",
