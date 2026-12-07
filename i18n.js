@@ -127,3 +127,12 @@ for(var i=R3.length-1;i>=0;i--)R.push(R3[i]);
 
 /* i18n patch 4: fixtures live note (exact) */
 (function(){var B=window.TRB;if(!B)return;B.UI["النتيجة والدقيقة والتشكيلة تُحدَّث تلقائيًا كل ٣٠ ثانية ما دامت الصفحة مفتوحة، والمصدر ESPN. الأسماء العربية للاعبي برشلونة من قائمة الفريق في الموقع."]="The score, the minute and the line-up update by themselves every 30 seconds while the page is open, from ESPN. The Arabic names of the Barcelona players come from the squad list on the site.";})();
+
+/* i18n patch 5: appearances, quiz questions */
+(function(){var B=window.TRB;if(!B)return;var UI=B.UI,R=B.RULES;var A={
+"من هو هداف الفريق في الدوري هذا الموسم؟":"Who is the team's top La Liga scorer this season?","من هو الخصم القادم لبرشلونة؟":"Who is Barcelona's next opponent?","كم هدفًا سجّل برشلونة في الليجا هذا الموسم؟":"How many goals has Barcelona scored in La Liga this season?","كم مباراة فاز بها برشلونة في الليجا هذا الموسم؟":"How many La Liga matches has Barcelona won this season?","كم نقطة جمع برشلونة في الليجا هذا الموسم؟":"How many points has Barcelona taken in La Liga this season?","من هو حارس برشلونة الأساسي؟":"Who is Barcelona's first-choice goalkeeper?","كم تمريرة حاسمة صنعها الفريق هذا الموسم؟":"How many assists has the team made this season?"
+};for(var k in A)UI[k]=A[k];
+var R3=[[new RegExp("^في أي مركز يلعب (.*)؟$",'g'),"What position does $1 play?"],[new RegExp("(\\d+) ظهور",'g'),"$1 appearances"]];
+for(var i=R3.length-1;i>=0;i--)R.unshift(R3[i]);
+B.W['كرواتيا']='Croatia';B.W['بلجيكا']='Belgium';B.W['الدنمارك']='Denmark';B.W['إسرائيل']='Israel';B.W['بولندا']='Poland';B.W['السويد']='Sweden';B.W['إيطاليا']='Italy';B.W['سويسرا']='Switzerland';B.W['النمسا']='Austria';B.W['المجر']='Hungary';B.W['اليابان']='Japan';B.W['كوريا الجنوبية']='South Korea';B.W['غانا']='Ghana';B.W['الكاميرون']='Cameroon';B.W['ساحل العاج']='Ivory Coast';B.W['المكسيك']='Mexico';B.W['كولومبيا']='Colombia';B.W['تشيلي']='Chile';B.W['الإكوادور']='Ecuador';B.W['بيرو']='Peru';B.W['باراغواي']='Paraguay';B.W['فنزويلا']='Venezuela';B.W['الولايات المتحدة']='United States';
+})();
