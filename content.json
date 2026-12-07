@@ -7966,7 +7966,9 @@
    "who": "فرينكي دي يونغ",
    "author": "AMIRI",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Frenkie_De_Jong_(2025)2.png"
+   "page": "https://commons.wikimedia.org/wiki/File:Frenkie_De_Jong_(2025)2.png",
+   "who_en": "Frenkie de Jong",
+   "who_fr": "Frenkie de Jong"
   },
   "raphinha": {
    "src": "photos/raphinha.png",
@@ -7975,7 +7977,9 @@
    "who": "رافينيا",
    "author": "مؤلف غير معروف",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_(2025).png"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_(2025).png",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "yamal": {
    "src": "photos/yamal.jpg",
@@ -7984,7 +7988,9 @@
    "who": "لامين يامال",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "pedri": {
    "src": "photos/pedri.jpg",
@@ -7993,7 +7999,9 @@
    "who": "بيدري",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg",
+   "who_en": "Pedri",
+   "who_fr": "Pedri"
   },
   "lewandowski": {
    "src": "photos/lewandowski.png",
@@ -8002,7 +8010,9 @@
    "who": "روبرت ليفاندوفسكي",
    "author": "مؤلف غير معروف",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_(2025).png"
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_(2025).png",
+   "who_en": "Robert Lewandowski",
+   "who_fr": "Robert Lewandowski"
   },
   "flick": {
    "src": "photos/flick.jpg",
@@ -8011,7 +8021,9 @@
    "who": "هانزي فليك",
    "author": "JaflaumS05",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_during_a_press_conference_in_April_2025_at_FC_Barcelona.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_during_a_press_conference_in_April_2025_at_FC_Barcelona.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "terstegen": {
    "src": "photos/terstegen.jpg",
@@ -8020,7 +8032,9 @@
    "who": "تير شتيغن",
    "author": "EKSRX",
    "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Marc-Andr%C3%A9_ter_Stegen_(FC_Barcelona),_Mattias_Ekstr%C3%B6m_(EKS)_(20910648614)_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Marc-Andr%C3%A9_ter_Stegen_(FC_Barcelona),_Mattias_Ekstr%C3%B6m_(EKS)_(20910648614)_(cropped).jpg",
+   "who_en": "Ter Stegen",
+   "who_fr": "Ter Stegen"
   },
   "messi": {
    "src": "photos/messi.jpg",
@@ -8029,7 +8043,9 @@
    "who": "ليونيل ميسي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+   "who_en": "Lionel Messi",
+   "who_fr": "Lionel Messi"
   },
   "xavi": {
    "src": "photos/xavi.jpg",
@@ -8038,7 +8054,9 @@
    "who": "تشافي",
    "author": "Meysam Mehabadi",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Xavi,_Persepolis_vs._Al_Sadd,_20190520_02_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Xavi,_Persepolis_vs._Al_Sadd,_20190520_02_(cropped).jpg",
+   "who_en": "Xavi",
+   "who_fr": "Xavi"
   },
   "iniesta": {
    "src": "photos/iniesta.jpg",
@@ -8047,7 +8065,9 @@
    "who": "أندريس إنييستا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg",
+   "who_en": "Andrés Iniesta",
+   "who_fr": "Andrés Iniesta"
   },
   "cruyff": {
    "src": "photos/cruyff.jpg",
@@ -8056,7 +8076,9 @@
    "who": "يوهان كرويف",
    "author": "Rob Mieremet / Anefo",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+   "who_en": "Johan Cruyff",
+   "who_fr": "Johan Cruyff"
   },
   "puyol": {
    "src": "photos/puyol.jpg",
@@ -8065,7 +8087,9 @@
    "who": "كارليس بويول",
    "author": "Pedro J Pacheco",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2020_-_Carles_Pujol.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2020_-_Carles_Pujol.jpg",
+   "who_en": "Carles Puyol",
+   "who_fr": "Carles Puyol"
   },
   "ronaldinho": {
    "src": "photos/ronaldinho.jpg",
@@ -8074,7 +8098,9 @@
    "who": "رونالدينيو",
    "author": "Agencia de Noticias ANDES",
    "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Ga%C3%BAcho_2016.jpg",
+   "who_en": "Ronaldinho",
+   "who_fr": "Ronaldinho"
   },
   "pedri2": {
    "src": "photos/pedri2.jpg",
@@ -8083,7 +8109,9 @@
    "who": "بيدري",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri.jpg",
+   "who_en": "Pedri",
+   "who_fr": "Pedri"
   },
   "yamal2": {
    "src": "photos/yamal2.jpg",
@@ -8092,7 +8120,9 @@
    "who": "لامين يامال",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-133.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-133.jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "yamal3": {
    "src": "photos/yamal3.jpg",
@@ -8101,7 +8131,9 @@
    "who": "لامين يامال",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-319.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-319.jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "raphinha2": {
    "src": "photos/raphinha2.jpg",
@@ -8110,7 +8142,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133_(cropped).jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "gavi": {
    "src": "photos/gavi.jpg",
@@ -8119,7 +8153,9 @@
    "who": "جافي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-013.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-013.jpg",
+   "who_en": "Gavi",
+   "who_fr": "Gavi"
   },
   "cubarsi": {
    "src": "photos/cubarsi.jpg",
@@ -8128,7 +8164,9 @@
    "who": "باو كوبارسي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-142.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-142.jpg",
+   "who_en": "Pau Cubarsí",
+   "who_fr": "Pau Cubarsí"
   },
   "kounde": {
    "src": "photos/kounde.jpg",
@@ -8137,7 +8175,9 @@
    "who": "جول كوندي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Senegal_16_June_2026-245.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Senegal_16_June_2026-245.jpg",
+   "who_en": "Jules Koundé",
+   "who_fr": "Jules Koundé"
   },
   "fermin": {
    "src": "photos/fermin.jpg",
@@ -8146,7 +8186,9 @@
    "who": "فيرمين لوبيز",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg",
+   "who_en": "Fermín López",
+   "who_fr": "Fermín López"
   },
   "olmo": {
    "src": "photos/olmo.jpg",
@@ -8155,7 +8197,9 @@
    "who": "داني أولمو",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Dani_Olmo_Argentina_v_Spain_19_July_2026-151.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Olmo_Argentina_v_Spain_19_July_2026-151.jpg",
+   "who_en": "Dani Olmo",
+   "who_fr": "Dani Olmo"
   },
   "ericgarcia": {
    "src": "photos/ericgarcia.jpg",
@@ -8164,7 +8208,9 @@
    "who": "إريك غارسيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Eric_Garcia_Argentina_v_Spain_19_July_2026-016.jpg",
+   "who_en": "Eric García",
+   "who_fr": "Eric García"
   },
   "alvarez": {
    "src": "photos/alvarez.jpg",
@@ -8173,7 +8219,9 @@
    "who": "خوليان ألفاريز",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Egypt_7_July_2026-056.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Alvarez_Argentina_v_Egypt_7_July_2026-056.jpg",
+   "who_en": "Julián Álvarez",
+   "who_fr": "Julián Álvarez"
   },
   "rashford": {
    "src": "photos/rashford.jpg",
@@ -8182,7 +8230,9 @@
    "who": "ماركوس راشفورد",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford_England_v_Ghana_23_June_2026-036.jpg",
+   "who_en": "Marcus Rashford",
+   "who_fr": "Marcus Rashford"
   },
   "neymar": {
    "src": "photos/neymar.jpg",
@@ -8191,7 +8241,9 @@
    "who": "نيمار",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-145.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-145.jpg",
+   "who_en": "Neymar",
+   "who_fr": "Neymar"
   },
   "bellingham": {
    "src": "photos/bellingham.jpg",
@@ -8200,7 +8252,9 @@
    "who": "جود بيلينغهام",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-015.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-015.jpg",
+   "who_en": "Jude Bellingham",
+   "who_fr": "Jude Bellingham"
   },
   "rodri": {
    "src": "photos/rodri.jpg",
@@ -8209,7 +8263,9 @@
    "who": "رودري",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-082.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-082.jpg",
+   "who_en": "Rodri",
+   "who_fr": "Rodri"
   },
   "nico": {
    "src": "photos/nico.jpg",
@@ -8218,7 +8274,9 @@
    "who": "نيكو ويليامز",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Nico_Williams_Argentina_v_Spain_19_July_2026-196.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Nico_Williams_Argentina_v_Spain_19_July_2026-196.jpg",
+   "who_en": "Nico Williams",
+   "who_fr": "Nico Williams"
   },
   "simeone": {
    "src": "photos/simeone.jpg",
@@ -8227,7 +8285,9 @@
    "who": "دييغو سيميوني",
    "author": "Carlos Delgado",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Diego_Simeone_-_01.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Simeone_-_01.jpg",
+   "who_en": "Diego Simeone",
+   "who_fr": "Diego Simeone"
   },
   "laporta": {
    "src": "photos/laporta.jpg",
@@ -8236,7 +8296,9 @@
    "who": "جوان لابورتا",
    "author": "Josep Renalias",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Joan_Laporta.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Laporta.jpg",
+   "who_en": "Joan Laporta",
+   "who_fr": "Joan Laporta"
   },
   "lisandro": {
    "src": "photos/lisandro.jpg",
@@ -8245,7 +8307,9 @@
    "who": "ليساندرو مارتينيز",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg",
+   "who_en": "Lisandro Martínez",
+   "who_fr": "Lisandro Martínez"
   },
   "yamalwilliams": {
    "src": "photos/yamalwilliams.jpg",
@@ -8254,7 +8318,9 @@
    "who": "يامال ونيكو ويليامز",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Nico_Williams_Argentina_v_Spain_19_July_2026-252.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Nico_Williams_Argentina_v_Spain_19_July_2026-252.jpg",
+   "who_en": "Yamal and Nico Williams",
+   "who_fr": "Yamal et Nico Williams"
   },
   "spainteam": {
    "src": "photos/spainteam.jpg",
@@ -8263,7 +8329,9 @@
    "who": "منتخب إسبانيا",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Spain_football_team_in_2025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_football_team_in_2025.jpg",
+   "who_en": "Spain national team",
+   "who_fr": "équipe nationale d’Espagne"
   },
   "campnou": {
    "src": "photos/campnou.jpg",
@@ -8272,7 +8340,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "christensen": {
    "src": "photos/christensen.jpg",
@@ -8281,7 +8351,9 @@
    "who": "أندرياس كريستنسن",
    "author": "Voltmetro",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_006.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_006.jpg",
+   "who_en": "Andreas Christensen",
+   "who_fr": "Andreas Christensen"
   },
   "ferranspain": {
    "src": "photos/ferranspain.jpg",
@@ -8290,7 +8362,9 @@
    "who": "فيران توريس",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-025.jpg",
+   "who_en": "Ferran Torres",
+   "who_fr": "Ferran Torres"
   },
   "ferranfrance": {
    "src": "photos/ferranfrance.jpg",
@@ -8299,7 +8373,9 @@
    "who": "فيران توريس",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-229.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ferran_Torres_France_v_Spain_7.24.26-229.jpg",
+   "who_en": "Ferran Torres",
+   "who_fr": "Ferran Torres"
   },
   "campnou2": {
    "src": "photos/campnou2.jpg",
@@ -8308,7 +8384,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(4).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(4).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou3": {
    "src": "photos/campnou3.jpg",
@@ -8317,7 +8395,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(11).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(11).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou4": {
    "src": "photos/campnou4.jpg",
@@ -8326,7 +8406,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(16).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(16).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou5": {
    "src": "photos/campnou5.jpg",
@@ -8335,7 +8417,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(3).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(3).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou6": {
    "src": "photos/campnou6.jpg",
@@ -8344,7 +8428,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(6).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(6).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou7": {
    "src": "photos/campnou7.jpg",
@@ -8353,7 +8439,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(7).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(7).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "flick2": {
    "src": "photos/flick2.jpg",
@@ -8362,7 +8450,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick3": {
    "src": "photos/flick3.jpg",
@@ -8371,7 +8461,9 @@
    "who": "هانزي فليك",
    "author": "Tomukas - Thomas Holbach",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_2006.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_2006.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick4": {
    "src": "photos/flick4.jpg",
@@ -8380,7 +8472,9 @@
    "who": "هانزي فليك",
    "author": "Steindy",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "dejong2": {
    "src": "photos/dejong2.jpg",
@@ -8389,7 +8483,9 @@
    "who": "فرينكي دي يونغ",
    "author": "El Biyo",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:De_jong_Frenkie.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:De_jong_Frenkie.jpg",
+   "who_en": "Frenkie de Jong",
+   "who_fr": "Frenkie de Jong"
   },
   "pedri3": {
    "src": "photos/pedri3.jpg",
@@ -8398,7 +8494,9 @@
    "who": "بيدري",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg",
+   "who_en": "Pedri",
+   "who_fr": "Pedri"
   },
   "pedri4": {
    "src": "photos/pedri4.jpg",
@@ -8407,7 +8505,9 @@
    "who": "بيدري",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-190.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-190.jpg",
+   "who_en": "Pedri",
+   "who_fr": "Pedri"
   },
   "neymar3": {
    "src": "photos/neymar3.jpg",
@@ -8416,7 +8516,9 @@
    "who": "نيمار",
    "author": "Granada",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg",
+   "who_en": "Neymar",
+   "who_fr": "Neymar"
   },
   "neymar4": {
    "src": "photos/neymar4.jpg",
@@ -8425,7 +8527,9 @@
    "who": "نيمار",
    "author": "مقداد مددی (Meghdad Madadi)",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Neymar_Jr._with_Al_Hilal,_3_October_2023_-_05.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Neymar_Jr._with_Al_Hilal,_3_October_2023_-_05.jpg",
+   "who_en": "Neymar",
+   "who_fr": "Neymar"
   },
   "yamal4": {
    "src": "photos/yamal4.jpg",
@@ -8434,7 +8538,9 @@
    "who": "لامين يامال",
    "author": "中国新闻社",
    "license": "CC BY 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_a_Xina_(2025).png"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_a_Xina_(2025).png",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "cubarsi3": {
    "src": "photos/cubarsi3.jpg",
@@ -8443,7 +8549,9 @@
    "who": "باو كوبارسي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-130.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-130.jpg",
+   "who_en": "Pau Cubarsí",
+   "who_fr": "Pau Cubarsí"
   },
   "fermin2": {
    "src": "photos/fermin2.jpg",
@@ -8452,7 +8560,9 @@
    "who": "فيرمين لوبيز",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg",
+   "who_en": "Fermín López",
+   "who_fr": "Fermín López"
   },
   "pedri5": {
    "src": "photos/pedri5.jpg",
@@ -8461,7 +8571,9 @@
    "who": "بيدري",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedri_Argentina_v_Spain_19_July_2026-164.jpg",
+   "who_en": "Pedri",
+   "who_fr": "Pedri"
   },
   "bellingham2": {
    "src": "photos/bellingham2.jpg",
@@ -8470,7 +8582,9 @@
    "who": "جود بيلينغهام",
    "author": "MohaESP88",
    "license": "CC BY 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_EA_Sports_2024.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_EA_Sports_2024.jpg",
+   "who_en": "Jude Bellingham",
+   "who_fr": "Jude Bellingham"
   },
   "campnou8": {
    "src": "photos/campnou8.jpg",
@@ -8479,7 +8593,9 @@
    "who": "مقر برشلونة",
    "author": "Roxymatic",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:NOU_CAMP.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:NOU_CAMP.jpg",
+   "who_en": "Barcelona headquarters",
+   "who_fr": "siège du Barça"
   },
   "campnou9": {
    "src": "photos/campnou9.jpg",
@@ -8488,7 +8604,9 @@
    "who": "ملعب كامب نو",
    "author": "Oh-Barcelona.com",
    "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou10": {
    "src": "photos/campnou10.jpg",
@@ -8497,7 +8615,9 @@
    "who": "ملعب كامب نو",
    "author": "Julia from birmingham, england",
    "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Nou_Camp_(1249225800).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Nou_Camp_(1249225800).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "metropolitano": {
    "src": "photos/metropolitano.jpg",
@@ -8506,7 +8626,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "flick5": {
    "src": "photos/flick5.jpg",
@@ -8515,7 +8637,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick6": {
    "src": "photos/flick6.jpg",
@@ -8524,7 +8648,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3165_by_Stepro.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3165_by_Stepro.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick7": {
    "src": "photos/flick7.jpg",
@@ -8533,7 +8659,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick8": {
    "src": "photos/flick8.jpg",
@@ -8542,7 +8670,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3168_by_Stepro.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3168_by_Stepro.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick9": {
    "src": "photos/flick9.jpg",
@@ -8551,7 +8681,9 @@
    "who": "هانزي فليك",
    "author": "Tomukas - Thomas Holbach",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_2006.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick_2006.jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick10": {
    "src": "photos/flick10.jpg",
@@ -8560,7 +8692,9 @@
    "who": "هانزي فليك",
    "author": "Steindy (talk) 09:25, 27 June 2011 (UTC)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(01).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick11": {
    "src": "photos/flick11.jpg",
@@ -8569,7 +8703,9 @@
    "who": "هانزي فليك",
    "author": "Steindy (talk) 09:25, 27 June 2011 (UTC)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(02).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(02).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick12": {
    "src": "photos/flick12.jpg",
@@ -8578,7 +8714,9 @@
    "who": "هانزي فليك",
    "author": "Steindy (talk) 09:25, 27 June 2011 (UTC)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(03).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-Dieter_Flick,_Germany_national_football_team_(03).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "flick13": {
    "src": "photos/flick13.jpg",
@@ -8587,7 +8725,9 @@
    "who": "هانزي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "raphinha3": {
    "src": "photos/raphinha3.jpg",
@@ -8596,7 +8736,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-133.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "raphinha4": {
    "src": "photos/raphinha4.jpg",
@@ -8605,7 +8747,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "raphinha5": {
    "src": "photos/raphinha5.jpg",
@@ -8614,7 +8758,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-208.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-208.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "raphinha6": {
    "src": "photos/raphinha6.jpg",
@@ -8623,7 +8769,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "yamal5": {
    "src": "photos/yamal5.jpg",
@@ -8632,7 +8780,9 @@
    "who": "لامين يامال",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025_(cropped2).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025_(cropped2).jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "yamal6": {
    "src": "photos/yamal6.jpg",
@@ -8641,7 +8791,9 @@
    "who": "لامين يامال",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025.jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "dejong3": {
    "src": "photos/dejong3.jpg",
@@ -8650,7 +8802,9 @@
    "who": "فرينكي دي يونغ",
    "author": "El Biyo",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:De_jong_Frenkie.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:De_jong_Frenkie.jpg",
+   "who_en": "Frenkie de Jong",
+   "who_fr": "Frenkie de Jong"
   },
   "neymar5": {
    "src": "photos/neymar5.jpg",
@@ -8659,7 +8813,9 @@
    "who": "نيمار",
    "author": "ليث الراسبي",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%85-%D8%B9%D9%85%D8%B1-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D8%AC%D9%88%D9%86%D9%8A%D9%88%D8%B1-%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%85-%D8%B9%D9%85%D8%B1-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D8%AC%D9%88%D9%86%D9%8A%D9%88%D8%B1-%D9%88%D9%8A%D9%83%D9%8A%D8%A8%D9%8A%D8%AF%D9%8A%D8%A7.jpg",
+   "who_en": "Neymar",
+   "who_fr": "Neymar"
   },
   "metropolitano2": {
    "src": "photos/metropolitano2.jpg",
@@ -8668,7 +8824,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_02.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_02.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano3": {
    "src": "photos/metropolitano3.jpg",
@@ -8677,7 +8835,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_03.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_03.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano4": {
    "src": "photos/metropolitano4.jpg",
@@ -8686,7 +8846,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_06.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_06.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano5": {
    "src": "photos/metropolitano5.jpg",
@@ -8695,7 +8857,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano6": {
    "src": "photos/metropolitano6.jpg",
@@ -8704,7 +8868,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_18.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_18.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano7": {
    "src": "photos/metropolitano7.jpg",
@@ -8713,7 +8879,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_20.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_20.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano8": {
    "src": "photos/metropolitano8.jpg",
@@ -8722,7 +8890,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Cabeza2000",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Septiembre_2022_(2).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Septiembre_2022_(2).jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano9": {
    "src": "photos/metropolitano9.jpg",
@@ -8731,7 +8901,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Cabeza2000",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Asientos_super_palco_VIP_-_Septiembre_2022_(2).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Asientos_super_palco_VIP_-_Septiembre_2022_(2).jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano10": {
    "src": "photos/metropolitano10.jpg",
@@ -8740,7 +8912,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Cabeza2000",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Septiembre_2022.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_-_Atl%C3%A9tico_de_Madrid_-_Septiembre_2022.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "metropolitano11": {
    "src": "photos/metropolitano11.jpg",
@@ -8749,7 +8923,9 @@
    "who": "ملعب أتلتيكو مدريد",
    "author": "Zarateman",
    "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_29.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_29.jpg",
+   "who_en": "Atlético Madrid stadium",
+   "who_fr": "stade de l’Atlético Madrid"
   },
   "campnou11": {
    "src": "photos/campnou11.jpg",
@@ -8758,7 +8934,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(11).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(11).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou12": {
    "src": "photos/campnou12.jpg",
@@ -8767,7 +8945,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(15).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(15).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou13": {
    "src": "photos/campnou13.jpg",
@@ -8776,7 +8956,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(16).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(16).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou14": {
    "src": "photos/campnou14.jpg",
@@ -8785,7 +8967,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(3).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(3).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou15": {
    "src": "photos/campnou15.jpg",
@@ -8794,7 +8978,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(6).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(6).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou16": {
    "src": "photos/campnou16.jpg",
@@ -8803,7 +8989,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(7).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(7).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou17": {
    "src": "photos/campnou17.jpg",
@@ -8812,7 +9000,9 @@
    "who": "ملعب كامب نو",
    "author": "Markus Unger from Vienna, Austria",
    "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2010-11-29_Clasico03_(5222087110).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2010-11-29_Clasico03_(5222087110).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou18": {
    "src": "photos/campnou18.jpg",
@@ -8821,7 +9011,9 @@
    "who": "ملعب كامب نو",
    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._Barcelona_B37.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._Barcelona_B37.jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou19": {
    "src": "photos/campnou19.jpg",
@@ -8830,7 +9022,9 @@
    "who": "ملعب كامب نو",
    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2014._M%C3%A9s_que_un_club._Camp_Nou._Barcelona_B36.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2014._M%C3%A9s_que_un_club._Camp_Nou._Barcelona_B36.jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou20": {
    "src": "photos/campnou20.jpg",
@@ -8839,7 +9033,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(392).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(392).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou21": {
    "src": "photos/campnou21.jpg",
@@ -8848,7 +9044,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(396).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(396).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou22": {
    "src": "photos/campnou22.jpg",
@@ -8857,7 +9055,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(402).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(402).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou23": {
    "src": "photos/campnou23.jpg",
@@ -8866,7 +9066,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(403).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(403).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou24": {
    "src": "photos/campnou24.jpg",
@@ -8875,7 +9077,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(416).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(416).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou25": {
    "src": "photos/campnou25.jpg",
@@ -8884,7 +9088,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(418).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(418).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou26": {
    "src": "photos/campnou26.jpg",
@@ -8893,7 +9099,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(419).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(419).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou27": {
    "src": "photos/campnou27.jpg",
@@ -8902,7 +9110,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(420).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(420).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou28": {
    "src": "photos/campnou28.jpg",
@@ -8911,7 +9121,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(427).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(427).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou29": {
    "src": "photos/campnou29.jpg",
@@ -8920,7 +9132,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(429).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(429).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou30": {
    "src": "photos/campnou30.jpg",
@@ -8929,7 +9143,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(430).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(430).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou31": {
    "src": "photos/campnou31.jpg",
@@ -8938,7 +9154,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(431).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(431).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou32": {
    "src": "photos/campnou32.jpg",
@@ -8947,7 +9165,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(432).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(432).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou33": {
    "src": "photos/campnou33.jpg",
@@ -8956,7 +9176,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(433).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(433).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou34": {
    "src": "photos/campnou34.jpg",
@@ -8965,7 +9187,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(434).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(434).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou35": {
    "src": "photos/campnou35.jpg",
@@ -8974,7 +9198,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(435).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(435).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou36": {
    "src": "photos/campnou36.jpg",
@@ -8983,7 +9209,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(436).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(436).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou37": {
    "src": "photos/campnou37.jpg",
@@ -8992,7 +9220,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(439).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(439).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou38": {
    "src": "photos/campnou38.jpg",
@@ -9001,7 +9231,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(441).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(441).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou39": {
    "src": "photos/campnou39.jpg",
@@ -9010,7 +9242,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(12).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou40": {
    "src": "photos/campnou40.jpg",
@@ -9019,7 +9253,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(17).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(17).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou41": {
    "src": "photos/campnou41.jpg",
@@ -9028,7 +9264,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(4).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(4).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou42": {
    "src": "photos/campnou42.jpg",
@@ -9037,7 +9275,9 @@
    "who": "ملعب كامب نو",
    "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(8).JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(8).JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou43": {
    "src": "photos/campnou43.jpg",
@@ -9046,7 +9286,9 @@
    "who": "ملعب كامب نو",
    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou44": {
    "src": "photos/campnou44.jpg",
@@ -9055,7 +9297,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(423).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(423).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou45": {
    "src": "photos/campnou45.jpg",
@@ -9064,7 +9308,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(438).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(438).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou46": {
    "src": "photos/campnou46.jpg",
@@ -9073,7 +9319,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(440).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(440).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou47": {
    "src": "photos/campnou47.jpg",
@@ -9082,7 +9330,9 @@
    "who": "ملعب كامب نو",
    "author": "Niels Broekzitter from Piershil, The Netherlands",
    "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_2006_(2844658649).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_2006_(2844658649).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "yamal7": {
    "src": "photos/yamal7.jpg",
@@ -9091,7 +9341,9 @@
    "who": "لامين يامال",
    "author": "Biso",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025_(cropped2).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_in_2025_(cropped2).jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "yamal8": {
    "src": "photos/yamal8.jpg",
@@ -9100,7 +9352,9 @@
    "who": "لامين يامال",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Lucas_Digne_France_v_Spain_7.24.26-157.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Lucas_Digne_France_v_Spain_7.24.26-157.jpg",
+   "who_en": "Lamine Yamal",
+   "who_fr": "Lamine Yamal"
   },
   "felix": {
    "src": "photos/felix.jpg",
@@ -9109,7 +9363,9 @@
    "who": "جواو فيليكس",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Joao_Felix_Croatia_v_Portugal_2_July_2026-007.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Joao_Felix_Croatia_v_Portugal_2_July_2026-007.jpg",
+   "who_en": "João Félix",
+   "who_fr": "João Félix"
   },
   "rodri2": {
    "src": "photos/rodri2.jpg",
@@ -9118,7 +9374,9 @@
    "who": "رودري هيرنانديز",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-082.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-082.jpg",
+   "who_en": "Rodri Hernández",
+   "who_fr": "Rodri Hernández"
   },
   "hamza": {
    "src": "photos/hamza.jpg",
@@ -9127,7 +9385,9 @@
    "who": "حمزة عبد الكريم",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg",
+   "who_en": "Hamza Abdelkarim",
+   "who_fr": "Hamza Abdelkarim"
   },
   "kroupi": {
    "src": "photos/kroupi.jpg",
@@ -9136,7 +9396,9 @@
    "who": "إيلي جونيور كروبي",
    "author": "Timmy96",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Eli_Junior_Kroupi_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Eli_Junior_Kroupi_(cropped).jpg",
+   "who_en": "Eli Junior Kroupi",
+   "who_fr": "Eli Junior Kroupi"
   },
   "upamecano": {
    "src": "photos/upamecano.jpg",
@@ -9145,7 +9407,9 @@
    "who": "دايوت أوباميكانو",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Norway_26_June_26-056.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Norway_26_June_26-056.jpg",
+   "who_en": "Dayot Upamecano",
+   "who_fr": "Dayot Upamecano"
   },
   "masia": {
    "src": "photos/masia.jpg",
@@ -9154,7 +9418,9 @@
    "who": "لا ماسيا",
    "author": "Enric",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:027_La_Masia,_centre_de_formaci%C3%B3_Oriol_Tort,_ciutat_esportiva_Joan_Gamper_(Sant_Joan_Desp%C3%AD).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:027_La_Masia,_centre_de_formaci%C3%B3_Oriol_Tort,_ciutat_esportiva_Joan_Gamper_(Sant_Joan_Desp%C3%AD).jpg",
+   "who_en": "La Masia",
+   "who_fr": "La Masia"
   },
   "montjuic": {
    "src": "photos/montjuic.jpg",
@@ -9163,7 +9429,9 @@
    "who": "الملعب الأولمبي لويس كومبانيس",
    "author": "Ank Kumar",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona,_Spain_-_Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_(_Estadi_Ol%C3%ADmpic_Llu%C3%ADs_Companys_)_Ank_Kumar_Infosys_Limited_01.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona,_Spain_-_Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_(_Estadi_Ol%C3%ADmpic_Llu%C3%ADs_Companys_)_Ank_Kumar_Infosys_Limited_01.jpg",
+   "who_en": "Lluís Companys Olympic Stadium",
+   "who_fr": "stade olympique Lluís Companys"
   },
   "araujo": {
    "src": "photos/araujo.jpg",
@@ -9172,7 +9440,9 @@
    "who": "رونالد أراوخو",
    "author": "Govern de Catalunya",
    "license": "Attribution (Govern de Catalunya)",
-   "page": "https://commons.wikimedia.org/wiki/File:Ronald_Araujo_i_Gavi_amb_els_polos_de_passeig_que_inclouen_la_marca_Catalunya_(28-07-2023)_(Ronald_Ara%C3%BAjo).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Ronald_Araujo_i_Gavi_amb_els_polos_de_passeig_que_inclouen_la_marca_Catalunya_(28-07-2023)_(Ronald_Ara%C3%BAjo).jpg",
+   "who_en": "Ronald Araújo",
+   "who_fr": "Ronald Araújo"
   },
   "luisenrique": {
    "src": "photos/luisenrique.jpg",
@@ -9181,7 +9451,9 @@
    "who": "لويس إنريكي",
    "author": "Lluís (Flickr)",
    "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Luis_Enrique_2014.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Luis_Enrique_2014.jpg",
+   "who_en": "Luis Enrique",
+   "who_fr": "Luis Enrique"
   },
   "porro": {
    "src": "photos/porro.jpg",
@@ -9190,7 +9462,9 @@
    "who": "بيدرو بورو",
    "author": "Berlination (Wikimedia Commons)",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Porro_Argentina_v_Spain_19_July_2026-172.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Porro_Argentina_v_Spain_19_July_2026-172.jpg",
+   "who_en": "Pedro Porro",
+   "who_fr": "Pedro Porro"
   },
   "gavi2": {
    "src": "photos/gavi2.jpg",
@@ -9199,7 +9473,9 @@
    "who": "غافي",
    "author": "Bryan Berlin (Berlination, Wikimedia Commons)",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Gavi_France_v_Spain_7.24.26-276.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Gavi_France_v_Spain_7.24.26-276.jpg",
+   "who_en": "Gavi",
+   "who_fr": "Gavi"
   },
   "ciutat": {
    "src": "photos/ciutat.jpg",
@@ -9208,7 +9484,9 @@
    "who": "المدينة الرياضية خوان غامبر",
    "author": "Jordiferrer",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Ciutat_Esportiva_Joan_Gamper-2.JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:Ciutat_Esportiva_Joan_Gamper-2.JPG",
+   "who_en": "Joan Gamper training city",
+   "who_fr": "cité sportive Joan Gamper"
   },
   "estadijc": {
    "src": "photos/estadijc.jpg",
@@ -9217,7 +9495,9 @@
    "who": "إستادي يوهان كرويف",
    "author": "Wilnel José Verdú Guerrero",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Estadi_Johan_Cruyff.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Estadi_Johan_Cruyff.jpg",
+   "who_en": "Johan Cruyff Stadium",
+   "who_fr": "stade Johan Cruyff"
   },
   "romareda": {
    "src": "photos/romareda.jpg",
@@ -9226,7 +9506,9 @@
    "who": "ملعب لا روماريدا",
    "author": "Migueltrzn",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:La_Romareda_en_d%C3%ADa_de_partido.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:La_Romareda_en_d%C3%ADa_de_partido.jpg",
+   "who_en": "La Romareda stadium",
+   "who_fr": "stade La Romareda"
   },
   "yurialberto": {
    "alt": "يوري ألبرتو",
@@ -9235,7 +9517,9 @@
    "author": "ويكيميديا كومنز",
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:Yuri-Alberto-Corinthians-2024.jpg",
-   "src": "photos/yurialberto.jpg"
+   "src": "photos/yurialberto.jpg",
+   "who_en": "Yuri Alberto",
+   "who_fr": "Yuri Alberto"
   },
   "raphinha7": {
    "src": "https://barcatoday.github.io/barca-data/photos/raphinha7.jpg",
@@ -9244,7 +9528,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "raphinha8": {
    "src": "https://barcatoday.github.io/barca-data/photos/raphinha8.jpg",
@@ -9253,7 +9539,9 @@
    "who": "رافينيا",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-181.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-181.jpg",
+   "who_en": "Raphinha",
+   "who_fr": "Raphinha"
   },
   "flick14": {
    "src": "https://barcatoday.github.io/barca-data/photos/flick14.jpg",
@@ -9262,7 +9550,9 @@
    "who": "هانسي فليك",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Hansi_Flick_2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3166_by_Stepro_(cropped).jpg",
+   "who_en": "Hansi Flick",
+   "who_fr": "Hansi Flick"
   },
   "alonso": {
    "src": "https://barcatoday.github.io/barca-data/photos/alonso.jpg",
@@ -9271,7 +9561,9 @@
    "who": "ماركوس ألونسو",
    "author": "Debs Coady",
    "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_20170114.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Alonso_20170114.jpg",
+   "who_en": "Marcos Alonso",
+   "who_fr": "Marcos Alonso"
   },
   "rodriwc": {
    "src": "https://barcatoday.github.io/barca-data/photos/rodriwc.jpg",
@@ -9280,7 +9572,9 @@
    "who": "رودري",
    "author": "Carlos Teixidor Cadenas",
    "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Celebrando_ganar_la_Copa_Mundial_de_F%C3%BAtbol_de_2026._Rodri_Hern%C3%A1ndez_en_Madrid.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Celebrando_ganar_la_Copa_Mundial_de_F%C3%BAtbol_de_2026._Rodri_Hern%C3%A1ndez_en_Madrid.jpg",
+   "who_en": "Rodri",
+   "who_fr": "Rodri"
   },
   "gavi9": {
    "src": "https://barcatoday.github.io/barca-data/photos/gavi9.jpg",
@@ -9289,7 +9583,9 @@
    "who": "غافي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-329.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Gavi_Argentina_v_Spain_19_July_2026-329.jpg",
+   "who_en": "Gavi",
+   "who_fr": "Gavi"
   },
   "kounde2": {
    "src": "https://barcatoday.github.io/barca-data/photos/kounde2.jpg",
@@ -9298,7 +9594,9 @@
    "who": "جول كوندي",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Spain_7.24.26-193.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Jules_Kounde_France_v_Spain_7.24.26-193.jpg",
+   "who_en": "Jules Koundé",
+   "who_fr": "Jules Koundé"
   },
   "pep23": {
    "src": "https://barcatoday.github.io/barca-data/photos/pep23.jpg",
@@ -9307,7 +9605,9 @@
    "who": "بيب غوارديولا",
    "author": "Steffen Prößdorf",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2642.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2642.jpg",
+   "who_en": "Pep Guardiola",
+   "who_fr": "Pep Guardiola"
   },
   "adeyemi": {
    "src": "https://barcatoday.github.io/barca-data/photos/adeyemi.jpg",
@@ -9316,7 +9616,9 @@
    "who": "كريم أديمي",
    "author": "Анна Джалалян",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Karim_Adeyemi_(Red_Bull_Salzburg,_01.12.2020).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Karim_Adeyemi_(Red_Bull_Salzburg,_01.12.2020).jpg",
+   "who_en": "Karim Adeyemi",
+   "who_fr": "Karim Adeyemi"
   },
   "turpin": {
    "src": "https://barcatoday.github.io/barca-data/photos/turpin.jpg",
@@ -9325,7 +9627,9 @@
    "who": "كليمان توربان",
    "author": "Rolandhino1",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_98.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_EURO_qualifiers_Sweden_vs_Spain_20191015_98.jpg",
+   "who_en": "Clément Turpin",
+   "who_fr": "Clément Turpin"
   },
   "kovacic": {
    "src": "https://barcatoday.github.io/barca-data/photos/kovacic.jpg",
@@ -9334,7 +9638,9 @@
    "who": "ماتيو كوفاتشيتش",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-134.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-134.jpg",
+   "who_en": "Mateo Kovačić",
+   "who_fr": "Mateo Kovačić"
   },
   "cancelo": {
    "src": "https://barcatoday.github.io/barca-data/photos/cancelo.jpg",
@@ -9343,7 +9649,9 @@
    "who": "جواو كانسيلو",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Croatia_v_Portugal_2_July_2026-192.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Joao_Cancelo_Croatia_v_Portugal_2_July_2026-192.jpg",
+   "who_en": "João Cancelo",
+   "who_fr": "João Cancelo"
   },
   "campnou48": {
    "src": "https://barcatoday.github.io/barca-data/photos/campnou48.jpg",
@@ -9352,7 +9660,9 @@
    "who": "ملعب كامب نو",
    "author": "IonutDragu",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(421).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_panoramio_(421).jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou49": {
    "src": "https://barcatoday.github.io/barca-data/photos/campnou49.jpg",
@@ -9361,7 +9671,9 @@
    "who": "ملعب كامب نو",
    "author": "SimpleObjects-9ei",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_under_renovation_-_Sept._21,_2025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_under_renovation_-_Sept._21,_2025.jpg",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "campnou50": {
    "src": "https://barcatoday.github.io/barca-data/photos/campnou50.jpg",
@@ -9370,7 +9682,9 @@
    "who": "ملعب كامب نو",
    "author": "Darz Mol",
    "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_FC_Barcelona.JPG"
+   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_FC_Barcelona.JPG",
+   "who_en": "Camp Nou",
+   "who_fr": "Camp Nou"
   },
   "sardinero": {
    "src": "https://barcatoday.github.io/barca-data/photos/sardinero.jpg",
@@ -9379,7 +9693,9 @@
    "who": "ملعب إل ساردينيرو",
    "author": "Tony Rotondas",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Fachada_oeste_Campos_de_Sport_de_El_Sardinero.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Fachada_oeste_Campos_de_Sport_de_El_Sardinero.jpg",
+   "who_en": "El Sardinero stadium",
+   "who_fr": "stade El Sardinero"
   },
   "giay": {
    "src": "https://barcatoday.github.io/barca-data/photos/giay.jpg",
@@ -9388,7 +9704,9 @@
    "who": "أغوستين جياي",
    "author": "NullReason",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Agustin-giay-palmeiras-internacional-sep2025.jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Agustin-giay-palmeiras-internacional-sep2025.jpg",
+   "who_en": "Agustín Giay",
+   "who_fr": "Agustín Giay"
   },
   "rodri4": {
    "src": "https://barcatoday.github.io/barca-data/photos/rodri4.jpg",
@@ -9397,7 +9715,9 @@
    "who": "رودري",
    "author": "Bryan Berlin",
    "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-163_(cropped).jpg"
+   "page": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-163_(cropped).jpg",
+   "who_en": "Rodri",
+   "who_fr": "Rodri"
   }
  },
  "updatedAt": "2026-12-07T12:52:00Z",

@@ -6,6 +6,7 @@ var TWIN=/_(en|fr|arz|ary|arq)$/;function loc(o){if(Array.isArray(o))return o.ma
 function nt(n){var e=n.nodeType===1?n:n.parentNode;return e&&e.closest&&e.closest('[data-nt]')}
 function trNode(n){if(nt(n))return;var v=n.nodeValue;if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)n.nodeValue=t}}
 function trTree(root){if(LANG==='ar'||!root)return;if(root.nodeType===3){trNode(root);return}if(root.nodeType!==1||nt(root))return;var w=document.createTreeWalker(root,4),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(trNode);var at=['aria-label','placeholder','alt','title'];(root.querySelectorAll?root.querySelectorAll('[aria-label],[placeholder],[alt],[title]'):[]).forEach(function(x){at.forEach(function(a){var v=x.getAttribute(a);if(v&&/[\u0600-\u06FF]/.test(v)){var t=window.TRX(v);if(t!==v)x.setAttribute(a,t)}})})}
+function pn(p){return (LANG==='ar')?((p&&(p.ar||p.name))||''):((p&&(p.name||p.ar))||'')}
 function setLang(l){LANG=l;window.__LANG=l;try{localStorage.setItem('barca-lang',l)}catch(x){}var h=document.documentElement,M=LANGS[l];h.lang=M.h;h.dir=M.d;var ltr=M.d==='ltr';h.classList.toggle('en',ltr);h.classList.toggle('fr',l==='fr');try{var cn=document.querySelector('link[rel=canonical]'),ou=document.querySelector('meta[property="og:url"]'),u='https://barcatoday.github.io/barca-data/'+(l==='ar'?'':'?lang='+l);if(cn)cn.href=u;if(ou)ou.content=u}catch(x){}var AT='برشلونة اليوم | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربية';document.title=l==='en'?'Barça Today | Barcelona news, fixtures, results and stories':(l==='ar'?AT:window.TRX(AT));var lb=document.getElementById('lg');if(lb)lb.textContent=M.c}
 setLang(LANG);
 function mc(f){if(f.mecca)return f.mecca;var s=f.spain||'';var p=s.split(':').map(Number);if(p.length<2||isNaN(p[0]))return '';var x=(p[0]*60+p[1]+120)%1440;return ('0'+Math.floor(x/60)).slice(-2)+':'+('0'+x%60).slice(-2)}
@@ -339,13 +340,13 @@ var SCLBL={goals:'الأهداف',assists:'الصناعة',apps:'المشارك�
 var SCSORT='goals';
 function scVal(p,k){var x=(p&&p.s)||{};return x[SCK[k]]||0}
 function scSorted(k){return (ST().squad||[]).slice().sort(function(a,b){return scVal(b,k)-scVal(a,k)||scVal(b,'goals')-scVal(a,'goals')||scVal(b,'assists')-scVal(a,'assists')})}
-function scInit(p){var n=String(p.ar||p.name||'?');return n.slice(0,1)}
+function scInit(p){var n=String(pn(p)||'?');return n.slice(0,1)}
 function scRow(p,i,k){var s=p.s||{},me=k==='goals'?' pts':'',ma=k==='assists'?' pts':'';
  return '<tr><td class="pos"><span class="sc-r'+(i<3?' r'+(i+1):'')+'">'+(i+1)+'</span></td>'
- +'<td class="tm"><a class="sc-p" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="sc-i">'+e(scInit(p))+'</span>')+'<span class="sc-n"><b>'+e(p.ar||p.name)+'</b><small>'+e(p.name||'')+'</small></span></a></td>'
+ +'<td class="tm"><a class="sc-p" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(pn(p))+'" loading="lazy" decoding="async">':'<span class="sc-i">'+e(scInit(p))+'</span>')+'<span class="sc-n"><b>'+e(pn(p))+'</b><small>'+e(p.name||'')+'</small></span></a></td>'
  +'<td class="pos sc-x">'+e(posAr(p))+'</td><td class="sc-c-apps">'+num(s.appearances)+'</td><td class="'+me.trim()+'">'+num(s.totalGoals)+'</td><td class="'+ma.trim()+'">'+num(s.goalAssists)+'</td><td class="sc-x sc-c-mins">'+num(s.minutes)+'</td></tr>'}
 function scHero(){var L=scSorted('goals'),p=L[0];if(!p)return '';var s=p.s||{};
- return '<div class="schero"><a class="schimg" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="sc-i big">'+e(scInit(p))+'</span>')+'</a><div class="schb"><span class="badge">هداف الفريق</span><h3><a href="#/player/'+e(p.id)+'">'+e(p.ar||p.name)+'</a></h3><div class="schn"><div><b>'+num(s.totalGoals)+'</b><span>هدف</span></div><div><b>'+num(s.goalAssists)+'</b><span>صناعة</span></div><div><b>'+num(s.appearances)+'</b><span>مباراة</span></div><div><b>'+num(s.minutes)+'</b><span>دقيقة</span></div></div></div></div>'}
+ return '<div class="schero"><a class="schimg" href="#/player/'+e(p.id)+'">'+(p.img?'<img src="'+e(p.img)+'" alt="'+e(pn(p))+'" loading="lazy" decoding="async">':'<span class="sc-i big">'+e(scInit(p))+'</span>')+'</a><div class="schb"><span class="badge">هداف الفريق</span><h3><a href="#/player/'+e(p.id)+'">'+e(pn(p))+'</a></h3><div class="schn"><div><b>'+num(s.totalGoals)+'</b><span>هدف</span></div><div><b>'+num(s.goalAssists)+'</b><span>صناعة</span></div><div><b>'+num(s.appearances)+'</b><span>مباراة</span></div><div><b>'+num(s.minutes)+'</b><span>دقيقة</span></div></div></div></div>'}
 function scChips(){var out='';for(var k in SCK){out+='<button type="button" data-k="'+k+'"'+(k===SCSORT?' class="on"':'')+'>'+SCLBL[k]+'</button>'}return '<div class="chips" id="scchips">'+out+'</div>'}
 function scTable(){return '<div class="tblcard"><div class="tblwrap"><table class="tbl sctbl'+(SCSORT==='mins'?' mins':'')+'" id="sctbl"><thead><tr><th>#</th><th>اللاعب</th><th class="sc-x">المركز</th><th class="sc-c-apps">لعب</th><th>أهداف</th><th>صناعة</th><th class="sc-x sc-c-mins">دقائق</th></tr></thead><tbody id="scbody">'+scSorted(SCSORT).map(function(p,i){return scRow(p,i,SCSORT)}).join('')+'</tbody></table></div><div class="tblfoot"><span>المصدر: ESPN · إحصائيات الدوري الإسباني</span><span>'+e(stDate())+'</span></div></div>'}
 function scorersPage(){setTimeout(initScorers,0);
@@ -390,8 +391,8 @@ function seo(){if(LANG!=='ar')return;
   desc=MM?('صور لاعبي '+MM.home+' ضد '+MM.away+' المتاحة بترخيص حر، ومع كل صورة اسم المصوّر والترخيص.'):'صور لاعبي برشلونة ومدربيه المتاحة على الموقع بترخيص حر من ويكيميديا كومنز، ومع كل صورة اسم المصوّر والترخيص.';
   canon=BASE+'#'+r;graph.push(crumbLD([[SITE,''],['صور اللاعبين','/gallery']]))}
  else if(r.indexOf('/player/')===0){var pm=r.match(/^\/player\/(\d+)$/),PP=pm?pById(pm[1]):null;
-  if(PP){var pps=PP.s||{};title=(PP.ar||PP.name)+' | '+SITE;
-   desc=(PP.ar||PP.name)+' — '+posAr(PP)+(pps.appearances!=null?' · '+pps.appearances+' مباريات':'')+(pps.totalGoals!=null?' · '+pps.totalGoals+' أهداف':'')+' مع برشلونة في الدوري الإسباني.';
+  if(PP){var pps=PP.s||{};title=(pn(PP)||PP.name||'')+' | '+SITE;
+   desc=(pn(PP)||PP.name||'')+' — '+posAr(PP)+(pps.appearances!=null?' · '+pps.appearances+' مباريات':'')+(pps.totalGoals!=null?' · '+pps.totalGoals+' أهداف':'')+' مع برشلونة في الدوري الإسباني.';
    img=PP.photo?absImg(PP.photo):null;canon=BASE+'#/player/'+PP.id;
    if(img)graph.push({"@type":"Person","name":PP.name||PP.ar,"alternateName":PP.ar,"image":[img],"url":canon,"jobTitle":posAr(PP)});
    graph.push(crumbLD([[SITE,''],['الفريق','/squad'],[PP.ar||PP.name,'/player/'+PP.id]]))}}
@@ -414,7 +415,7 @@ function initAds(){var A=window.ADS;if(!A||!A.enabled||!A.client)return;
  Array.prototype.forEach.call(document.querySelectorAll('.adsbygoogle'),function(){try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(x){}})}
 /* ===== extra games: guess the player, quick quiz ===== */
 function gShuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
-function gPool(){return (ST().squad||[]).filter(function(p){return p&&p.ar&&p.s&&(p.s.appearances||0)>0})}
+function gPool(){return (ST().squad||[]).filter(function(p){return p&&pn(p)&&p.s&&(p.s.appearances||0)>0})}
 function gBest(k){return +(localStorage.getItem(k)||0)}
 function gSetBest(k,v){if(v>gBest(k)){try{localStorage.setItem(k,String(v))}catch(x){}}return gBest(k)}
 var CCAR={Belgium:'بلجيكا',Brazil:'البرازيل',Croatia:'كرواتيا',Denmark:'الدنمارك',Egypt:'مصر',England:'إنجلترا',France:'فرنسا',Germany:'ألمانيا',Israel:'إسرائيل',Netherlands:'هولندا',Poland:'بولندا',Portugal:'البرتغال',Spain:'إسبانيا',Sweden:'السويد'};
@@ -427,7 +428,7 @@ function initGuess(){var q=document.getElementById('gq');if(!q)return;var op=doc
   op.innerHTML=opts.map(function(nm,i){return '<button type="button" data-i="'+i+'">'+e(nm)+'</button>'}).join('')}
  function nextRound(){if(round>=GQN){finish();return}locked=false;fb.textContent='';nx.style.display='none';
   var rest=pool.filter(function(p){return p!==target});target=rest[Math.floor(Math.random()*rest.length)]||pool[0];
-  var others=gShuffle(pool.filter(function(p){return p!==target})).slice(0,3).map(function(p){return p.ar});
+  var others=gShuffle(pool.filter(function(p){return p!==target})).slice(0,3).map(function(p){return pn(p)});
   opts=gShuffle([target.ar].concat(others));paint();
   Array.prototype.forEach.call(op.querySelectorAll('button'),function(b){b.onclick=function(){
    if(locked)return;locked=true;var ok=b.textContent===target.ar;if(ok)score++;
@@ -441,14 +442,14 @@ function initGuess(){var q=document.getElementById('gq');if(!q)return;var op=doc
 var QQN=6;
 function quizCard(){return '<div class="card gm"><div class="b"><h3 class="gt">اختبار سريع</h3><p class="gmin">ستة أسئلة من أرقام الفريق هذا الموسم. كل الأرقام من إحصائيات ESPN نفسها التي في صفحات الموقع.</p><div class="gq" id="zq">اضغط «ابدأ» للعب</div><div class="gopts" id="zopts"></div><p class="gfb" id="zfb"></p><button class="gbtn" id="znext">ابدأ</button><p class="sm" id="zbest">أفضل نتيجة لك: '+gBest('qq_best')+' من '+QQN+'</p></div></div>'}
 function quizBank(){var Q=[],S=ST(),sq=gPool(),st=(S.standings||[]).filter(function(r){return String(r.id)==='83'||/barcelona/i.test(r.name||'')})[0],res=(D.results||[])[0],fx=(D.fixtures||[])[0];
- if(sq.length>=4){var top=sq.slice().sort(function(a,b){return (b.s.totalGoals||0)-(a.s.totalGoals||0)})[0];var bad=gShuffle(sq.filter(function(p){return p!==top})).slice(0,3).map(function(p){return p.ar});
-  Q.push({q:'من هو هداف الفريق في الدوري هذا الموسم؟',o:gShuffle([top.ar].concat(bad)),a:top.ar,why:top.ar+' سجّل '+num(top.s.totalGoals)+' هدفًا.'});
-  var most=sq.slice().sort(function(a,b){return (b.s.appearances||0)-(a.s.appearances||0)})[0];var bad2=gShuffle(sq.filter(function(p){return p!==most})).slice(0,3).map(function(p){return p.ar});
-  Q.push({q:'من لعب أكثر مباريات هذا الموسم؟',o:gShuffle([most.ar].concat(bad2)),a:most.ar,why:most.ar+' لعب '+num(most.s.appearances)+' مباراة.'});
-  var as=sq.slice().sort(function(a,b){return (b.s.goalAssists||0)-(a.s.goalAssists||0)})[0];var bad3=gShuffle(sq.filter(function(p){return p!==as})).slice(0,3).map(function(p){return p.ar});
+ if(sq.length>=4){var top=sq.slice().sort(function(a,b){return (b.s.totalGoals||0)-(a.s.totalGoals||0)})[0];var bad=gShuffle(sq.filter(function(p){return p!==top})).slice(0,3).map(function(p){return pn(p)});
+  Q.push({q:'من هو هداف الفريق في الدوري هذا الموسم؟',o:gShuffle([pn(top)].concat(bad.map(pn))),a:pn(top),why:pn(top)+' سجّل '+num(top.s.totalGoals)+' هدفًا.'});
+  var most=sq.slice().sort(function(a,b){return (b.s.appearances||0)-(a.s.appearances||0)})[0];var bad2=gShuffle(sq.filter(function(p){return p!==most})).slice(0,3).map(function(p){return pn(p)});
+  Q.push({q:'من لعب أكثر مباريات هذا الموسم؟',o:gShuffle([most.ar].concat(bad2)),a:pn(most),why:pn(most)+' لعب '+num(most.s.appearances)+' مباراة.'});
+  var as=sq.slice().sort(function(a,b){return (b.s.goalAssists||0)-(a.s.goalAssists||0)})[0];var bad3=gShuffle(sq.filter(function(p){return p!==as})).slice(0,3).map(function(p){return pn(p)});
   Q.push({q:'من أكثر لاعب صناعةً للأهداف هذا الموسم؟',o:gShuffle([as.ar].concat(bad3)),a:as.ar,why:as.ar+' صنع '+num(as.s.goalAssists)+' هدفًا.'});
   var rp=sq[Math.floor(Math.random()*sq.length)];var posAr1=posAr(rp);var others=gShuffle(['حارس مرمى','مدافع','وسط','مهاجم'].filter(function(x){return x!==posAr1})).slice(0,3);
-  Q.push({q:'في أي مركز يلعب '+rp.ar+'؟',o:gShuffle([posAr1].concat(others)),a:posAr1,why:rp.ar+' — '+posAr1+'.'})}
+  Q.push({q:'في أي مركز يلعب '+pn(rp)+'؟',o:gShuffle([posAr1].concat(others)),a:posAr1,why:pn(rp)+' — '+posAr1+'.'})}
  if(st&&st.pts!=null){var v=st.pts;Q.push({q:'كم نقطة جمعها برشلونة في الليجا هذا الموسم؟',o:gShuffle([String(v),String(v+3),String(v-3),String(v+6)]),a:String(v),why:'برشلونة جمع '+v+' نقطة في '+st.p+' مباراة.'})}
  if(st&&st.gf!=null){var g=st.gf;Q.push({q:'كم هدفًا سجّل برشلونة في الليجا هذا الموسم؟',o:gShuffle([String(g),String(g+4),String(g-5),String(g+9)]),a:String(g),why:'سجّل '+g+' هدفًا واستقبل '+st.ga+'.'})}
  if(res){var sc=String(res.score||'').split('-').map(function(x){return parseInt(x,10)});if(sc.length===2&&!isNaN(sc[0])&&!isNaN(sc[1])){var win=sc[0]>sc[1]?res.home:sc[1]>sc[0]?res.away:'تعادل';var others2=gShuffle([res.home,res.away,'تعادل'].filter(function(x){return x!==win}));
@@ -510,8 +511,8 @@ function fToggle(id){var a=fGet(),k=String(id),i=a.indexOf(k);if(i>-1)a.splice(i
 function fLast(p){return gNorm(String((p.ar||p.name||'')).split(' ').pop().trim())}
 function fNews(ps){var out=[],seen={};nNew().forEach(function(n){var t=gNorm(n.title);for(var i=0;i<ps.length;i++){var nm=fLast(ps[i]);if(nm.length>2&&t.indexOf(nm)>-1&&!seen[n.id]){seen[n.id]=1;out.push(n);break}}});return out}
 function followStrip(){var ids=fGet();if(!ids.length)return '';var ps=ids.map(function(id){return pById(id)}).filter(Boolean);if(!ps.length)return '';
- var chips=ps.map(function(p){var s=p.s||{};var im=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'" loading="lazy">':'<span class="fmono">'+e(p.jersey||'')+'</span>';
-  return '<div class="fchip"><a class="fl" href="#/player/'+p.id+'"><span class="fimg">'+im+'</span><span class="fn">'+e(p.ar||p.name)+'<small>'+posAr(p)+(s.appearances!=null?' · '+num(s.appearances)+' ظهور':'')+'</small></span></a><button class="fx" data-id="'+p.id+'" aria-label="إلغاء المتابعة">×</button></div>'}).join('');
+ var chips=ps.map(function(p){var s=p.s||{};var im=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(pn(p))+'" loading="lazy">':'<span class="fmono">'+e(p.jersey||'')+'</span>';
+  return '<div class="fchip"><a class="fl" href="#/player/'+p.id+'"><span class="fimg">'+im+'</span><span class="fn">'+e(pn(p))+'<small>'+posAr(p)+(s.appearances!=null?' · '+num(s.appearances)+' ظهور':'')+'</small></span></a><button class="fx" data-id="'+p.id+'" aria-label="إلغاء المتابعة">×</button></div>'}).join('');
  var nw=fNews(ps).slice(0,4);
  return '<section class="fstrip" id="fstrip"><h2><span class="fstar">★</span> لاعبوك المتابعون<span class="fct">'+ps.length+'</span></h2><div class="fchips">'+chips+'</div>'+(nw.length?'<div class="fnews">'+nw.map(function(n){return '<a href="#/article/'+n.id+'">'+e(n.title)+'<span class="fsrc">'+e(n.source)+'</span></a>'}).join('')+'</div>':'<p class="femp">لا توجد أخبار جديدة عنهم الآن.</p>')+'</section>'}
 function initFollow(){var b=document.getElementById('fbtn');if(b&&!b.onclick){b.onclick=function(){var on=fToggle(b.getAttribute('data-id'));b.className='fbtn'+(on?' on':'');b.textContent=on?'★ متابَع':'☆ متابعة اللاعب';render0()}}
@@ -587,7 +588,7 @@ function matchStats(id){
 }
 /* ===== league round scores, live from the same ESPN scoreboard (item 16) ===== */
 var LGTM={'Real Madrid':'ريال مدريد','Barcelona':'برشلونة','Atlético Madrid':'أتلتيكو مدريد','Atletico Madrid':'أتلتيكو مدريد','Athletic Club':'أتلتيك بلباو','Athletic Bilbao':'أتلتيك بلباو','Real Sociedad':'ريال سوسيداد','Villarreal':'فياريال','Real Betis':'ريال بيتيس','Sevilla':'إشبيلية','Valencia':'فالنسيا','Girona':'جيرونا','Celta Vigo':'سيلتا فيغو','Osasuna':'أوساسونا','Mallorca':'مايوركا','Rayo Vallecano':'رايو فاييكانو','Getafe':'خيتافي','Alavés':'ألافيس','Alaves':'ألافيس','Espanyol':'إسبانيول','Elche':'إلتشي','Levante':'ليفانتي','Real Oviedo':'ريال أوفييدو','Racing Santander':'راسينغ سانتاندير','Deportivo La Coruña':'ديبورتيفو لا كورونيا','Deportivo':'ديبورتيفو لا كورونيا','Sporting Gijón':'سبورتينغ خيخون','Real Zaragoza':'ريال سرقسطة','Málaga':'مالقة','Granada':'غرناطة','Cádiz':'قادش','Almería':'ألميريا','Tenerife':'تينيريفي','Huesca':'هويسكا','Leganés':'ليغانيس','Albacete':'ألباسيتي','Eibar':'إيبار','Mirandés':'ميرانديس','Castellón':'كاستيون','Burgos':'بورغوس','Córdoba':'قرطبة','Real Sociedad B':'ريال سوسيداد ب'};
-function lgTeam(n){return LGTM[n]||n}
+function lgTeam(n){return (LANG==='ar')?(LGTM[n]||n):n}
 function lgRow(ev){
  var c=(ev.competitions||[])[0]||{},st=c.status||{},comp=c.competitors||[];
  var hm=comp.filter(function(x){return x.homeAway==='home'})[0]||comp[0]||{},aw=comp.filter(function(x){return x.homeAway==='away'})[0]||comp[1]||{};
@@ -622,7 +623,7 @@ function pvRow(arName){var st=(window.STATS&&window.STATS.standings)||[],en=LGTR
  for(var i=0;i<st.length;i++){var x=st[i];if(x.name===en||x.short===en||x.abbr===en)return x}return null}
 function pvBarca(){var st=(window.STATS&&window.STATS.standings)||[];for(var i=0;i<st.length;i++){if(String(st[i].id)==='83')return st[i]}return null}
 function pvTop(){var sq=(window.STATS&&window.STATS.squad)||[],best=null;
- sq.forEach(function(p){var g=(p.s||{}).totalGoals;if(g==null||+g<=0)return;if(!best||+g>+best.g)best={ar:p.ar||p.name,g:+g}});return best}
+ sq.forEach(function(p){var g=(p.s||{}).totalGoals;if(g==null||+g<=0)return;if(!best||+g>+best.g)best={ar:pn(p),g:+g}});return best}
 function pvW(n){return n===1?'فوز':(n===2?'فوزان':(n<=10?n+' انتصارات':n+' انتصارًا'))}
 function pvD(n){return n===1?'تعادل':(n===2?'تعادلان':(n<=10?n+' تعادلات':n+' تعادلًا'))}
 function pvL(n){return n===1?'خسارة':(n===2?'خسارتان':(n<=10?n+' خسائر':n+' خسارة'))}
@@ -685,8 +686,8 @@ return sec('الدوري','ترتيب الدوري الإسباني ⁦2026-27�
 +'<a class="src" href="'+(s.sources&&s.sources.standings||'https://www.espn.com/soccer/table/_/league/esp.1')+'" target="_blank" rel="noopener">الجدول الكامل على ESPN ↗</a>'}
 function tablePageLive(){var h=tablePage();setTimeout(liveTable,0);return h}
 
-function pcard(p){var pos=posAr(p);var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'" loading="lazy" decoding="async">':'<span class="mono"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
-return '<a class="pcard'+(p.photo?'':' nophoto')+'" href="#/player/'+p.id+'">'+img+'<span class="pnum">'+(p.jersey||'')+'</span><span class="pb"><b>'+e(p.ar||p.name)+'</b><small>'+e(pos)+'</small><span class="pst"><i>'+num(p.s&&p.s.appearances)+'</i> مباراة · <i>'+num(p.s&&p.s.totalGoals)+'</i> هدف</span></span></a>'}
+function pcard(p){var pos=posAr(p);var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(pn(p))+'" loading="lazy" decoding="async">':'<span class="mono"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
+return '<a class="pcard'+(p.photo?'':' nophoto')+'" href="#/player/'+p.id+'">'+img+'<span class="pnum">'+(p.jersey||'')+'</span><span class="pb"><b>'+e(pn(p))+'</b><small>'+e(pos)+'</small><span class="pst"><i>'+num(p.s&&p.s.appearances)+'</i> مباراة · <i>'+num(p.s&&p.s.totalGoals)+'</i> هدف</span></span></a>'}
 function squadPage(){var S=ST().squad||[];var G={G:'حراس المرمى',D:'الدفاع',M:'الوسط',F:'الهجوم'};
 var h=sec('الفريق','لاعبو الفريق الأول','/scorers','الهدافون')+'<p class="sm" style="margin:-6px 0 16px">الأرقام في الدوري الإسباني هذا الموسم، من ESPN. اضغط على أي لاعب لصفحته.</p>';
 ['G','D','M','F'].forEach(function(k){var L=S.filter(function(p){return p.pos===k});if(!L.length)return;
@@ -694,11 +695,11 @@ var h=sec('الفريق','لاعبو الفريق الأول','/scorers','اله
 h+='<p class="sm" style="margin-top:18px">صور اللاعبين من ويكيميديا كومنز بتراخيص حرة، والمصوّر مذكور في صفحة كل لاعب.</p>';
 return h}
 function playerPage(id){var p=pById(id);if(!p)return '<a class="back" href="#/squad">الفريق</a>'+sec('لاعب','لم يُعثر على اللاعب');
-var s=p.s||{};var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(p.ar||p.name)+'">':'<span class="mono big"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
+var s=p.s||{};var img=p.photo?'<img src="'+e(p.photo)+'" alt="'+e(pn(p))+'">':'<span class="mono big"><b>'+e(p.jersey||'')+'</b><i>'+e(posAr(p))+'</i></span>';
 var news=nNew().filter(function(n){var nm=gNorm(String((p.ar||'').split(' ').pop()));return nm&&nm.length>2&&gNorm(n.title).indexOf(nm)>-1}).slice(0,3);
 var tiles=[['مباريات',s.appearances],['دقائق',s.minutes],['أهداف',s.totalGoals],['صناعة',s.goalAssists],['بطاقات صفراء',s.yellowCards],['بطاقات حمراء',s.redCards]];
 if(p.pos==='G')tiles=[['مباريات',s.appearances],['دقائق',s.minutes],['شباك نظيفة',s.cleanSheet],['تصديات',s.saves],['أهداف عليه',null],['بطاقات صفراء',s.yellowCards]];
-return '<a class="back" href="#/squad">الفريق</a><article class="pl"><header class="plh"><div class="plimg">'+img+'<span class="pnum big">'+(p.jersey||'')+'</span></div><div class="plt"><span class="kick">'+posAr(p)+'</span><h1>'+e(p.ar||p.name)+'</h1><p class="plm">'+e(p.name||'')+(p.age?' · '+p.age+' سنة':'')+'</p>'+'<button class="fbtn'+(fHas(p.id)?' on':'')+'" id="fbtn" data-id="'+p.id+'">'+(fHas(p.id)?'\u2605 \u0645\u062a\u0627\u0628\u064e\u0639':'\u2606 \u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0644\u0627\u0639\u0628')+'</button>'+'<div class="pltiles">'+tiles.map(function(t){return '<div><b>'+num(t[1])+'</b><span>'+t[0]+'</span></div>'}).join('')+'</div></div></header>'
+return '<a class="back" href="#/squad">الفريق</a><article class="pl"><header class="plh"><div class="plimg">'+img+'<span class="pnum big">'+(p.jersey||'')+'</span></div><div class="plt"><span class="kick">'+posAr(p)+'</span><h1>'+e(pn(p))+'</h1><p class="plm">'+e(p.name||'')+(p.age?' · '+p.age+' سنة':'')+'</p>'+'<button class="fbtn'+(fHas(p.id)?' on':'')+'" id="fbtn" data-id="'+p.id+'">'+(fHas(p.id)?'\u2605 \u0645\u062a\u0627\u0628\u064e\u0639':'\u2606 \u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0644\u0627\u0639\u0628')+'</button>'+'<div class="pltiles">'+tiles.map(function(t){return '<div><b>'+num(t[1])+'</b><span>'+t[0]+'</span></div>'}).join('')+'</div></div></header>'
 +(news.length?'<div class="plnews">'+news.map(mini).join('')+'</div>':'')
 +'<div class="srcbox"><span>الأرقام: ESPN · الدوري الإسباني '+e('⁦'+(ST().season||'')+'⁩')+'</span><a class="src" href="https://www.espn.com/soccer/player/_/id/'+p.id+'" target="_blank" rel="noopener">صفحة اللاعب على ESPN ↗</a></div>'
 +((p.credit&&p.credit.artist)?'<p class="cred">صورة: '+e(p.credit.artist)+' · '+e(p.credit.license||'Wikimedia')+' · <a href="'+e(p.credit.page||'')+'" target="_blank" rel="noopener">ويكيميديا</a></p>':'')+'</article>'}
