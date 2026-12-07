@@ -87,3 +87,6 @@ for(var i=FR.length-1;i>=0;i--)X.FRR.unshift([new RegExp(FR[i][0],'g'),FR[i][1]]
 
 /* i18n patch 7 */
 (function(){var L=window.TRL,X=window.__I2;if(!X||!L)return;if(!L.fr)L.fr={};L.fr["الملخص مبني على أخبار الموقع نفسها، ويُقرأ بصوت عربي مثبت على جهازك، فلا يُحمَّل أي ملف صوتي من خارج الموقع. اضغط أي فقرة لتقرأها وحدها. وإذا لم يكن على جهازك صوت عربي، فالنص كامل بالأسفل وتستطيع قراءته."]="Le résumé est construit à partir des actus du site et lu par une voix arabe installée sur votre appareil : aucun fichier audio n'est téléchargé depuis l'extérieur du site. Touchez une rubrique pour la lire seule. Si votre appareil n'a pas de voix arabe, le texte complet est plus bas.";var FR=[[new RegExp("^في آخر (\\d+) مباريات: (.*)$",'g'),"Lors des $1 derniers matchs : $2"]];if(X.FRR){for(var i=FR.length-1;i>=0;i--)X.FRR.unshift(FR[i]);}})();
+
+/* i18n patch 8 */
+(function(){var L=window.TRL;if(!L||!L.fr)return;L.fr["أنتوني غوردون"]='Anthony Gordon';})();

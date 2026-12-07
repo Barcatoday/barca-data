@@ -141,3 +141,6 @@ B.W['كرواتيا']='Croatia';B.W['بلجيكا']='Belgium';B.W['الدنما�
 
 /* i18n patch 7 */
 (function(){var B=window.TRB;if(!B)return;B.UI["الملخص مبني على أخبار الموقع نفسها، ويُقرأ بصوت عربي مثبت على جهازك، فلا يُحمَّل أي ملف صوتي من خارج الموقع. اضغط أي فقرة لتقرأها وحدها. وإذا لم يكن على جهازك صوت عربي، فالنص كامل بالأسفل وتستطيع قراءته."]="The summary is built from the site's own news and is read with an Arabic voice installed on your device, so no audio file is downloaded from outside the site. Tap any item to read it on its own. If your device has no Arabic voice, the full text is below for you to read.";var R3=[[new RegExp("^في آخر (\\d+) مباريات: (.*)$",'g'),"Last $1 matches: $2"]];for(var i=R3.length-1;i>=0;i--)B.RULES.unshift(R3[i]);})();
+
+/* i18n patch 8: stray player name */
+(function(){var B=window.TRB;if(!B)return;B.UI["أنتوني غوردون"]='Anthony Gordon';})();

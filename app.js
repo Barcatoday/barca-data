@@ -222,7 +222,7 @@ function aChars(){return aSegs().reduce(function(a,s){return a+s.t.length},0)}
 function aMins(){return Math.max(1,Math.round(aChars()/850))}
 function aFile(){var A=(window.AUDIO&&window.AUDIO.episodes)||[],d=aISO();for(var i=0;i<A.length;i++){if(A[i]&&A[i].file&&String(A[i].date||'').slice(0,10)===d)return A[i]}return null}
 function auSrcs(S){var seen={},out=[];S.forEach(function(s){if(s.shref&&!seen[s.shref]){seen[s.shref]=1;out.push(s)}});return out}
-function auList(S){return '<ol class="aulist" id="aulist">'+S.map(function(s,i){return '<li data-i="'+i+'"><span class="auk">'+e(s.k)+'</span><p>'+e(s.t)+'</p>'+(s.href?'<a class="src" href="'+e(s.href)+'">اقرأ التفاصيل</a>':'')+'</li>'}).join('')+'</ol>'}
+function auList(S){return '<ol class="aulist" id="aulist">'+S.map(function(s,i){return '<li data-i="'+i+'"><span class="auk">'+e(s.k)+'</span><p>'+e(LANG==='ar'?s.t:String(s.t).replace(/^[^.]{1,24}\. /,''))+'</p>'+(s.href?'<a class="src" href="'+e(s.href)+'">اقرأ التفاصيل</a>':'')+'</li>'}).join('')+'</ol>'}
 function auSrcBox(S){var L=auSrcs(S);return '<div class="ausrcs"><b>المصادر:</b>'+L.map(function(s){return '<a href="'+e(s.shref)+'" target="_blank" rel="noopener">'+e(s.src)+'</a>'}).join('')+'</div>'}
 function audioPage(){var S=aSegs(),F=aFile();
  var head=sec('صوتيات','ملخص اليوم الصوتي');
