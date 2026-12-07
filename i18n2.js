@@ -90,3 +90,6 @@ for(var i=FR.length-1;i>=0;i--)X.FRR.unshift([new RegExp(FR[i][0],'g'),FR[i][1]]
 
 /* i18n patch 8 */
 (function(){var L=window.TRL;if(!L||!L.fr)return;L.fr["أنتوني غوردون"]='Anthony Gordon';})();
+
+/* i18n patch 9: French gallery note + photo count */
+(function(){var L=window.TRL,X=window.__I2;if(!X||!L)return;if(!L.fr)L.fr={};L.fr["صور اللاعبين والمدربين المتاحة على الموقع في مكان واحد. جميعها من ويكيميديا كومنز بتراخيص حرة، وتحت كل صورة اسم المصوّر والترخيص، والضغط عليها يفتح صفحتها الأصلية. لا نستخدم صورًا من أرض المباراة لأنها مملوكة للنادي أو للوكالات."]="Toutes les photos de joueurs et d’entraîneurs du site au même endroit. Elles viennent de Wikimedia Commons sous licences libres, avec le photographe et la licence sous chaque photo ; un clic ouvre sa page d’origine. Nous n’utilisons pas de photos de bord de terrain, car elles appartiennent au club ou à des agences.";if(X.FRR){X.FRR.unshift([new RegExp('(\\d+) صورة','g'),'$1 photos']);}})();

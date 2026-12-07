@@ -144,3 +144,6 @@ B.W['كرواتيا']='Croatia';B.W['بلجيكا']='Belgium';B.W['الدنما�
 
 /* i18n patch 8: stray player name */
 (function(){var B=window.TRB;if(!B)return;B.UI["أنتوني غوردون"]='Anthony Gordon';})();
+
+/* i18n patch 9: photo count */
+(function(){var B=window.TRB;if(!B)return;var R3=[[new RegExp('(\\d+) صورة','g'),'$1 photos']];for(var i=0;i<R3.length;i++)B.RULES.unshift(R3[i]);})();
