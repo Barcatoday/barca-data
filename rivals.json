@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:55:05Z",
+ "updated": "2026-12-08T07:20:55Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-d15265ea",
+   "team": "real",
+   "title": "ريال مدريد بعشرة لاعبين يتعادل 1-1 في «سان ماميس» ويبتعد بثماني نقاط عن برشلونة",
+   "summary": "تعادل ريال مدريد 1-1 مع أتلتيك بلباو في «سان ماميس» بالجولة 16 من الليجا، ولعب أكثر من ساعة بعشرة لاعبين بعد طرد تشواميني بمساعدة تقنية الفيديو، ليفقد التعادل توازنه مع برشلونة ويتركه متأخرًا بثماني نقاط، ويواجه جوزيه مورينيو خطر الإيقافات قبل مواجهة أوساسونا، بحسب «فوتبول إسبانيا».",
+   "at": "2026-12-08T07:18:33.000Z",
+   "source": "Football España",
+   "href": "https://www.football-espana.net/2026/12/08/ten-man-real-madrid-draw-1-1-at-athletic-and-fall-eight-points-behind-barcelona",
+   "comp": "الليجا"
+  },
   {
    "id": "real-a934cc90",
    "team": "real",
@@ -162,15 +172,6 @@
    "source": "موندو ديبورتيفو",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260180/bommel-courtois-sigue-siendo-mejores-porteros-mundo-no-mejor.html",
    "comp": "منتخبات"
-  },
-  {
-   "id": "real-43940d15",
-   "team": "real",
-   "title": "الألماني سفين يابلونسكي (36 عامًا) يدير مباراة أرسنال وريال مدريد",
-   "summary": "أعلن الاتحاد الأوروبي لكرة القدم تعيين الحكم الألماني سفين يابلونسكي، 36 عامًا، لإدارة مباراة أرسنال وريال مدريد يوم الأربعاء في لندن ضمن دوري الأبطال، بحسب «موندو ديبورتيفو» (7 ديسمبر 2026).",
-   "at": "2026-12-07T10:56:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260153/arbitro-novato-arsenal-real-madrid.html"
   },
   {
    "id": "atletico-dd1e21a5",
