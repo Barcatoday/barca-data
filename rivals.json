@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:36:58Z",
+ "updated": "2026-12-08T12:05:06Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-875bb52a",
+   "team": "atletico",
+   "title": "«موندو»: غريمالدو يبلغ سبعة أهداف… أول مدافع يفعلها في هذه المرحلة منذ كومان",
+   "summary": "وصل أليخاندرو غريمالدو، ظهير أتلتيكو مدريد، إلى سبعة أهداف في الليجا هذا الموسم بعد تحويله ركلة جزاء في مباراة بيتيس، ليصبح أول مدافع يبلغ هذه الحصيلة في أول 16 جولة منذ رونالد كومان مع برشلونة في موسم 1994-95، بحسب «موندو ديبورتيفو» نقلًا عن المحلل أليكسيس مارتن تامايو. وتجاوز غريمالدو رقم ديلفي خيلي (ستة أهداف) كأعلى حصيلة لمدافع في أتلتيكو خلال موسم واحد من الليجا، وله أيضًا تمريرتان حاسمتان في 1214 دقيقة هذا الموسم.",
+   "at": "2026-12-08T11:53:40.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260537/grimaldo-devora-record-21-anos.html",
+   "comp": "الليجا"
+  },
   {
    "id": "real-1a9b84f2",
    "team": "real",
@@ -241,16 +251,6 @@
    "at": "2026-12-05T17:01:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259517/grimaldo-descanso-arriesgamos-necesitamos-mejores-ganar.html"
-  },
-  {
-   "id": "atletico-289ef832",
-   "team": "atletico",
-   "title": "كورديرو فيغا حكمًا لمباراة أتلتيكو وبيتيس",
-   "summary": "أُعلن تعيين أدريان كورديرو فيغا حكمًا لمباراة أتلتيكو مدريد وبيتيس في الليجا، التي تُلعب غدًا الأحد في ملعب ميتروبوليتانو.",
-   "at": "2026-12-05T15:28:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259519/adrian-cordero-vega-pita-atletico-madrid-betis.html",
-   "comp": "الليجا"
   }
  ]
 }
