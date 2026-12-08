@@ -22,7 +22,7 @@
    "category": "مباريات",
    "date": "الثلاثاء 8 ديسمبر 2026",
    "at": "2026-12-08T12:33:00Z",
-   "photo": "campnou51",
+   "photo": "campnou52",
    "source": "ماركا",
    "href": "https://www.marca.com/futbol/barcelona/2026/12/08/lista-convocados-barca-vs-city-jornada-6-champions-bernal-guillem-victor-son-novedad-pedri-baja.html",
    "title": "قائمة برشلونة أمام سيتي: بيدري يغيب حتى آخر مباراة في السنة… وعودة برنال",
@@ -11172,17 +11172,17 @@
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Archie_Brown_3_Fenerbah%C3%A7e_20260805_(6).JPG"
   },
-  "campnou51": {
-   "src": "https://barcatoday.github.io/barca-data/photos/campnou51.jpg",
-   "alt": "ملعب كامب نو من الخارج",
+  "campnou52": {
+   "src": "https://barcatoday.github.io/barca-data/photos/campnou52.jpg",
+   "alt": "صورة جوية لملعب كامب نو في برشلونة",
    "pos": "50% 45%",
    "who": "سبوتيفاي كامب نو",
    "who_en": "Spotify Camp Nou",
    "who_fr": "Spotify Camp Nou",
-   "author": "Kolforn",
-   "author_en": "Kolforn",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:-2009-04-18_Camp_Nou_stadium,_Barcalona,_Spain_(1).JPG"
+   "author": "Jo",
+   "author_en": "Jo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_des_de_l%27helic%C3%B2pter.jpg"
   }
  },
  "updatedAt": "2026-12-08T12:33:00Z",
