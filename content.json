@@ -8901,6 +8901,64 @@
  "januaryNote": "يناير: مواجهة إسبانيول خارج الأرض يوم الأحد 3 يناير، وموعد المباراة لم يحدد بعد.",
  "results": [
   {
+   "id": 11,
+   "home": "برشلونة",
+   "away": "مانشستر سيتي",
+   "score": "2 - 1",
+   "comp": "دوري الأبطال، الجولة 6",
+   "date": "الثلاثاء 8 ديسمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "سبوتيفاي كامب نو",
+    "summary": "فاز برشلونة 2-1 على مانشستر سيتي في الجولة السادسة من مرحلة الدوري في دوري أبطال أوروبا، ورفع رصيده إلى 15 نقطة في صدارة الترتيب مؤقتاً.",
+    "scorers": [
+     "سجل فيرمين لوبيز الهدف الأول لبرشلونة.",
+     "عادل إيرلينغ هالاند لمانشستر سيتي.",
+     "سجل رافينيا هدف الفوز لبرشلونة في الدقائق الأخيرة، بتمريرة من داني أولمو."
+    ],
+    "reports": [
+     {
+      "source": "Mundo Deportivo",
+      "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260679/barca-city.html"
+     }
+    ],
+    "summary_en": "Barcelona beat Manchester City 2-1 on matchday six of the Champions League league phase and moved to 15 points at the provisional top of the table.",
+    "scorers_en": [
+     "Fermín López scored Barcelona's opener.",
+     "Erling Haaland equalised for Manchester City.",
+     "Raphinha scored the winner late on from a Dani Olmo pass."
+    ],
+    "summary_fr": "Le Barça a battu Manchester City 2-1 lors de la 6e journée de la phase de ligue de la Ligue des champions et monte à 15 points, en tête à titre provisoire.",
+    "scorers_fr": [
+     "Fermín López a ouvert le score pour le Barça.",
+     "Erling Haaland a égalisé pour Manchester City.",
+     "Raphinha a marqué le but de la victoire en fin de match, sur une passe de Dani Olmo."
+    ],
+    "summary_arz": "برشلونة كسب مانشستر سيتي 2-1 في الجولة السادسة من مرحلة الدوري في دوري الأبطال، ووصل 15 نقطة في الصدارة مؤقتاً.",
+    "scorers_arz": [
+     "فيرمين لوبيز سجّل الهدف الأول لبرشلونة.",
+     "هالاند عادل لمانشستر سيتي.",
+     "رافينيا سجّل هدف الفوز في الدقايق الأخيرة بتمريرة من داني أولمو."
+    ],
+    "summary_ary": "برشلونة ربح مانشستر سيتي 2-1 ف الجولة السادسة من مرحلة الدوري ديال دوري الأبطال، ووصل ل15 نقطة ف الصدارة مؤقتاً.",
+    "scorers_ary": [
+     "فيرمين لوبيز سجّل الهدف الأول لبرشلونة.",
+     "هالاند عادل لمانشستر سيتي.",
+     "رافينيا سجّل هدف الفوز ف الدقايق الأخيرة بتمريرة من داني أولمو."
+    ],
+    "summary_arq": "برشلونة غلب مانشستر سيتي 2-1 في الجولة السادسة من مرحلة الدوري في دوري الأبطال، ووصل 15 نقطة في الصدارة مؤقتاً.",
+    "scorers_arq": [
+     "فيرمين لوبيز سجّل الهدف الأول لبرشلونة.",
+     "هالاند عادل لمانشستر سيتي.",
+     "رافينيا سجّل هدف الفوز في الدقائق الأخيرة بتمريرة من داني أولمو."
+    ]
+   },
+   "outcome_fr": "Victoire",
+   "outcome_arz": "فوز",
+   "outcome_ary": "رباحة",
+   "outcome_arq": "رباحة"
+  },
+  {
    "id": 10,
    "home": "برشلونة",
    "away": "سيلتا فيغو",
