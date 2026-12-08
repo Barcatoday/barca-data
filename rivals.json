@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:23:15Z",
+ "updated": "2026-12-08T10:04:10Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-105fe47b",
+   "team": "atletico",
+   "title": "«موندو»: أتلتيكو بلا روميرو أمام PSV… وسورلوث ولوكمان مصابان",
+   "summary": "سافر أتلتيكو مدريد يوم الثلاثاء 8 ديسمبر 2026 إلى أيندهوفن لملاقاة PSV مساء الأربعاء في دوري أبطال أوروبا، وسيغيب عنه المدافع الأرجنتيني كريستيان «كوتي» روميرو بعد خروجه من القائمة لأسباب شخصية وبإذن من النادي، كما يغيب ألكسندر سورلوث وأديمولا لوكمان للإصابة، بحسب «موندو ديبورتيفو». وكان روميرو قد عاد إلى قائمة الفريق يوم الأحد أمام بيتيس بعد غياب تسعة مباريات متتالية بسبب إصابة في العضلة الضامة، لكنه لم يشارك في مباراة الخسارة 5-6 في «الميتروبوليتانو».",
+   "at": "2026-12-08T09:54:30.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260499/cuti-romero-baja-psv-eindhoven.html",
+   "comp": "دوري الأبطال"
+  },
   {
    "id": "real-3325bb4b",
    "team": "real",
@@ -240,16 +250,6 @@
    "at": "2026-12-05T15:28:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259519/adrian-cordero-vega-pita-atletico-madrid-betis.html",
-   "comp": "الليجا"
-  },
-  {
-   "id": "atletico-3d98ffb2",
-   "team": "atletico",
-   "title": "بيتيس يصل إلى الميتروبوليتانو بتحذير لأتلتيكو",
-   "summary": "يستقبل أتلتيكو مدريد بيتيس يوم الأحد 6 ديسمبر، ويأتي الفريق الأندلسي إلى الميتروبوليتانو بما حدث في الموسم الماضي كتحذير للمضيف.",
-   "at": "2026-12-05T14:44:18.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259513/aviso-betis-atletico-hito-quieren-evitar-equipo-colchonero.html",
    "comp": "الليجا"
   }
  ]
