@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:05:06Z",
+ "updated": "2026-12-08T12:33:28Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-788049f5",
+   "team": "atletico",
+   "title": "«موندو»: بوس منبهر بسيميوني… ويعترف أن غياب سورلوث يريح PSV",
+   "summary": "قال مدرب PSV بيتر بوس في مؤتمر صحفي قبل مواجهة أتلتيكو مدريد مساء الأربعاء في دوري أبطال أوروبا إن بقاء دييغو سيميوني على رأس أتلتيكو منذ ديسمبر 2011 «مذهل في كرة القدم الحديثة»، وإن غياب النرويجي ألكسندر سورلوث عن الفريق الإسباني يغيّر المباراة لأنه «سبب لنا مشاكل كثيرة في لقاء الموسم الماضي»، بحسب «موندو ديبورتيفو».",
+   "at": "2026-12-08T12:18:30.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260542/bosz-rendido-simeone-seamos-sinceros-suyo-increible-futbol-moderno.html",
+   "comp": "دوري الأبطال"
+  },
   {
    "id": "atletico-875bb52a",
    "team": "atletico",
@@ -242,15 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259595/frutos-pronuncia-sobre-interes-atletico-madrid.html",
    "comp": "الليجا"
-  },
-  {
-   "id": "atletico-55885a73",
-   "team": "atletico",
-   "title": "غريمالدو بلا راحة: \"نخاطر به لكننا نحتاج الأفضل لنفوز\"",
-   "summary": "من بين كل تعاقدات أتلتيكو مدريد في سوق الصيف الماضي، كان أليخاندرو غريمالدو الأكثر حضورًا في الفريق، ولا راحة له في الحساب.",
-   "at": "2026-12-05T17:01:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259517/grimaldo-descanso-arriesgamos-necesitamos-mejores-ganar.html"
   }
  ]
 }
