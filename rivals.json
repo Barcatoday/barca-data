@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:20:55Z",
+ "updated": "2026-12-08T09:05:41Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-e2432a9c",
+   "team": "atletico",
+   "title": "أتلتيكو يحسب حساباته في دوري الأبطال: الفوز في أيندهوفن يوسّع هامشه",
+   "summary": "ذكرت «موندو ديبورتيفو» صباح الثلاثاء 8 ديسمبر 2026 أن أتلتيكو مدريد يحتل المركز 18 في مرحلة الدوري برصيد سبع نقاط من فوزين وتعادل وخسارتين، وأنه بحاجة إلى النقاط أمام PSV في أيندهوفن مساء الأربعاء ليبقى داخل منطقة الملحق (من التاسع إلى الرابع والعشرين) بهامش أوسع، إذ يرفع الفوز رصيده إلى عشر نقاط قبل جولتين. وأضافت أن بلوغ المراكز الثمانية الأولى يحتاج الفوز في المباريات الثلاث والاعتماد على تعثر المنافسين، وأن PSV نفسه في المركز 30 بأربع نقاط ويحتاج الفوز للخروج من منطقة الإقصاء.",
+   "at": "2026-12-08T08:57:31.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260477/atletico-cuentas-champions-necesitan-simeone.html",
+   "comp": "دوري أبطال أوروبا"
+  },
   {
    "id": "real-d15265ea",
    "team": "real",
@@ -240,16 +250,6 @@
    "at": "2026-12-05T14:44:18.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259513/aviso-betis-atletico-hito-quieren-evitar-equipo-colchonero.html",
-   "comp": "الليجا"
-  },
-  {
-   "id": "atletico-f79376f2",
-   "team": "atletico",
-   "title": "سيميوني يبرّد ملف تجديد عقده مع أتلتيكو",
-   "summary": "ترك دييغو بابلو سيميوني أي جديد حول تجديد عقده معلقًا في مؤتمر صحفي قبل مواجهة بيتيس، وذكّر بأن عقده مع أتلتيكو مدريد يمتد حتى 30 يونيو 2027.",
-   "at": "2026-12-05T13:57:09.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259502/simeone-vuelve-enfriar-tema-renovacion.html",
    "comp": "الليجا"
   }
  ]
