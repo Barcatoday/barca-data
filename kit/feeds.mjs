@@ -6,9 +6,21 @@ let have = new Set(); try { const c = JSON.parse(fs.readFileSync(path.join(site,
 const KW = /برشلونة|برشلونه|برشا|بارسا|فليك|ليفاندوفسكي|رافينيا|يامال|بيدري|غافي|تير شتيغن|دي يونغ|Barcelona|Barça|Barca\b|Flick|Lewandowski|Raphinha|Lamine|Yamal|Pedri|Gavi|ter Stegen|De Jong|Camp Nou|Blaugrana/i;
 const dec = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/\s+/g, ' ').trim();
 const tag = (b, t) => { const m = b.match(new RegExp('<' + t + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + t + '>', 'i')); return m ? dec(m[1]) : ''; };
+// Some publishers block one UA and serve the other: try the browser-ish UA first, fall back on 403.
+const UAS = ['Mozilla/5.0 (compatible; BarcaTodayApp/1.0; +https://barcatoday.github.io/barca-data/)', 'BarcaTodayApp/1.0 (fan site)'];
+async function get(url) {
+  let last = null;
+  for (const ua of UAS) {
+    const r = await fetch(url, { headers: { 'User-Agent': ua }, signal: AbortSignal.timeout(15000), redirect: 'follow' });
+    if (r.ok) return r;
+    last = r;
+    if (r.status !== 403) return r;
+  }
+  return last;
+}
 async function one(f) {
   try {
-    const r = await fetch(f.url, { headers: { 'User-Agent': 'BarcaTodayApp/1.0 (fan site)' }, signal: AbortSignal.timeout(15000), redirect: 'follow' });
+    const r = await get(f.url);
     if (!r.ok) return { err: f.name + ' ' + r.status, items: [] };
     const x = await r.text(); const out = [];
     for (const m of x.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi)) {
