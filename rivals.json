@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:06:16Z",
+ "updated": "2026-12-09T21:32:58Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-96bc3580",
+   "team": "atletico",
+   "title": "باينا يطلب التبديل في أيندهوفن بسبب شكوى في الفخذ… وأتلتيكو ينتظر الفحوص",
+   "summary": "طلب أليكس باينا، صانع ألعاب أتلتيكو مدريد، التبديل في الدقيقة 32 من مواجهة PSV مساء الأربعاء 9 ديسمبر في دوري أبطال أوروبا بعد شعوره بآلام في الفخذ الأيسر، من دون أن يعلن النادي تشخيصًا أو مدة غياب في انتظار الفحوص الطبية، بحسب «موندو ديبورتيفو».",
+   "at": "2026-12-09T21:03:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261209/1004261186/baena-activa-alarmas-pedir-cambio-eindhoven.html",
+   "comp": "دوري أبطال أوروبا"
+  },
   {
    "id": "real-435b2ede",
    "team": "real",
@@ -242,16 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260540/bosz-celebra-ausencia-jugador-atletico-dio-problemas.html",
    "comp": "دوري أبطال أوروبا"
-  },
-  {
-   "id": "atletico-788049f5",
-   "team": "atletico",
-   "title": "«موندو»: بوس منبهر بسيميوني… ويعترف أن غياب سورلوث يريح PSV",
-   "summary": "قال مدرب PSV بيتر بوس في مؤتمر صحفي قبل مواجهة أتلتيكو مدريد مساء الأربعاء في دوري أبطال أوروبا إن بقاء دييغو سيميوني على رأس أتلتيكو منذ ديسمبر 2011 «مذهل في كرة القدم الحديثة»، وإن غياب النرويجي ألكسندر سورلوث عن الفريق الإسباني يغيّر المباراة لأنه «سبب لنا مشاكل كثيرة في لقاء الموسم الماضي»، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-08T12:18:30.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260542/bosz-rendido-simeone-seamos-sinceros-suyo-increible-futbol-moderno.html",
-   "comp": "دوري الأبطال"
   }
  ]
 }
