@@ -39,7 +39,7 @@ H = {'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json',
      'User-Agent': 'barca-app', 'Content-Type': 'application/json'}
 API = 'https://api.github.com/repos/' + r
 SITE = 'https://barcatoday.github.io/barca-data/'
-TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh', 'kit/fixtures-guard.py',
+TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh', 'kit/fixtures-guard.py', 'kit/indexnow.py',
            'kit/editorial-check.py', 'kit/editorial-rules.md',
            'kit/rivals-drafts.json', 'tools/build-static.mjs']
 
@@ -93,7 +93,7 @@ head = call('/git/ref/heads/main')['object']['sha']
 tree = call('/git/trees/' + head + '?recursive=1')
 remote = {x['path']: x['sha'] for x in tree.get('tree', []) if x.get('type') == 'blob'}
 
-base = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'index.html', 'sitemap.xml', 'ads.js', 'static.css', 'app.js', 'i18n.js', 'i18n2.js', 'i18n2.data.js', 'sw.js', 'style.css', 'manifest.webmanifest', 'robots.txt', 'ads.txt', 'fixtures.html',
+base = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'index.html', 'sitemap.xml', 'ads.js', 'static.css', 'app.js', 'i18n.js', 'i18n2.js', 'i18n2.data.js', 'sw.js', 'style.css', 'manifest.webmanifest', 'robots.txt', 'ads.txt', 'fixtures.html', '748381d7d9da933d160ae3cdd4fcc882.txt',
         'about.html', 'contact.html', 'privacy.html', 'data-rights.html']
 paths = [p for p in base + TOOLING if os.path.exists(os.path.join(d, p))]
 adir = os.path.join(d, 'article')
