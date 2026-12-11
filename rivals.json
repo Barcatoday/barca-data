@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:46:00Z",
+ "updated": "2026-12-11T19:39:24Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-5dfa4b72",
+   "team": "real",
+   "title": "رودريغو بعد أول تدريب جماعي: «لحظة مميزة جدًا»",
+   "summary": "شارك رودريغو في جزء من تدريب ريال مدريد الجماعي الجمعة في فالدبيباس بعد تسعة أشهر من إصابة الرباط الصليبي والغضروف الخارجي في الركبة اليمنى، وكتب على إنستغرام أن الأمر «لحظة مميزة جدًا»، مع استهداف العودة مطلع 2027.",
+   "at": "2026-12-11T19:14:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261956/rodrygo-celebra-vuelta-grupo-momento-especial.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-09042233",
+   "team": "real",
+   "title": "كامافينغا يرد الجميل لمورينيو ويثبت نفسه في وسط ريال مدريد",
+   "summary": "أصبح إدواردو كامافينغا من أبرز أوراق مورينيو في ريال مدريد، بعد أداء متقدم أمام أرسنال في لندن ومساهمات هجومية متتالية، في وقت قال فيه المدرب إن ما يقدمه اللاعب «فضل يعود إليه».",
+   "at": "2026-12-11T18:46:00.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/11/camavinga-da-cara-mou.html",
+   "comp": "دوري أبطال أوروبا"
+  },
   {
    "id": "atletico-0bbe1c09",
    "team": "atletico",
@@ -197,15 +217,6 @@
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261519/simeone-elogia-obed-vargas-deja-clara-situacion.html"
   },
   {
-   "id": "real-2b598cdc",
-   "team": "real",
-   "title": "الليغا تُبلّغ عن هتافات ضد فينيسيوس في سان ماميس",
-   "summary": "أرسلت رابطة الليغا إلى الاتحاد الإسباني تقرير المخالفات في الجولة الماضية، وفيه هتافات ضد فينيسيوس جونيور في ملعب سان ماميس، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T16:49:23.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261489/laliga-denuncia-vinicius-malo-san-mames.html"
-  },
-  {
    "id": "atletico-26d9af13",
    "team": "atletico",
    "title": "الإقبال على تذاكر مباراة أروزا وأتلتيكو في كأس الملك",
@@ -223,15 +234,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261377/german-valera-atletico-premier-clausula-elche.html",
    "comp": "انتقالات"
-  },
-  {
-   "id": "real-94a8f318",
-   "team": "real",
-   "title": "بلدية مدريد تتولى ترخيص حفلات البرنابيو بعد تعديل تنظيمي",
-   "summary": "تتولى بلدية مدريد صلاحية ترخيص الحفلات والعروض في ملعب سانتياغو برنابيو بعد تعديل تنظيمي، في ملف كان مصدر خلاف بين النادي والجيران، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T12:13:53.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261396/madrid-asumira-autorizacion-conciertos-bernabeu-cambio-normativo.html"
   }
  ]
 }
