@@ -21,6 +21,7 @@
 #    wiped sandbox rebuilds it from a plain clone instead of losing it.
 set -e
 D=$1; T=$2; R=Barcatoday/barca-data
+python3 "$D/kit/fixtures-guard.py" "$D"
 python3 "$D/kit/sync-data.py" "$D"
 python3 "$D/kit/breaking.py" "$D"
 # بوابة تحريرية: خبر يقرر غيابًا أو توفرًا دون بيان النادي أو تقرير الحصة لا يُنشر (kit/editorial-rules.md)
@@ -38,7 +39,7 @@ H = {'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json',
      'User-Agent': 'barca-app', 'Content-Type': 'application/json'}
 API = 'https://api.github.com/repos/' + r
 SITE = 'https://barcatoday.github.io/barca-data/'
-TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh',
+TOOLING = ['kit/publish.sh', 'kit/pages-wait.py', 'kit/breaking.py', 'kit/publish-photo.sh', 'kit/fixtures-guard.py',
            'kit/editorial-check.py', 'kit/editorial-rules.md',
            'kit/rivals-drafts.json', 'tools/build-static.mjs']
 
