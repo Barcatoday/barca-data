@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:01:25Z",
+ "updated": "2026-12-11T18:46:00Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-0bbe1c09",
+   "team": "atletico",
+   "title": "خوليان ألفاريز يتدرب منفردًا في الصالة وأتلتيكو يستعيد كوتي روميرو",
+   "summary": "عاد أتلتيكو مدريد إلى التدريبات بعد مواجهة PSV، وغاب خوليان ألفاريز عن العشب ليعمل منفردًا في الصالة الرياضية من دون إعلان عن مشكلة بدنية، بينما شارك كوتي روميرو مع المجموعة ويُنتظر أن يبدأ أمام فالنسيا.",
+   "at": "2026-12-11T16:11:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261898/atletico-vuelve-trabajo-julian-alvarez-trabajando-solitario.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-a7648ff0",
+   "team": "atletico",
+   "title": "أتلتيكو مدريد يعلن إصابة باينا العضلية: يغيب عن فالنسيا وأروسا وسيلتا",
+   "summary": "أعلن أتلتيكو مدريد إصابة أليكس باينا العضلية التي تعرض لها في الشوط الأول أمام PSV، ليغيب عن مواجهات فالنسيا وأروسا في الكأس وسيلتا، مع احتمال عودته أمام رايو فاليكانو في 2 يناير.",
+   "at": "2026-12-11T16:01:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261897/confirma-lesion-baena-no-jugara-2027.html",
+   "comp": "الدوري الإسباني وكأس الملك"
+  },
   {
    "id": "real-0c22f1d3",
    "team": "real",
@@ -131,6 +151,16 @@
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261738/cambio-situacion-real-madrid-olise.html"
   },
   {
+   "id": "real-7a9e80e6",
+   "team": "real",
+   "title": "إيقاف تشواميني مباراة واحدة بعد طرده أمام أتلتيك بلباو",
+   "summary": "قررت لجنة المسابقات إيقاف أوريلين تشواميني مباراة واحدة بعد طرده في الدقيقة 30 أمام أتلتيك بلباو وفق المادة 130 من القانون التأديبي، كما أوقفت مساعد المدرب سامي خضيرة مباراة واحدة بسبب الاحتجاج.",
+   "at": "2026-12-11T07:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261684/confirmado-tchouameni.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
    "id": "real-e78709d9",
    "team": "real",
    "title": "مستقبل فينيسيوس في ريال مدريد معلّق",
@@ -202,34 +232,6 @@
    "at": "2026-12-10T12:13:53.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261396/madrid-asumira-autorizacion-conciertos-bernabeu-cambio-normativo.html"
-  },
-  {
-   "id": "real-c7a73426",
-   "team": "real",
-   "title": "بيلينغهام عرض على مورينيو أن يلعب ظهيرًا أيسر: «هذا عملي يا صديقي»",
-   "summary": "بحسب «ماركا»، عرض جود بيلينغهام على جوزيه مورينيو أن يلعب ظهيرًا أيسر في الشوط الثاني أمام أرسنال أثناء معالجة كوكوريا، وأنهى المباراة أكثر اللاعبين جريًا في «الإمارات»، وأكد أن مستواه يتحسن كثيرًا مع المدرب البرتغالي.",
-   "at": "2026-12-10T12:00:06.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/10/bellingham-primero-ofrecerse-mou-ultimo-dejar-correr-mi-trabajo-amigo.html",
-   "comp": "دوري أبطال أوروبا"
-  },
-  {
-   "id": "atletico-234bcf9c",
-   "team": "atletico",
-   "title": "أتلتيكو، المادة التي لم ينجح فيها أغيري منذ رحيله",
-   "summary": "لم يفز خافيير أغيري مدرب فالنسيا في ملعب أتلتيكو مدريد في الليغا منذ أن درّب الفريق، قبل زيارته يوم الأحد، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T11:22:42.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261373/atletico-asignatura-pendiente-javier-aguirre-salio-club-rojiblanco.html"
-  },
-  {
-   "id": "atletico-592a3219",
-   "team": "atletico",
-   "title": "كاردوسو، آخر ابتكارات سيميوني",
-   "summary": "اعتمد دييغو سيميوني على جوني كاردوسو في وسط الملعب لمحاولة وقف نزيف الأهداف قبل مواجهة PSV، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T10:48:53.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261356/cardoso-ultima-reinvencion-simeone.html"
   }
  ]
 }
