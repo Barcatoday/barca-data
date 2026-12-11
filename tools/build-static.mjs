@@ -90,7 +90,7 @@ const head = (o) => `<!doctype html>
 <meta property="og:description" content="${esc(o.desc)}">
 <meta property="og:url" content="${esc(o.canonical)}">
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
-<script>if(!/(^|[?&])src=app(&|$)/.test(location.search)){var a=document.createElement('script');a.async=true;a.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}';a.crossOrigin='anonymous';document.head.appendChild(a)}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<link rel="stylesheet" href="${o.css}">
 </head>
 <body>
