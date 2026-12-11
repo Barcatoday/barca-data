@@ -67,6 +67,8 @@ aside li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 aside li:last-child{border:0}
 footer{border-top:1px solid var(--line);background:#0a1120;color:var(--mut);font-size:12.5px}
 footer .w{max-width:820px;margin:0 auto;padding:16px 18px}
+footer .fl{margin-top:8px}
+footer .fl a{color:var(--gold);margin-inline-end:4px}
 .grid{list-style:none;padding:0;margin:0}
 .grid li{padding:14px 0;border-bottom:1px solid var(--line)}
 .grid b{display:block;font-size:16.5px;line-height:1.6;color:var(--ink)}
@@ -96,7 +98,7 @@ ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</sc
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.</div></footer>
+<footer><div class="w">${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -165,6 +167,7 @@ const urls = [{ loc: BASE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly
   { loc: BASE + '?lang=en', lastmod: isoDay(news[0] && news[0].at), freq: 'hourly', pr: '0.8', alt: true }];
 for (let p = 1; p <= pages; p++) urls.push({ loc: BASE + 'article/' + (p === 1 ? '' : 'page-' + p + '.html'), lastmod: isoDay(news[(p - 1) * PER_PAGE] && news[(p - 1) * PER_PAGE].at), freq: 'hourly', pr: p === 1 ? '0.9' : '0.4' });
 for (const n of news) urls.push({ loc: BASE + 'article/' + n.id + '.html', lastmod: isoDay(n.at), freq: 'weekly', pr: '0.8' });
+for (const s of ['about.html', 'contact.html', 'privacy.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
   + urls.map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.pr}</priority>${u.alt ? ALT : ''}</url>`).join('\n')
   + '\n</urlset>\n');
