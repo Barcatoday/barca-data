@@ -98,7 +98,7 @@ ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</sc
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<footer><div class="w">${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -112,7 +112,9 @@ function articlePage(n, latest) {
     '@context': 'https://schema.org', '@type': 'NewsArticle',
     headline: n.title, datePublished: n.at, dateModified: n.at, inLanguage: 'ar',
     mainEntityOfPage: canon, articleSection: n.category || '',
-    publisher: { '@type': 'Organization', name: SITE },
+    url: canon, isAccessibleForFree: true,
+    author: { '@type': 'Organization', name: SITE, url: BASE },
+    publisher: { '@type': 'Organization', name: SITE, url: BASE, logo: { '@type': 'ImageObject', url: BASE + 'icon-512.png', width: 512, height: 512 } },
     isBasedOn: n.href || undefined
   };
   if (p) ld.image = [BASE + p.src];
@@ -144,6 +146,61 @@ function hubPage(items, pageNo, pages) {
     + foot({});
 }
 
+const AR_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+function fxStartISO(f) {
+  const m = /(\d{1,2})\s+(\S+)/.exec(String(f.date || ''));
+  if (!m) return '';
+  const mi = AR_MONTHS.indexOf(m[2]);
+  const t = /^(\d{1,2}):(\d{2})$/.exec(String(f.mecca || ''));
+  if (mi < 0 || !t) return '';
+  const now = new Date();
+  const day = +m[1], hh = +t[1], mm = +t[2];
+  let y = now.getUTCFullYear();
+  let stamp = Date.UTC(y, mi, day, hh, mm);
+  if (stamp < Date.now() - 30 * 864e5) { y += 1; stamp = Date.UTC(y, mi, day, hh, mm); }
+  const iso = new Date(stamp).toISOString().slice(0, 10);
+  return iso + 'T' + ('0' + hh).slice(-2) + ':' + ('0' + mm).slice(-2) + ':00+03:00';
+}
+const TEAM_CITY = { 'برشلونة': 'Barcelona', 'مالقة': 'Málaga' };
+function fixturesPage(fixtures, latest) {
+  const canon = BASE + 'fixtures.html';
+  const cards = fixtures.map((f) => {
+    const iso = fxStartISO(f);
+    return '<li class="fx"><b>' + esc(f.home) + ' ضد ' + esc(f.away) + '</b>'
+      + '<small>' + esc(f.comp || '') + ' · ' + esc(f.date || '') + (f.mecca ? ' · ' + esc(f.mecca) + ' بتوقيت مكة' : '') + (f.venue ? ' · ' + esc(f.venue) : '') + '</small>'
+      + (iso ? '<small>موعد انطلاق المباراة: ' + esc(iso.replace('T', ' ').slice(0, 16)) + '</small>' : '') + '</li>';
+  }).join('\n');
+  const events = fixtures.map((f) => {
+    const ev = {
+      '@type': 'SportsEvent',
+      name: f.home + ' ضد ' + f.away,
+      description: (f.comp || 'مباراة برشلونة') + (f.date ? ' · ' + f.date : ''),
+      eventStatus: 'https://schema.org/EventScheduled',
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      competitor: [{ '@type': 'SportsTeam', name: f.home }, { '@type': 'SportsTeam', name: f.away }],
+      organizer: { '@type': 'Organization', name: 'FC Barcelona', url: 'https://www.fcbarcelona.com' },
+      url: canon
+    };
+    const iso = fxStartISO(f);
+    if (iso) ev.startDate = iso;
+    if (f.venue) ev.location = { '@type': 'Place', name: f.venue, address: { '@type': 'PostalAddress', addressCountry: 'ES', addressLocality: TEAM_CITY[f.home] || 'Barcelona' } };
+    return ev;
+  });
+  const ld = { '@context': 'https://schema.org', '@graph': events.concat([{
+    '@type': 'BreadcrumbList',
+    itemListElement: [{ '@type': 'ListItem', position: 1, name: SITE, item: BASE },
+      { '@type': 'ListItem', position: 2, name: 'مباريات برشلونة القادمة', item: canon }]
+  }]) };
+  const body = fixtures.length
+    ? '<ul class="grid">' + cards + '</ul>'
+    : '<p>لم يُعلن موعد المباراة القادمة بعد. سنعرض المواعيد هنا بمجرد إعلان الجدول.</p>';
+  return head({ title: 'مباريات برشلونة القادمة — المواعيد والملاعب | ' + SITE, desc: 'مواعيد مباريات برشلونة القادمة بتوقيت مكة المكرمة، مع البطولة والملعب، من جدول النادي الرسمي.', canonical: canon, type: 'website', css: 'static.css', home: 'index.html', newsHome: 'article/', appHome: '#/fixtures', jsonld: ld })
+    + '<h1>مباريات برشلونة القادمة</h1>\n<p class="meta"><span>بتوقيت مكة المكرمة</span></p>\n' + body
+    + '\n<p class="src">المواعيد من جدول النادي الرسمي، وتُحدَّث تلقائيًا. المباريات التي انتهت تُنقل إلى صفحة النتائج.</p>\n'
+    + '<aside><h2>أحدث الأخبار</h2><ul>' + latest.map((x) => '<li><a href="article/' + esc(x.id) + '.html">' + esc(x.title) + '</a></li>').join('') + '</ul></aside>\n'
+    + foot({});
+}
+
 const latestFive = news.slice(0, 5);
 let written = 0;
 for (const n of news) { write('article/' + n.id + '.html', articlePage(n, latestFive)); written++; }
@@ -153,6 +210,8 @@ for (let p = 1; p <= pages; p++) {
   const items = news.slice((p - 1) * PER_PAGE, p * PER_PAGE);
   write('article/' + (p === 1 ? 'index.html' : 'page-' + p + '.html'), hubPage(items, p, pages));
 }
+
+write('fixtures.html', fixturesPage((C.fixtures || []), latestFive));
 
 // prune pages for ids that no longer exist
 let pruned = 0;
@@ -167,7 +226,8 @@ const urls = [{ loc: BASE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly
   { loc: BASE + '?lang=en', lastmod: isoDay(news[0] && news[0].at), freq: 'hourly', pr: '0.8', alt: true }];
 for (let p = 1; p <= pages; p++) urls.push({ loc: BASE + 'article/' + (p === 1 ? '' : 'page-' + p + '.html'), lastmod: isoDay(news[(p - 1) * PER_PAGE] && news[(p - 1) * PER_PAGE].at), freq: 'hourly', pr: p === 1 ? '0.9' : '0.4' });
 for (const n of news) urls.push({ loc: BASE + 'article/' + n.id + '.html', lastmod: isoDay(n.at), freq: 'weekly', pr: '0.8' });
-for (const s of ['about.html', 'contact.html', 'privacy.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
+urls.push({ loc: BASE + 'fixtures.html', lastmod: isoDay(news[0] && news[0].at), freq: 'daily', pr: '0.7' });
+for (const s of ['about.html', 'contact.html', 'privacy.html', 'data-rights.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
   + urls.map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.pr}</priority>${u.alt ? ALT : ''}</url>`).join('\n')
   + '\n</urlset>\n');
