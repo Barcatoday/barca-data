@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:34:03Z",
+ "updated": "2026-12-12T12:06:01Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-c5d38512",
+   "team": "real",
+   "title": "مورينيو يدافع عن سلوك فينيسيوس: «لا مثيل له» ويؤكد أنه سيلعب أمام أوساسونا لأنه يستحق",
+   "summary": "قال جوزيه مورينيو إن سلوك فينيسيوس جونيور «لا مثيل له» منذ وصوله إلى ريال مدريد، وإن البرازيلي سيعود إلى التشكيل أمام أوساسونا غدًا لأنه يستحق ذلك وليس مجاملة، بعد أن لم يشارك في أي دقيقة أمام أرسنال.",
+   "at": "2026-12-12T11:52:00.000Z",
+   "source": "ESPN",
+   "href": "https://www.espn.com/soccer/story/_/id/50759204/jose-mourinho-defends-vinicius-junior-behaviour-real-madrid",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-c339f94c",
    "team": "real",
@@ -150,15 +160,6 @@
    "at": "2026-12-11T13:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261793/mbappe-budimir-dos-maneras-llegar-cien.html"
-  },
-  {
-   "id": "real-5b087a01",
-   "team": "real",
-   "title": "«ماركا»: رودريغو يعود إلى التدريب الجماعي ويستهدف يناير",
-   "summary": "عاد البرازيلي رودريغو إلى جزء من التدريب الجماعي مع ريال مدريد ويستهدف العودة إلى الملاعب في يناير/كانون الثاني، بحسب «ماركا».",
-   "at": "2026-12-11T12:58:46.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html"
   },
   {
    "id": "atletico-c060d576",
