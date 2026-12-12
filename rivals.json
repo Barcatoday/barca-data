@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:39:24Z",
+ "updated": "2026-12-12T06:59:05Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,36 @@
   }
  ],
  "items": [
+  {
+   "id": "real-a4a2d11c",
+   "team": "real",
+   "title": "فالفيردي ظهير أيمن ريال مدريد الأول هذا الموسم: 9 مشاركات أساسية",
+   "summary": "أصبح فيدي فالفيردي الظهير الأيمن الأكثر مشاركة أساسية في ريال مدريد هذا الموسم بتسع مباريات، بعد قرار مورينيو في أكتوبر بنقله من الوسط إلى الجانب الأيمن، متقدمًا على دومفريس (8) وأرنولد (5).",
+   "at": "2026-12-12T06:54:30.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/12/fede-inesperado.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-a507b279",
+   "team": "real",
+   "title": "ميليتاو يعود إلى ريال مدريد بمشاركة محدودة: 148 دقيقة في 12 مباراة",
+   "summary": "بعد 180 يومًا خارج الملاعب وإجراء جراحة في إصابة عضلية حادة، عاد إيدير ميليتاو إلى ريال مدريد لكن بدور ثانوي، إذ شارك في أربع مباريات فقط بـ148 دقيقة خلال 12 مباراة كان متاحًا فيها.",
+   "at": "2026-12-12T06:54:00.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-a76ea48c",
+   "team": "real",
+   "title": "التهاب السمحاق يؤجل عودة أسينسيو مع ريال مدريد إلى يناير",
+   "summary": "تأجلت عودة راؤول أسينسيو إلى ريال مدريد إلى يناير بعد إصابته بالتهاب في السمحاق أوقفه أسبوعين، بعد تعافٍ متقدّم من كسر في الظنبوب خضع له للجراحة في الأول من أكتوبر.",
+   "at": "2026-12-11T22:35:00.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-5dfa4b72",
    "team": "real",
@@ -160,34 +190,6 @@
    "at": "2026-12-11T10:00:32.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261729/pregunta-hecho-viral-aficion-colchonera-cambiarias-simeone-ganar-laliga.html"
-  },
-  {
-   "id": "real-f00d9704",
-   "team": "real",
-   "title": "تغيّر في موقف ريال مدريد من ملف أوليسي",
-   "summary": "تناولت «موندو ديبورتيفو» تغيّرًا في موقف ريال مدريد من الفرنسي مايكل أوليسي، الذي بقي في بايرن ميونخ الصيف الماضي بعد أن كان من أكثر الأسماء المطروحة للانتقال إلى مدريد.",
-   "at": "2026-12-11T09:55:46.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261738/cambio-situacion-real-madrid-olise.html"
-  },
-  {
-   "id": "real-7a9e80e6",
-   "team": "real",
-   "title": "إيقاف تشواميني مباراة واحدة بعد طرده أمام أتلتيك بلباو",
-   "summary": "قررت لجنة المسابقات إيقاف أوريلين تشواميني مباراة واحدة بعد طرده في الدقيقة 30 أمام أتلتيك بلباو وفق المادة 130 من القانون التأديبي، كما أوقفت مساعد المدرب سامي خضيرة مباراة واحدة بسبب الاحتجاج.",
-   "at": "2026-12-11T07:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261684/confirmado-tchouameni.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-e78709d9",
-   "team": "real",
-   "title": "مستقبل فينيسيوس في ريال مدريد معلّق",
-   "summary": "تحوّل مستقبل فينيسيوس جونيور إلى ملف مفتوح في ريال مدريد بعد أن بقي على مقعد البدلاء في الفوز 4-2 على أرسنال في لندن، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-11T06:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261436/vinicius-futuro-real-madrid-aire.html"
   },
   {
    "id": "atletico-79ba3527",
