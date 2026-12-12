@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:39:49Z",
+ "updated": "2026-12-12T11:19:06Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-ce44d6fa",
+   "team": "atletico",
+   "title": "خوليان ألفاريز يتدرب منفردًا مرة أخرى ويصبح موضع شك كبير أمام فالنسيا",
+   "summary": "تدرب خوليان ألفاريز منفردًا للمرة الثانية على التوالي بسبب كدمة في القدم، وأصبح موضع شك كبير للمشاركة مع أتلتيكو مدريد أمام فالنسيا غدًا، في وقت يغيب فيه سورلوث ولوكمان وباينا.",
+   "at": "2026-12-12T10:37:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261212/1004262130/julian-alvarez-sigue-trabajo-solitario-seria-duda-valencia.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-48f0f9db",
    "team": "real",
@@ -227,16 +237,6 @@
    "at": "2026-12-10T14:07:41.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261441/vuelan-entradas-ver-atletico-copa-rey.html"
-  },
-  {
-   "id": "atletico-b82e3def",
-   "team": "atletico",
-   "title": "فاليرا بين أتلتيكو وإنكلترا وشرط إلتشي: كريستال بالاس يتحرك واللاعب يحلم بالعودة",
-   "summary": "بحسب «موندو ديبورتيفو»، يعود خيرمان فاليرا إلى أجندة أتلتيكو مدريد في سوق الشتاء، بعد اهتمام كريستال بالاس بجناح إلتشي، في وقت يريد اللاعب نفسه العودة إلى النادي الذي دشّن معه الدوري، وريال سوسييداد سألت عن حالته.",
-   "at": "2026-12-10T12:15:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261377/german-valera-atletico-premier-clausula-elche.html",
-   "comp": "انتقالات"
   }
  ]
 }
