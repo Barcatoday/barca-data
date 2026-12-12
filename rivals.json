@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:59:05Z",
+ "updated": "2026-12-12T09:39:49Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-48f0f9db",
+   "team": "real",
+   "title": "مورينيو عن كلام لابورتا: «لا أريد أن أعرف ما يقوله ولا أريد التعليق»",
+   "summary": "رفض جوزيه مورينيو التعليق على تصريحات خوان لابورتا التي دعا فيها إلى الانسجام المؤسسي، وقال إن «الرئيس هو الرئيس ولا يريد التعليق»، وأكد أن فينيسيوس سيبدأ أمام أوساسونا غدًا.",
+   "at": "2026-12-12T09:20:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262095/mourinho-laporta-no-quiero-dice-quiero-comentar.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-a4a2d11c",
    "team": "real",
@@ -172,15 +182,6 @@
    "at": "2026-12-11T10:38:32.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261758/silvia-cristobal-le-mejor-jugadora-real-madrid-mes-noviembre.html"
-  },
-  {
-   "id": "real-d8a03f93",
-   "team": "real",
-   "title": "«موندو»: فينيسيوس يبقى في ريال مدريد حتى الصيف",
-   "summary": "ذكرت «موندو ديبورتيفو» أن فينيسيوس جونيور سيبقى في ريال مدريد حتى الصيف على الأقل، مع تراجع دوره هذا الموسم إلى مقعد البدلاء بعد صعود يان ديوماندي.",
-   "at": "2026-12-11T10:28:26.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261752/vinicius-queda-verano.html"
   },
   {
    "id": "atletico-253fe480",
