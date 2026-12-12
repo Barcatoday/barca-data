@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:06:01Z",
+ "updated": "2026-12-12T19:35:36Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-4d779904",
+   "team": "atletico",
+   "title": "أتلتيكو مدريد يفقد خوليان ألفاريز وباينا ولوكمان وسورلوث أمام فالنسيا ويعود كوتي روميرو إلى القائمة",
+   "summary": "أعلن أتلتيكو مدريد قائمة مباراة فالنسيا غدًا في الميتروبوليتانو بغياب خوليان ألفاريز وأليكس باينا وأدي مولا لوكمان وألكسندر سورلوث، في وقت عاد فيه المدافع كريستيان روميرو «كوتي» إلى القائمة.",
+   "at": "2026-12-12T19:17:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261212/1004262312/atletico-confirma-cuatro-bajas-sensibles-medirse-valencia-regreso.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-c5d38512",
    "team": "real",
@@ -232,15 +242,6 @@
    "at": "2026-12-10T18:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261519/simeone-elogia-obed-vargas-deja-clara-situacion.html"
-  },
-  {
-   "id": "atletico-26d9af13",
-   "team": "atletico",
-   "title": "الإقبال على تذاكر مباراة أروزا وأتلتيكو في كأس الملك",
-   "summary": "شهدت مباراة أروزا وأتلتيكو مدريد في كأس الملك إقبالًا كبيرًا على التذاكر، حتى إن النادي المضيف يعتبره أكبر من إقبال مباريات سيلتا السابقة، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T14:07:41.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261441/vuelan-entradas-ver-atletico-copa-rey.html"
   }
  ]
 }
