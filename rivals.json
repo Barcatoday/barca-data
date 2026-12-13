@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:30:30Z",
+ "updated": "2026-12-13T12:28:59Z",
  "teams": [
   {
    "id": "real",
@@ -14,6 +14,16 @@
  ],
  "items": [
   {
+   "id": "real-cec7e9b8",
+   "team": "real",
+   "title": "«ماركا»: محيط فينيسيوس يدفعه للرحيل عن ريال مدريد وأرسنال وباريس يترقبان",
+   "summary": "ذكرت صحيفة «ماركا» أن المقربين من فينيسيوس جونيور يحاولون إقناعه بفتح باب الرحيل عن ريال مدريد رغم تمسكه بالنجاح مع الفريق، في وقت يفضّل فيه مورينيو يان ديوماندي عليه ويفقد فيه اللاعب دعم فلورنتينو بيريز.",
+   "at": "2026-12-13T09:59:40.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262456/no-quiere-entorno-le-recomienda-salir.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
    "id": "atletico-4d779904",
    "team": "atletico",
    "title": "أتلتيكو مدريد يفقد خوليان ألفاريز وباينا ولوكمان وسورلوث أمام فالنسيا ويعود كوتي روميرو إلى القائمة",
@@ -21,6 +31,26 @@
    "at": "2026-12-12T19:17:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261212/1004262312/atletico-confirma-cuatro-bajas-sensibles-medirse-valencia-regreso.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-7a89b4d2",
+   "team": "real",
+   "title": "مورينيو يؤكد عودة برناردو سيلفا إلى تشكيل ريال مدريد أمام أوساسونا",
+   "summary": "أكد جوزيه مورينيو أن برناردو سيلفا سيعود إلى التشكيل الأساسي لريال مدريد في مواجهة أوساسونا، بعد أن غاب عن المشاركة الأساسية منذ مباراة ألافيس رغم دوره في سلسلة الانتصارات العشرة.",
+   "at": "2026-12-12T14:49:45.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262215/regreso-bernardo-silva.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-470533c2",
+   "team": "real",
+   "title": "ريال مدريد يستقبل أوساسونا بغياب رودريغو وأسينسيو وتشواميني الموقوف",
+   "summary": "أعلن جوزيه مورينيو قائمة ريال مدريد لمواجهة أوساسونا مساء الأحد في سانتياغو برنابيو، بغياب رودريغو وأسينسيو للإصابة وتشواميني للإيقاف، مع ضم حارس الأكاديمية ميستري كحارس ثالث.",
+   "at": "2026-12-12T13:12:54.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262182/convocatoria-real-madrid-osasuna.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -124,26 +154,6 @@
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-5dfa4b72",
-   "team": "real",
-   "title": "رودريغو بعد أول تدريب جماعي: «لحظة مميزة جدًا»",
-   "summary": "شارك رودريغو في جزء من تدريب ريال مدريد الجماعي الجمعة في فالدبيباس بعد تسعة أشهر من إصابة الرباط الصليبي والغضروف الخارجي في الركبة اليمنى، وكتب على إنستغرام أن الأمر «لحظة مميزة جدًا»، مع استهداف العودة مطلع 2027.",
-   "at": "2026-12-11T19:14:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261956/rodrygo-celebra-vuelta-grupo-momento-especial.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-09042233",
-   "team": "real",
-   "title": "كامافينغا يرد الجميل لمورينيو ويثبت نفسه في وسط ريال مدريد",
-   "summary": "أصبح إدواردو كامافينغا من أبرز أوراق مورينيو في ريال مدريد، بعد أداء متقدم أمام أرسنال في لندن ومساهمات هجومية متتالية، في وقت قال فيه المدرب إن ما يقدمه اللاعب «فضل يعود إليه».",
-   "at": "2026-12-11T18:46:00.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/11/camavinga-da-cara-mou.html",
-   "comp": "دوري أبطال أوروبا"
-  },
-  {
    "id": "atletico-0bbe1c09",
    "team": "atletico",
    "title": "خوليان ألفاريز يتدرب منفردًا في الصالة وأتلتيكو يستعيد كوتي روميرو",
@@ -162,15 +172,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261897/confirma-lesion-baena-no-jugara-2027.html",
    "comp": "الدوري الإسباني وكأس الملك"
-  },
-  {
-   "id": "real-0c22f1d3",
-   "team": "real",
-   "title": "ديوماندي أفضل لاعب في ريال مدريد لشهر نوفمبر",
-   "summary": "اختير يان ديوماندي أفضل لاعب في ريال مدريد لشهر نوفمبر/تشرين الثاني بعد أدائه في مباريات الشهر، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-11T14:19:37.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261869/diomande-elegido-mejor-jugador-real-madrid-noviembre.html"
   },
   {
    "id": "atletico-c060d576",
