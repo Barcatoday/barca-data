@@ -92,6 +92,8 @@ const head = (o) => `<!doctype html>
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<link rel="stylesheet" href="${o.css}">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K1G6JVKF3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4K1G6JVKF3');</script>
 </head>
 <body>
 <header class="sh"><div class="w"><b>${esc(SITE)}</b><nav><a href="${o.home}">الرئيسية</a><a href="${o.newsHome}">كل الأخبار</a><a href="${o.appHome}">التطبيق</a></nav></div></header>
