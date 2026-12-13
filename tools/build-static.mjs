@@ -110,7 +110,7 @@ const head = (o) => `<!doctype html>
 <meta property="og:url" content="${esc(o.canonical)}">
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
-${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<script>try{if(/(;\s*wv\)|BarcaTodayApp|today\.barca\.app)/i.test(navigator.userAgent)||/[?&#]app=1/.test(location.href))document.documentElement.className+=" wv"}catch(e){}</script>
+${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<script>try{var wu=navigator.userAgent||'';if(wu.indexOf('wv)')>-1||wu.indexOf('BarcaTodayApp')>-1||wu.indexOf('today.barca.app')>-1||/[?&#]app=1/.test(location.href))document.documentElement.className+=' wv'}catch(e){}</script>
 <link rel="stylesheet" href="${o.css}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4K1G6JVKF3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4K1G6JVKF3');</script>
@@ -122,7 +122,7 @@ ${appDl()}
 `;
 const foot = (o) => `</main>
 <footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
-<script>try{if(/(;\s*wv\)|BarcaTodayApp|today\.barca\.app)/i.test(navigator.userAgent)||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll(".appdl");for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
+<script>try{var wu=navigator.userAgent||'';if(wu.indexOf('wv)')>-1||wu.indexOf('BarcaTodayApp')>-1||wu.indexOf('today.barca.app')>-1||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll('.appdl');for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
