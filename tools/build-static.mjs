@@ -230,9 +230,20 @@ for (let p = 1; p <= pages; p++) urls.push({ loc: BASE + 'article/' + (p === 1 ?
 for (const n of news) urls.push({ loc: BASE + 'article/' + n.id + '.html', lastmod: isoDay(n.at), freq: 'weekly', pr: '0.8' });
 urls.push({ loc: BASE + 'fixtures.html', lastmod: isoDay(news[0] && news[0].at), freq: 'daily', pr: '0.7' });
 for (const s of ['about.html', 'contact.html', 'privacy.html', 'data-rights.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
-write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + urls.map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.pr}</priority>${u.alt ? ALT : ''}</url>`).join('\n')
-  + '\n</urlset>\n');
+// the sitemap is rewritten at most once per UTC day: Google's reader keeps
+// failing on a file that changes every few minutes. The day marker is the
+// first child of <urlset>, so a same-day build leaves the file byte-identical.
+const sitemapDay = '<!-- sitemap-day: ' + new Date().toISOString().slice(0, 10) + ' -->';
+let sitemapDoneToday = false;
+try { sitemapDoneToday = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').includes(sitemapDay); } catch (e) {}
+if (sitemapDoneToday) {
+  console.log('sitemap: already written today, left untouched');
+} else {
+  write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+    + sitemapDay + '\n'
+    + urls.map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}<changefreq>${u.freq}</changefreq><priority>${u.pr}</priority>${u.alt ? ALT : ''}</url>`).join('\n')
+    + '\n</urlset>\n');
+}
 
 // crawlable headlines inside the SPA root: progressive enhancement, replaced by the app's own render
 const idxPath = path.join(ROOT, 'index.html');
