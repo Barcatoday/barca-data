@@ -14,7 +14,7 @@ ary:{b:'حمّل تطبيق برشلونة اليوم',m:'النسخة '+APPV.v+
 arq:{b:'حمّل تطبيق برشلونة اليوم',m:'النسخة '+APPV.v+' · '+APPV.mb+' ميغا · أندرويد 5 فأحدث'},
 en:{b:'Download the Barca Today app',m:'Version '+APPV.v+' · '+APPV.mb+' MB · Android 5 and up'},
 fr:{b:'Télécharger l’app Barça Today',m:'Version '+APPV.v+' · '+APPV.mb+' Mo · Android 5 et plus'}};
-function appDL(cls){if(INAPP)return '';var L=APPBTN[LANG]||APPBTN.ar;return '<div class="appdl'+(cls?' '+cls:'')+'"><a class="dlbtn" href="'+APPV.url+'" rel="noopener"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>'+e(L.b)+'</b><small>'+e(L.m)+'</small></span></a></div>'}
+function appDL(cls){if(INAPP)return '';var L=APPBTN[LANG]||APPBTN.ar;var dr=(LANGS[LANG]||LANGS.ar).d;return '<div class="appdl'+(cls?' '+cls:'')+'"><a class="dlbtn" href="'+APPV.url+'" rel="noopener" dir="'+dr+'"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>'+e(L.b)+'</b><small>'+e(L.m)+'</small></span></a></div>'}
 var LANG='ar';try{var sl=localStorage.getItem('barca-lang');if(sl&&LANGS[sl])LANG=sl}catch(x){}var qm=/[?&]lang=(ar|arz|ary|arq|en|fr)/.exec(location.search);if(qm){LANG=qm[1];try{localStorage.setItem('barca-lang',LANG)}catch(x){}}
 var TWIN=/_(en|fr|arz|ary|arq)$/;function loc(o){if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o){r[k]=loc(o[k]);if(!TWIN.test(k)){var ch=CHAIN[LANG]||[];for(var i=0;i<ch.length;i++){var v=o[k+'_'+ch[i]];if(v!=null&&v!==''&&!(Array.isArray(v)&&!v.length)){r[k]=loc(v);break}}}}return r}return o}
 function nt(n){var e=n.nodeType===1?n:n.parentNode;return e&&e.closest&&e.closest('[data-nt]')}

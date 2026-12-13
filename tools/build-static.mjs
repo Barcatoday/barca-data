@@ -16,7 +16,7 @@ const SITE = 'برشلونة اليوم';
    (Barcatoday/barca-data، الوسم v1.0.6، الملف barca-today-1.0.6.apk).
    لما ينزل إصدار جديد: غيّر السطر اللي بعده بس (v / mb / url من browser_download_url). */
 const APK = { v: '1.0.6', mb: '13.8', url: 'https://github.com/Barcatoday/barca-data/releases/download/v1.0.6/barca-today-1.0.6.apk' };
-const appDl = () => `<div class="appdl"><a class="dlbtn" href="${APK.url}" rel="noopener"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>حمّل تطبيق برشلونة اليوم</b><small>الإصدار ${APK.v} · ${APK.mb} ميجابايت · أندرويد 5 فأحدث</small></span></a></div>`;
+const appDl = (cls) => `<div class="appdl${cls ? ' ' + cls : ''}"><a class="dlbtn" href="${APK.url}" rel="noopener" dir="rtl"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>حمّل تطبيق برشلونة اليوم</b><small>الإصدار ${APK.v} · ${APK.mb} ميجابايت · أندرويد 5 فأحدث</small></span></a></div>`;
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const CHANGED = [];
@@ -65,13 +65,17 @@ figcaption{font-size:11.5px;color:var(--mut);margin-top:6px}
 article p{margin:0 0 14px}
 .src{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:13.5px;color:var(--mut)}
 html.wv .appdl{display:none !important}
-.appdl{padding:0 0 14px;max-width:820px;margin:0 auto}
-.appdl .dlbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:12px;padding:11px 14px}
+.appdl{display:flex;justify-content:flex-start;direction:ltr;padding:0 0 14px;max-width:820px;margin:0 auto}
+html.wv .appdl{display:none !important}
+.appdl .dlbtn{display:inline-flex;align-items:center;gap:9px;max-width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:12px;padding:9px 14px;animation:appdl-pulse 3.2s ease-in-out infinite}
 .appdl .dlbtn:hover{text-decoration:none;filter:brightness(1.07)}
-.appdl .dlic{font-size:20px;line-height:1}
-.appdl .dltx{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
-.appdl .dltx b{font-size:15.5px;font-weight:700;line-height:1.5}
+.appdl .dlic{font-size:19px;line-height:1;flex:none}
+.appdl .dltx{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:start;min-width:0}
+.appdl .dltx b{font-size:15px;font-weight:700;line-height:1.5}
 .appdl .dltx small{font-size:12px;opacity:.9;line-height:1.6}
+.appdl.ftr .dlbtn{animation:none}
+@keyframes appdl-pulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.appdl .dlbtn{animation:none !important}}
 footer .appdl{padding:0 0 12px}
 .app{display:inline-block;margin-top:14px;background:linear-gradient(135deg,var(--blue),var(--garnet));color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600}
 .app:hover{text-decoration:none;opacity:.92}
@@ -117,7 +121,7 @@ ${appDl()}
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${appDl()}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script>try{if(/(;\s*wv\)|BarcaTodayApp|today\.barca\.app)/i.test(navigator.userAgent)||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll(".appdl");for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
