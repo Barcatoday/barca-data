@@ -11,8 +11,6 @@ const ADS = 'ca-pub-9954386571014623';
 const PER_PAGE = 24;
 const FALLBACK_COUNT = 20;
 const SITE = 'برشلونة اليوم';
-/* صورة المشاركة الافتراضية للموقع (1200×630) للصفحات التي ليس لخبرها صورة */
-const OGIMG = BASE + 'og-cover.jpg';
 
 /* زر تحميل التطبيق: النسخة والحجم والرابط كلهم من أصل الإصدار في GitHub
    (Barcatoday/barca-data، الوسم v1.0.7، الملف barca-today-1.0.7.apk).
@@ -113,7 +111,7 @@ const head = (o) => `<!doctype html>
 <meta property="og:title" content="${esc(o.title)}">
 <meta property="og:description" content="${esc(o.desc)}">
 <meta property="og:url" content="${esc(o.canonical)}">
-${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : `<meta property="og:image" content="${esc(OGIMG)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(SITE)}">\n`}<meta name="twitter:card" content="summary_large_image">
+${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
 ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<script>try{var wu=navigator.userAgent||'';if(wu.indexOf('wv)')>-1||wu.indexOf('BarcaTodayApp')>-1||wu.indexOf('today.barca.app')>-1||/[?&#]app=1/.test(location.href))document.documentElement.className+=' wv'}catch(e){}</script>
 <link rel="stylesheet" href="${o.css}">
