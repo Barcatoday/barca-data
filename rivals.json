@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:06:11Z",
+ "updated": "2026-12-13T13:36:29Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-56fd13c6",
+   "team": "atletico",
+   "title": "غريزمان ضيف مفاجئ في متروبوليتانو لمتابعة أتلتيكو مدريد أمام فالنسيا",
+   "summary": "عاد أنطوان غريزمان إلى ملعب متروبوليتانو لمتابعة أتلتيكو مدريد أمام فالنسيا من المدرجات، مستغلًا توقف الدوري الأميركي، فاستقبلته الجماهير بتحية خاصة بعد مسيرة انتهت في مايو 2026 كأفضل هداف في تاريخ النادي.",
+   "at": "2026-12-13T13:19:41.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262508/griezmann-invitado-sorpresa-atletico-valencia.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "atletico-9ee01de5",
    "team": "atletico",
@@ -236,15 +246,6 @@
    "at": "2026-12-10T21:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261529/atletico-encuentra-grimaldo-especialista-necesitaba.html"
-  },
-  {
-   "id": "atletico-a389a655",
-   "team": "atletico",
-   "title": "ماذا وراء التراجع الدفاعي لأتلتيكو: تسديدات وفرص وأهداف",
-   "summary": "تناولت «موندو ديبورتيفو» أرقام التراجع الدفاعي لأتلتيكو مدريد قبل مواجهة PSV في دوري الأبطال، بعد ثمانية أهداف استقبلها أمام برشلونة وريال بيتيس.",
-   "at": "2026-12-10T20:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261499/remates-ocasiones-goles-hay-detras-bache-defensivo-atletico.html"
   }
  ]
 }
