@@ -15,9 +15,9 @@ const SITE = 'برشلونة اليوم';
 const OGIMG = BASE + 'og-cover.jpg';
 
 /* زر تحميل التطبيق: النسخة والحجم والرابط كلهم من أصل الإصدار في GitHub
-   (Barcatoday/barca-data، الوسم v1.0.6، الملف barca-today-1.0.6.apk).
+   (Barcatoday/barca-data، الوسم v1.0.7، الملف barca-today-1.0.7.apk).
    لما ينزل إصدار جديد: غيّر السطر اللي بعده بس (v / mb / url من browser_download_url). */
-const APK = { v: '1.0.6', mb: '13.8', url: 'https://github.com/Barcatoday/barca-data/releases/download/v1.0.6/barca-today-1.0.6.apk' };
+const APK = { v: '1.0.7', mb: '14.1', url: 'https://github.com/Barcatoday/barca-data/releases/download/v1.0.7/barca-today-1.0.7.apk' };
 const appDl = (cls) => `<div class="appdl${cls ? ' ' + cls : ''}"><a class="dlbtn" href="${APK.url}" rel="noopener" dir="rtl"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>حمّل تطبيق برشلونة اليوم</b><small>الإصدار ${APK.v} · ${APK.mb} ميجابايت · أندرويد 5 فأحدث</small></span></a></div>`;
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');

@@ -1,12 +1,12 @@
 (function(){
 var D=window.BARCA,app=document.getElementById('app');
 var LANGS={ar:{n:'العربية الفصحى',c:'ع',h:'ar',d:'rtl'},arz:{n:'العامية المصرية',c:'مص',h:'ar-EG',d:'rtl'},ary:{n:'الدارجة المغربية',c:'مغ',h:'ar-MA',d:'rtl'},arq:{n:'الدارجة الجزائرية',c:'جز',h:'ar-DZ',d:'rtl'},en:{n:'English',c:'EN',h:'en',d:'ltr'},fr:{n:'Français',c:'FR',h:'fr',d:'ltr'}};var CHAIN={en:['en'],fr:['fr','en'],arz:['arz'],ary:['ary'],arq:['arq']};
-/* زر تحميل التطبيق — النسخة والرابط من أصل الإصدار في GitHub (Barcatoday/barca-data، الوسم v1.0.6).
+/* زر تحميل التطبيق — النسخة والرابط من أصل الإصدار في GitHub (Barcatoday/barca-data، الوسم v1.0.7).
    لما تنزل نسخة جديدة: غيّر السطر اللي بعده بس (النسخة، الحجم بالميجا، رابط الـAPK من أصل الإصدار). */
 /* جوه تطبيق أندرويد (WebView) الزرار ما يظهرش خالص: الـWebView بيضيف "; wv)" لليوزر إيجنت،
    والتطبيق كمان يقدر يفتح الرابط بـ?app=1. الاتنين بيتحققوا هنا. */
 var INAPP=(function(){try{var u=navigator.userAgent||'';return /;\s*wv\)/i.test(u)||/BarcaTodayApp|today\.barca\.app/i.test(u)||/[?&#]app=1/.test(location.href)}catch(e){return false}})();
-var APPV={v:'1.0.6',mb:'13.8',url:'https://github.com/Barcatoday/barca-data/releases/download/v1.0.6/barca-today-1.0.6.apk'};
+var APPV={v:'1.0.7',mb:'14.1',url:'https://github.com/Barcatoday/barca-data/releases/download/v1.0.7/barca-today-1.0.7.apk'};
 var APPBTN={
 ar:{b:'حمّل تطبيق برشلونة اليوم',m:'الإصدار '+APPV.v+' · '+APPV.mb+' ميجابايت · أندرويد 5 فأحدث'},
 arz:{b:'حمّل تطبيق برشلونة اليوم',m:'النسخة '+APPV.v+' · '+APPV.mb+' ميجا · أندرويد 5 فأحدث'},
