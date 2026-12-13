@@ -64,6 +64,7 @@ figcaption{font-size:11.5px;color:var(--mut);margin-top:6px}
 .lede{font-size:17.5px;font-weight:600;line-height:1.85;margin:0 0 14px}
 article p{margin:0 0 14px}
 .src{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:13.5px;color:var(--mut)}
+html.wv .appdl{display:none !important}
 .appdl{padding:0 0 14px;max-width:820px;margin:0 auto}
 .appdl .dlbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:12px;padding:11px 14px}
 .appdl .dlbtn:hover{text-decoration:none;filter:brightness(1.07)}
@@ -105,7 +106,8 @@ const head = (o) => `<!doctype html>
 <meta property="og:url" content="${esc(o.canonical)}">
 ${o.image ? `<meta property="og:image" content="${esc(o.image)}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS}" crossorigin="anonymous"></script>
-${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<link rel="stylesheet" href="${o.css}">
+${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</script>\n` : ''}<script>try{if(/(;\s*wv\)|BarcaTodayApp|today\.barca\.app)/i.test(navigator.userAgent)||/[?&#]app=1/.test(location.href))document.documentElement.className+=" wv"}catch(e){}</script>
+<link rel="stylesheet" href="${o.css}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4K1G6JVKF3"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4K1G6JVKF3');</script>
 </head>
@@ -116,6 +118,7 @@ ${appDl()}
 `;
 const foot = (o) => `</main>
 <footer><div class="w">${appDl()}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<script>try{if(/(;\s*wv\)|BarcaTodayApp|today\.barca\.app)/i.test(navigator.userAgent)||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll(".appdl");for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

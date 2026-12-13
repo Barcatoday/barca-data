@@ -3,6 +3,9 @@ var D=window.BARCA,app=document.getElementById('app');
 var LANGS={ar:{n:'العربية الفصحى',c:'ع',h:'ar',d:'rtl'},arz:{n:'العامية المصرية',c:'مص',h:'ar-EG',d:'rtl'},ary:{n:'الدارجة المغربية',c:'مغ',h:'ar-MA',d:'rtl'},arq:{n:'الدارجة الجزائرية',c:'جز',h:'ar-DZ',d:'rtl'},en:{n:'English',c:'EN',h:'en',d:'ltr'},fr:{n:'Français',c:'FR',h:'fr',d:'ltr'}};var CHAIN={en:['en'],fr:['fr','en'],arz:['arz'],ary:['ary'],arq:['arq']};
 /* زر تحميل التطبيق — النسخة والرابط من أصل الإصدار في GitHub (Barcatoday/barca-data، الوسم v1.0.6).
    لما تنزل نسخة جديدة: غيّر السطر اللي بعده بس (النسخة، الحجم بالميجا، رابط الـAPK من أصل الإصدار). */
+/* جوه تطبيق أندرويد (WebView) الزرار ما يظهرش خالص: الـWebView بيضيف "; wv)" لليوزر إيجنت،
+   والتطبيق كمان يقدر يفتح الرابط بـ?app=1. الاتنين بيتحققوا هنا. */
+var INAPP=(function(){try{var u=navigator.userAgent||'';return /;\s*wv\)/i.test(u)||/BarcaTodayApp|today\.barca\.app/i.test(u)||/[?&#]app=1/.test(location.href)}catch(e){return false}})();
 var APPV={v:'1.0.6',mb:'13.8',url:'https://github.com/Barcatoday/barca-data/releases/download/v1.0.6/barca-today-1.0.6.apk'};
 var APPBTN={
 ar:{b:'حمّل تطبيق برشلونة اليوم',m:'الإصدار '+APPV.v+' · '+APPV.mb+' ميجابايت · أندرويد 5 فأحدث'},
@@ -11,7 +14,7 @@ ary:{b:'حمّل تطبيق برشلونة اليوم',m:'النسخة '+APPV.v+
 arq:{b:'حمّل تطبيق برشلونة اليوم',m:'النسخة '+APPV.v+' · '+APPV.mb+' ميغا · أندرويد 5 فأحدث'},
 en:{b:'Download the Barca Today app',m:'Version '+APPV.v+' · '+APPV.mb+' MB · Android 5 and up'},
 fr:{b:'Télécharger l’app Barça Today',m:'Version '+APPV.v+' · '+APPV.mb+' Mo · Android 5 et plus'}};
-function appDL(cls){var L=APPBTN[LANG]||APPBTN.ar;return '<div class="appdl'+(cls?' '+cls:'')+'"><a class="dlbtn" href="'+APPV.url+'" rel="noopener"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>'+e(L.b)+'</b><small>'+e(L.m)+'</small></span></a></div>'}
+function appDL(cls){if(INAPP)return '';var L=APPBTN[LANG]||APPBTN.ar;return '<div class="appdl'+(cls?' '+cls:'')+'"><a class="dlbtn" href="'+APPV.url+'" rel="noopener"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>'+e(L.b)+'</b><small>'+e(L.m)+'</small></span></a></div>'}
 var LANG='ar';try{var sl=localStorage.getItem('barca-lang');if(sl&&LANGS[sl])LANG=sl}catch(x){}var qm=/[?&]lang=(ar|arz|ary|arq|en|fr)/.exec(location.search);if(qm){LANG=qm[1];try{localStorage.setItem('barca-lang',LANG)}catch(x){}}
 var TWIN=/_(en|fr|arz|ary|arq)$/;function loc(o){if(Array.isArray(o))return o.map(loc);if(o&&typeof o==='object'){var r={};for(var k in o){r[k]=loc(o[k]);if(!TWIN.test(k)){var ch=CHAIN[LANG]||[];for(var i=0;i<ch.length;i++){var v=o[k+'_'+ch[i]];if(v!=null&&v!==''&&!(Array.isArray(v)&&!v.length)){r[k]=loc(v);break}}}}return r}return o}
 function nt(n){var e=n.nodeType===1?n:n.parentNode;return e&&e.closest&&e.closest('[data-nt]')}
