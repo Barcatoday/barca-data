@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:47:40Z",
+ "updated": "2026-12-13T21:51:42Z",
  "teams": [
   {
    "id": "real",
@@ -14,6 +14,16 @@
  ],
  "items": [
   {
+   "id": "real-bd89653c",
+   "team": "real",
+   "title": "برناردو سيلفا يضاعف تقدم ريال مدريد إلى 2-0 أمام أوساسونا",
+   "summary": "سجل البرتغالي برناردو سيلفا الهدف الثاني لريال مدريد في الدقيقة 50 أمام أوساسونا، بعد كرة مشتركة مع مبابي وأردا غولر داخل المنطقة.",
+   "at": "2026-12-13T21:15:00.000Z",
+   "source": "موندو ديبورتيفو",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262693/bernardo-silva-pone-tierra-medio.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
    "id": "real-84c43203",
    "team": "real",
    "title": "مبابي يفتتح التسجيل لريال مدريد من ركلة جزاء ويصل إلى هدفه 23 في 23 مباراة",
@@ -21,6 +31,26 @@
    "at": "2026-12-13T20:35:00.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/13/mbappe-penaltito-gol-23-23-partidos.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-ea56ad13",
+   "team": "atletico",
+   "title": "لماذا غاب جزء من مدرجات أتلتيكو في مباراة فالنسيا؟ 27 مشجعًا مُنعوا من الدخول",
+   "summary": "أوقف «فرينتي أتلتيكو» التشجيع وترك جزءًا من مدرج الجنوب فارغًا في مباراة أتلتيكو وفالنسيا احتجاجًا على منع 27 عضوًا من دخول الملعب.",
+   "at": "2026-12-13T20:04:00.000Z",
+   "source": "موندو ديبورتيفو",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262661/motivo-detras-marcha-parte-fondo-sur-atletico-valencia.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-d5abfdf6",
+   "team": "atletico",
+   "title": "كانغ إن: نعاني نفسيًا بعد تعادل أتلتيكو مع فالنسيا ونبحث عن أخطائنا",
+   "summary": "اعترف الكوري الجنوبي كانغ إن بأن غرفة ملابس أتلتيكو مدريد ليست سعيدة بعد التعادل 2-2 مع فالنسيا، مؤكدًا أن الفريق يجب أن ينظر إلى أخطائه قبل المباراة القادمة.",
+   "at": "2026-12-13T19:19:00.000Z",
+   "source": "موندو ديبورتيفو",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262650/kang-in-jodidos-hay-mirar-hemos-hecho-mal.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -204,16 +234,6 @@
    "comp": "دوري أبطال أوروبا"
   },
   {
-   "id": "real-a4a2d11c",
-   "team": "real",
-   "title": "فالفيردي ظهير أيمن ريال مدريد الأول هذا الموسم: 9 مشاركات أساسية",
-   "summary": "أصبح فيدي فالفيردي الظهير الأيمن الأكثر مشاركة أساسية في ريال مدريد هذا الموسم بتسع مباريات، بعد قرار مورينيو في أكتوبر بنقله من الوسط إلى الجانب الأيمن، متقدمًا على دومفريس (8) وأرنولد (5).",
-   "at": "2026-12-12T06:54:30.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/12/fede-inesperado.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
    "id": "atletico-0bbe1c09",
    "team": "atletico",
    "title": "خوليان ألفاريز يتدرب منفردًا في الصالة وأتلتيكو يستعيد كوتي روميرو",
@@ -232,24 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261897/confirma-lesion-baena-no-jugara-2027.html",
    "comp": "الدوري الإسباني وكأس الملك"
-  },
-  {
-   "id": "atletico-c060d576",
-   "team": "atletico",
-   "title": "فاعلية جوناثان ديفيد تضع خوليان ألفاريز تحت الضوء",
-   "summary": "تناولت «موندو ديبورتيفو» فاعلية جوناثان ديفيد مقارنة بخوليان ألفاريز بعد تعادل أتلتيكو مدريد مع PSV في دوري الأبطال، في ظل قول دييغو سيميوني إن الفريق «لم يكن حاسمًا».",
-   "at": "2026-12-11T12:34:01.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261816/eficacia-jonathan-david-pone-evidencia-julian-alvarez.html"
-  },
-  {
-   "id": "atletico-17f110c0",
-   "team": "atletico",
-   "title": "أتلتيكو يواجه بايرن في دور الـ32 لدوري أبطال الشباب",
-   "summary": "أوقعت قرعة نيون فريق خوفينيل A لأتلتيكو مدريد أمام بايرن ميونخ في مباراة واحدة في دور الـ32 من دوري أبطال أوروبا للشباب، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-11T12:33:29.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261818/atletico-medira-bayern-dieciseisavos-final.html"
   }
  ]
 }
