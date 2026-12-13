@@ -70,7 +70,7 @@ article p{margin:0 0 14px}
 .appdl .dlic{font-size:20px;line-height:1}
 .appdl .dltx{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
 .appdl .dltx b{font-size:15.5px;font-weight:700;line-height:1.5}
-.appdl .dltx small{font-size:11.5px;opacity:.88;line-height:1.6}
+.appdl .dltx small{font-size:12px;opacity:.9;line-height:1.6}
 footer .appdl{padding:0 0 12px}
 .app{display:inline-block;margin-top:14px;background:linear-gradient(135deg,var(--blue),var(--garnet));color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600}
 .app:hover{text-decoration:none;opacity:.92}
