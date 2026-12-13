@@ -69,7 +69,7 @@ html.wv .appdl{display:none !important}
 html.wv .appdl{display:none !important}
 .appdl .dlbtn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:7px;max-width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:999px;padding:7px 13px;animation:appdl-pulse 1.9s ease-in-out infinite}
 .appdl .dlbtn:hover{text-decoration:none;filter:brightness(1.07)}
-.appdl .dlbtn::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);animation:appdl-shine 1.9s ease-in-out infinite;pointer-events:none}
+.appdl .dlbtn::after{content:"";position:absolute;top:0;bottom:0;left:-35%;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.30),transparent);transform:skewX(-18deg);animation:appdl-shine 1.9s ease-in-out infinite;pointer-events:none}
 .appdl .dlic,.appdl .dltx{position:relative;z-index:1}
 .appdl .dlic{font-size:15px;line-height:1;flex:none}
 .appdl .dltx{display:flex;flex-direction:column;align-items:flex-start;gap:0;text-align:start;min-width:0}
@@ -77,7 +77,7 @@ html.wv .appdl{display:none !important}
 .appdl .dltx small{font-size:11px;opacity:.92;line-height:1.5}
 .appdl.ftr .dlbtn,.appdl.ftr .dlbtn::after{animation:none}
 @keyframes appdl-pulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
-@keyframes appdl-shine{0%{left:-45%}60%,100%{left:118%}}
+@keyframes appdl-shine{0%{left:-35%}55%,100%{left:112%}}
 @media(prefers-reduced-motion:reduce){.appdl .dlbtn,.appdl .dlbtn::after{animation:none !important}}
 footer .appdl{padding:0 0 12px}
 .app{display:inline-block;margin-top:14px;background:linear-gradient(135deg,var(--blue),var(--garnet));color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600}
