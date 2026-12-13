@@ -22,7 +22,7 @@ html.wv .appdl{display:none !important}
 html.wv .appdl{display:none !important}
 .appdl .dlbtn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:7px;max-width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:999px;padding:7px 13px;animation:appdl-pulse 1.9s ease-in-out infinite}
 .appdl .dlbtn:hover{text-decoration:none;filter:brightness(1.07)}
-.appdl .dlbtn::after{content:"";position:absolute;top:0;bottom:0;left:-35%;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.30),transparent);transform:skewX(-18deg);animation:appdl-shine 1.9s ease-in-out infinite;pointer-events:none}
+.appdl .dlbtn::after{content:"";position:absolute;top:0;bottom:0;left:-35%;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-18deg);animation:appdl-shine 1.9s ease-in-out infinite;pointer-events:none}
 .appdl .dlic,.appdl .dltx{position:relative;z-index:1}
 .appdl .dlic{font-size:15px;line-height:1;flex:none}
 .appdl .dltx{display:flex;flex-direction:column;align-items:flex-start;gap:0;text-align:start;min-width:0}
