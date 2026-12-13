@@ -37,6 +37,10 @@ function stamp(){try{if(D.updatedAt){return new Intl.DateTimeFormat('ar-EG',{tim
 function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function cred(p){return '<span class="cred">صورة: '+e(pwho(p))+'، <bdi>'+e(pauth(p))+'</bdi> · <bdi>'+e(p.license)+'</bdi> · <a href="'+e(p.page)+'" target="_blank" rel="noopener">ويكيميديا</a></span>'}
 function img(p,c){return '<img '+(c?'class="'+c+'" ':'')+'src="'+e(p.src)+'" alt="'+e(p.alt)+'" style="object-position:'+e(p.pos)+'" loading="lazy" decoding="async">'}
+function coverHero(){return '<section class="herocover" aria-label="برشلونة اليوم"><picture>'
++'<source srcset="photos/cover.webp" type="image/webp">'
++'<img src="photos/cover.jpg" alt="برشلونة اليوم" width="900" height="1125" fetchpriority="high" decoding="async">'
++'</picture></section>'}
 function sec(k,t,to,more){return '<div class="sec"><div><small>'+k+'</small><h2>'+t+'</h2></div>'+(to?'<a href="#'+to+'">'+more+'</a>':'')+'</div>'}
 
 function findLU(h,aw){var L=D.lineups||[];for(var i=0;i<L.length;i++){if(L[i].home===h&&L[i].away===aw)return i}return -1}
@@ -189,7 +193,7 @@ function drawerHTML(){return '<div id="dov" class="dov"></div><aside id="dr" cla
 var ICM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',ICS='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
 var pages={
 '/':function(){var L=nNew().slice(0,6);var R=D.news.filter(function(x){return !x.featured});
-return '<section class="lead"><div class="lead-car"><section class="car" id="car"><div class="track" id="track">'+L.map(function(n,i){var p=D.photos[n.photo];return '<a class="slide" href="#/article/'+n.id+'" data-i="'+i+'">'+img(p)+'<div class="cb"><span class="kick">'+e(n.category)+'</span><h2>'+e(n.title)+'</h2><span class="cs">'+e(n.source)+' · '+e(swhen(n))+'</span></div></a>'}).join('')+'</div><div class="dots" id="dots">'+L.map(function(n,i){return '<i class="'+(i?'':'on')+'"></i>'}).join('')+'</div></section><p class="ccred">'+e(pwho(D.photos[L[0].photo]))+' · الصور من ويكيميديا كومنز، المصوّر والترخيص في أسفل صفحة الأخبار</p></div><aside class="lead-side"><div class="side-h"><b>أحدث الأخبار</b><a href="#/news">الكل</a></div><ol class="headlines">'+R.slice(0,6).map(headline).join('')+'</ol></aside></section>'
+return coverHero()+'<section class="lead"><div class="lead-car"><section class="car" id="car"><div class="track" id="track">'+L.map(function(n,i){var p=D.photos[n.photo];return '<a class="slide" href="#/article/'+n.id+'" data-i="'+i+'">'+img(p)+'<div class="cb"><span class="kick">'+e(n.category)+'</span><h2>'+e(n.title)+'</h2><span class="cs">'+e(n.source)+' · '+e(swhen(n))+'</span></div></a>'}).join('')+'</div><div class="dots" id="dots">'+L.map(function(n,i){return '<i class="'+(i?'':'on')+'"></i>'}).join('')+'</div></section><p class="ccred">'+e(pwho(D.photos[L[0].photo]))+' · الصور من ويكيميديا كومنز، المصوّر والترخيص في أسفل صفحة الأخبار</p></div><aside class="lead-side"><div class="side-h"><b>أحدث الأخبار</b><a href="#/news">الكل</a></div><ol class="headlines">'+R.slice(0,6).map(headline).join('')+'</ol></aside></section>'
 +'<div class="matchband">'+(function(){var nf=fxNext();return nf?match(nf,dayLbl(nf)):fxNoNext()})()+'</div>'+audioband()+followStrip()
 +sec('الأخبار','آخر الأخبار','/news','كل الأخبار')+'<div class="newsgrid">'+(R[0]?card(R[0],'feat'):'')+R.slice(1,7).map(function(n){return card(n)}).join('')+'</div>'
 +sec('المباريات','القادمة','/fixtures','كل المباريات')+'<div class="rows">'+fx(fxUp().slice(1,4))+'</div>'
@@ -382,7 +386,7 @@ pages['/scorers']=scorersPage;
 /* ===== SEO: per-page meta and structured data ===== */
 var BASE='https://barcatoday.github.io/barca-data/',SITE='برشلونة اليوم',FBURL='https://www.facebook.com/profile.php?id=100090815015369';
 var PT={'/':'الرئيسية','/news':'الأخبار','/fixtures':'المباريات','/results':'النتائج','/table':'ترتيب الدوري الإسباني','/squad':'لاعبو برشلونة','/scorers':'هدافو الفريق وترتيب اللاعبين','/stories':'قصص','/analysis':'التحليل','/games':'ألعاب','/audio':'الملخص الصوتي اليومي','/podcast':'بودكاست برشلونة اليوم الأسبوعي','/history':'تاريخ نادي برشلونة','/rivals':'أخبار ريال مدريد وأتلتيكو','/videos':'فيديوهات','/gallery':'صور اللاعبين','/search':'بحث','/about':'عن الموقع','/privacy':'سياسة الخصوصية','/contact':'تواصل معنا','/disclaimer':'إخلاء مسؤولية'};
-function absImg(x){if(!x)return BASE+'og.png';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
+function absImg(x){if(!x)return BASE+'og-cover.jpg';if(/^https?:/.test(x))return x;return BASE+String(x).replace(/^\.?\//,'')}
 function setAttr(sel,attr,val){var el=document.querySelector(sel);if(el&&val!=null)el.setAttribute(attr,val)}
 function ldSet(o){var el=document.getElementById('ldx');if(!el){el=document.createElement('script');el.id='ldx';el.type='application/ld+json';document.head.appendChild(el)}el.textContent=JSON.stringify(o)}
 function orgLD(){return {"@type":"Organization","@id":BASE+'#org',"name":SITE,"url":BASE,"logo":{"@type":"ImageObject","url":BASE+'icon-512.png',"width":512,"height":512},"sameAs":[FBURL],"description":"موقع مشجعين غير رسمي لمتابعة نادي برشلونة بالعربية"}}
@@ -420,7 +424,7 @@ function seo(){if(LANG!=='ar')return;
    graph.push(crumbLD([[SITE,''],['الفريق','/squad'],[PP.ar||PP.name,'/player/'+PP.id]]))}}
  else if(r==='/table'){title='ترتيب الدوري الإسباني | '+SITE;desc='جدول ترتيب الدوري الإسباني محدَّثًا، من ESPN.';canon=BASE+'#/table';graph.push(crumbLD([[SITE,''],['الترتيب','/table']]))}
  if(!title){var nm=PT[r]||PT['/'];title=(r==='/'?SITE+' | أخبار ومباريات ونتائج وقصص نادي برشلونة بالعربية':nm+' | '+SITE);desc='أخبار برشلونة أولًا بأول، مواعيد المباريات بتوقيت مكة، النتائج والتفاصيل، وقصص اللاعبين. موقع مشجعين غير رسمي.';canon=BASE+(r==='/'?'':'#'+r);if(r!=='/')graph.push(crumbLD([[SITE,''],[nm,r]]))}
- if(!img)img=BASE+'og.png';
+ if(!img)img=BASE+'og-cover.jpg';
  document.title=title;
  setAttr('meta[name="description"]','content',desc);
  setAttr('link[rel=canonical]','href',canon);
