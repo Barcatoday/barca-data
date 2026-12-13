@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:04:59Z",
+ "updated": "2026-12-13T22:09:45Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-d6fc54c9",
+   "team": "real",
+   "title": "مورينيو يكسر رقم غوارديولا: 100 انتصار في الليجا خلال 131 مباراة فقط",
+   "summary": "جوزي مورينيو أصبح أسرع مدرب يصل إلى 100 انتصار في الليجا بعد فوز ريال مدريد 5-0 على أوساسونا، في 131 مباراة مقابل 132 لغوارديولا عام 2012.",
+   "at": "2026-12-13T22:07:00.000Z",
+   "source": "ماركا",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/13/mou-bate-record-guardiola-tres-lustros.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-59bf6a63",
    "team": "real",
@@ -221,16 +231,6 @@
    "at": "2026-12-12T10:11:00.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-3157b42e",
-   "team": "real",
-   "title": "مورينيو عن تصريحات خيمينيز: «قال الحقيقة، لكن في هذا العالم لا يمكن قولها»",
-   "summary": "قال جوزيه مورينيو إن خوسيه ماريا خيمينيز، لاعب ديبورتيفو السابق في أتلتيكو مدريد، قال «الحقيقة فقط» عندما وصف ريال مدريد بأنه أكبر نادٍ في كرة القدم العالمية، وإن المخطئ ليس اللاعب بل من انتقده.",
-   "at": "2026-12-12T10:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262112/jose-mourinho-sobre-palabras-gimenez-dicho-simplemente-verdad.html",
    "comp": "الدوري الإسباني"
   },
   {
