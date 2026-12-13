@@ -12,6 +12,12 @@ const PER_PAGE = 24;
 const FALLBACK_COUNT = 20;
 const SITE = 'برشلونة اليوم';
 
+/* زر تحميل التطبيق: النسخة والحجم والرابط كلهم من أصل الإصدار في GitHub
+   (Barcatoday/barca-data، الوسم v1.0.6، الملف barca-today-1.0.6.apk).
+   لما ينزل إصدار جديد: غيّر السطر اللي بعده بس (v / mb / url من browser_download_url). */
+const APK = { v: '1.0.6', mb: '13.8', url: 'https://github.com/Barcatoday/barca-data/releases/download/v1.0.6/barca-today-1.0.6.apk' };
+const appDl = () => `<div class="appdl"><a class="dlbtn" href="${APK.url}" rel="noopener"><span class="dlic" aria-hidden="true">⬇</span><span class="dltx"><b>حمّل تطبيق برشلونة اليوم</b><small>الإصدار ${APK.v} · ${APK.mb} ميجابايت · أندرويد 5 فأحدث</small></span></a></div>`;
+
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const CHANGED = [];
 const write = (p, s) => {
@@ -58,6 +64,14 @@ figcaption{font-size:11.5px;color:var(--mut);margin-top:6px}
 .lede{font-size:17.5px;font-weight:600;line-height:1.85;margin:0 0 14px}
 article p{margin:0 0 14px}
 .src{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:13.5px;color:var(--mut)}
+.appdl{padding:0 0 14px;max-width:820px;margin:0 auto}
+.appdl .dlbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(90deg,var(--garnet),var(--blue));color:#fff;text-decoration:none;border-radius:12px;padding:11px 14px}
+.appdl .dlbtn:hover{text-decoration:none;filter:brightness(1.07)}
+.appdl .dlic{font-size:20px;line-height:1}
+.appdl .dltx{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.appdl .dltx b{font-size:15.5px;font-weight:700;line-height:1.5}
+.appdl .dltx small{font-size:11.5px;opacity:.88;line-height:1.6}
+footer .appdl{padding:0 0 12px}
 .app{display:inline-block;margin-top:14px;background:linear-gradient(135deg,var(--blue),var(--garnet));color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600}
 .app:hover{text-decoration:none;opacity:.92}
 aside{margin-top:34px;border-top:1px solid var(--line);padding-top:16px}
@@ -97,10 +111,11 @@ ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</sc
 </head>
 <body>
 <header class="sh"><div class="w"><b>${esc(SITE)}</b><nav><a href="${o.home}">الرئيسية</a><a href="${o.newsHome}">كل الأخبار</a><a href="${o.appHome}">التطبيق</a></nav></div></header>
+${appDl()}
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<footer><div class="w">${appDl()}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
