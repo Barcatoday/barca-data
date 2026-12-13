@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:28:59Z",
+ "updated": "2026-12-13T13:06:11Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-9ee01de5",
+   "team": "atletico",
+   "title": "«كوتي» روميرو يعود إلى تشكيل أتلتيكو مدريد أمام فالنسيا بعد غياب 11 مباراة",
+   "summary": "أعلن أتلتيكو مدريد تشكيله لمواجهة فالنسيا بمشاركة المدافع كريستيان «كوتي» روميرو من البداية بعد غياب 11 مباراة، فيما بدأ خافيير أغيري مدرب فالنسيا بفيليبي أوغرينيتش ولويس ريوهو.",
+   "at": "2026-12-13T12:44:07.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262493/cuti-romero-vuelve-once-simeone-aguirre-sale-inicio-ugrinic-rioja.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-cec7e9b8",
    "team": "real",
@@ -235,15 +245,6 @@
    "at": "2026-12-10T20:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261499/remates-ocasiones-goles-hay-detras-bache-defensivo-atletico.html"
-  },
-  {
-   "id": "atletico-e3d37af1",
-   "team": "atletico",
-   "title": "سيميوني يمدح أوبيد فارغاس ويوضح موقفه",
-   "summary": "أشاد دييغو سيميوني بأوبيد فارغاس قبل مواجهة PSV، لكنه أوضح أن ملف اللاعب سيُحسم في سوق الانتقالات الشتوية، بحسب «موندو ديبورتيفو».",
-   "at": "2026-12-10T18:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261519/simeone-elogia-obed-vargas-deja-clara-situacion.html"
   }
  ]
 }
