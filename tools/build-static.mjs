@@ -309,7 +309,8 @@ if (fs.readFileSync(idxPath, 'utf8') !== idx) { fs.writeFileSync(idxPath, idx); 
   const ver = 'v' + Date.now().toString(36);
   let page = fs.readFileSync(idxPath, 'utf8');
   const stamped = page.replace(/(src=")(app|i18n|i18n2|data|stats|videos|audio|history|ads|breaking|rivals)\.js(?:\?[^"]*)?(")/g,
-    (m, a, name, b) => a + name + '.js?' + ver + b);
+    (m, a, name, b) => a + name + '.js?' + ver + b)
+    .replace(/(href=")(style\.css)(?:\?[^"]*)?(")/, (m, a, name, b) => a + name + '?' + ver + b);
   if (stamped !== page) { fs.writeFileSync(idxPath, stamped); CHANGED.push('index.html'); }
   const swPath = path.join(ROOT, 'sw.js');
   if (fs.existsSync(swPath)) {
