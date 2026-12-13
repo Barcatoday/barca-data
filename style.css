@@ -1185,7 +1185,7 @@ html.wv .appdl{display:none !important}
 .herocover picture{display:block}
 .herocover img{display:block;width:100%;height:auto}
 @media(min-width:760px){
- .herocover{display:flex;justify-content:center;align-items:center;padding:20px 0;min-height:440px;background:radial-gradient(120% 150% at 50% -10%,rgba(165,0,68,.34),rgba(0,77,152,.20) 46%,rgba(8,13,26,.96) 100%)}
+ .herocover{display:flex;justify-content:center;align-items:center;padding:20px 0;min-height:440px;background:radial-gradient(70% 85% at 50% 0%,rgba(165,0,68,.55),rgba(0,77,152,.30) 55%,rgba(8,13,26,0) 100%),linear-gradient(180deg,#170b15,#0b1220 55%,#080d1a)}
  .herocover picture{position:relative;z-index:1;width:auto}
  .herocover img{width:auto;height:400px;max-width:100%;border-radius:14px;box-shadow:0 20px 46px rgba(0,0,0,.6)}
 }
