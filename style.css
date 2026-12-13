@@ -1189,5 +1189,5 @@ html.wv .appdl{display:none !important}
  .herocover picture{position:relative;z-index:1;width:auto}
  .herocover img{width:auto;height:400px;max-width:100%;border-radius:14px;box-shadow:0 20px 46px rgba(0,0,0,.6)}
 }
-html.light .herocover{background:#f2efe8;box-shadow:0 16px 34px -26px rgba(16,20,32,.5)}
-@media(min-width:760px){html.light .herocover{background:radial-gradient(120% 150% at 50% -10%,rgba(165,0,68,.14),rgba(0,77,152,.10) 46%,#f2efe8 100%)}}
+html.light .herocover{box-shadow:0 16px 34px -26px rgba(16,20,32,.5)}
+
