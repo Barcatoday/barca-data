@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:33:04Z",
+ "updated": "2026-12-13T19:06:59Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-4c3e18a0",
+   "team": "real",
+   "title": "تشكيل ريال مدريد أمام أوساسونا: فينيسيوس وبرناردو أساسيان وديوماندي على البدلاء",
+   "summary": "يعود فينيسيوس جونيور وبرناردو سيلفا إلى التشكيل الأساسي لريال مدريد أمام أوساسونا في سانتياغو برنابيو، مع جلوس يان ديوماندي على البدلاء ودخول كارييراس وروديغر في الدفاع.",
+   "at": "2026-12-13T18:48:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262638/once-real-madrid-osasuna-vinicius-diomande.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "atletico-4a898a33",
    "team": "atletico",
@@ -201,16 +211,6 @@
    "at": "2026-12-12T06:54:00.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-a76ea48c",
-   "team": "real",
-   "title": "التهاب السمحاق يؤجل عودة أسينسيو مع ريال مدريد إلى يناير",
-   "summary": "تأجلت عودة راؤول أسينسيو إلى ريال مدريد إلى يناير بعد إصابته بالتهاب في السمحاق أوقفه أسبوعين، بعد تعافٍ متقدّم من كسر في الظنبوب خضع له للجراحة في الأول من أكتوبر.",
-   "at": "2026-12-11T22:35:00.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html",
    "comp": "الدوري الإسباني"
   },
   {
