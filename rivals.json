@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:55:57Z",
+ "updated": "2026-12-13T22:04:59Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-59bf6a63",
+   "team": "real",
+   "title": "ريال مدريد يختم 2026 بفوز 5-0 على أوساسونا ويبقى ثماني نقاط خلف برشلونة",
+   "summary": "ريال مدريد فاز على أوساسونا 5-0 في الجولة 16 من الليجا، بأهداف مبابي من ركلة جزاء مشكوك فيها وبرناردو سيلفا وأردا غولر وفينيسيوس وإسبي.",
+   "at": "2026-12-13T21:59:00.000Z",
+   "source": "موندو ديبورتيفو",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-bd89653c",
    "team": "real",
@@ -221,16 +231,6 @@
    "at": "2026-12-12T10:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262112/jose-mourinho-sobre-palabras-gimenez-dicho-simplemente-verdad.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-48f0f9db",
-   "team": "real",
-   "title": "مورينيو عن كلام لابورتا: «لا أريد أن أعرف ما يقوله ولا أريد التعليق»",
-   "summary": "رفض جوزيه مورينيو التعليق على تصريحات خوان لابورتا التي دعا فيها إلى الانسجام المؤسسي، وقال إن «الرئيس هو الرئيس ولا يريد التعليق»، وأكد أن فينيسيوس سيبدأ أمام أوساسونا غدًا.",
-   "at": "2026-12-12T09:20:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262095/mourinho-laporta-no-quiero-dice-quiero-comentar.html",
    "comp": "الدوري الإسباني"
   },
   {
