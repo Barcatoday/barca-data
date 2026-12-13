@@ -1179,3 +1179,7 @@ html.wv .appdl{display:none !important}
 @keyframes appdl-shine{0%{left:-35%}55%,100%{left:112%}}
 @media(prefers-reduced-motion:reduce){.appdl .dlbtn,.appdl .dlbtn::after{animation:none !important}}
 @media(max-width:760px){.appdl{padding:8px 12px 0}}
+/* شعار الهيدر: البانر الكامل بدل الدائرة والاسم النصي */
+.brand .blogo{display:block;height:54px;width:auto;border-radius:8px;flex:none}
+@media(max-width:900px){.brand .blogo{height:46px}}
+@media(max-width:420px){.brand .blogo{height:44px}}
