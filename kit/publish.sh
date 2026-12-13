@@ -46,32 +46,13 @@ n=1
 while [ "$n" -le 3 ]; do
   python3 "$D/kit/pages-wait.py" "$T" 65 || true
 
-  # Stage the publish set: the static layer, the data files, the tooling, and
-  # only those photos content.json actually references (never stray blobs).
-  python3 - "$D" <<'PY'
-import json, os, subprocess, sys
-d = sys.argv[1]
-c = json.load(open(os.path.join(d, 'content.json'), encoding='utf-8'))
-paths = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'matchstats.js',
-         'index.html', 'sitemap.xml', 'ads.js', 'static.css', 'style.css', 'app.js',
-         'i18n.js', 'i18n2.js', 'i18n2.data.js', 'sw.js', 'manifest.webmanifest',
-         'robots.txt', 'ads.txt', 'fixtures.html', 'about.html', 'contact.html',
-         'privacy.html', 'data-rights.html', '748381d7d9da933d160ae3cdd4fcc882.txt',
-         'article', 'kit', 'tools']
-for ph in (c.get('photos') or {}).values():
-    src = (ph or {}).get('src')
-    if src and os.path.exists(os.path.join(d, src)):
-        paths.append(src)
-paths = [p for p in paths if os.path.exists(os.path.join(d, p))]
-subprocess.check_call(['git', '-C', d, 'add', '-A', '--'] + paths)
-PY
-
+  # Rebase the work tree onto the remote tip, then stage the publish set: the
+  # static layer, the data files, the tooling, and only those photos
+  # content.json actually references (never stray blobs).
   git -C "$D" fetch --quiet origin main || true
   if git -C "$D" rev-parse --verify --quiet FETCH_HEAD >/dev/null; then
-    git -C "$D" reset --mixed FETCH_HEAD
+    git -C "$D" reset --mixed FETCH_HEAD >/dev/null
   fi
-  # reset --mixed drops local commits from history but keeps the work tree, so
-  # re-stage after it (the fetch may have moved the base).
   python3 - "$D" <<'PY'
 import json, os, subprocess, sys
 d = sys.argv[1]
