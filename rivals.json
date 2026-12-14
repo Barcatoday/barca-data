@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:40:17Z",
+ "updated": "2026-12-14T17:01:21Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-f3eff3e0",
+   "team": "atletico",
+   "title": "أتلتيكو يفقد قدرته على الرد في شهر صعب",
+   "summary": "يعيش أتلتيكو مدريد ديسمبر صعبًا وسط سلسلة إصابات غيّرت شكل الفريق، وفقد أحد أبرز ما ميزه في سنوات سيميوني: القدرة على الرد بعد التأخر.",
+   "at": "2026-12-14T17:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262863/atletico-queda-reaccion.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-ab0b3fd8",
+   "team": "atletico",
+   "title": "سيريزو: سنواصل القتال على الليجا مهما قالوا",
+   "summary": "رفض إنريكي سيريزو، رئيس أتلتيكو مدريد، اعتبار صراع الليجا منتهيًا بعد سلسلة النتائج السيئة، وقال إن الفريق سيواصل القتال «مهما قالوا».",
+   "at": "2026-12-14T16:31:03.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263033/cerezo-seguiremos-peleando-laliga-digan-digan.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-26fb1e0b",
    "team": "real",
@@ -231,26 +251,6 @@
    "at": "2026-12-13T16:30:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262586/simeone-preocupado-igual-gente-club-ambiente.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-58bc8521",
-   "team": "atletico",
-   "title": "أوبلاك بعد تعادل فالنسيا: «الوضع غريب وكثرة الأهداف في مرمانا لا يمكن قبولها»",
-   "summary": "اعترف يان أوبلاك حارس أتلتيكو مدريد بالقلق داخل غرفة الملابس بعد التعادل 2-2 مع فالنسيا ورابع مباراة بلا فوز، وقال إن كثرة الأهداف المستقبلة مسؤولية الفريق كله وليس الدفاع وحده.",
-   "at": "2026-12-13T15:14:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262554/oblak-dinamica-rara-son-goles-no-permitir.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-7a1fb3e6",
-   "team": "atletico",
-   "title": "أتلتيكو مدريد يتعادل 2-2 مع فالنسيا ويبتعد 13 نقطة عن برشلونة",
-   "summary": "تعادل أتلتيكو مدريد مع فالنسيا 2-2 في الجولة 16 من الليجا، بعدما تقدم بهدف في مرماه لمدافع فالنسيا كوبيتي ورد ساديك، ثم أعاد غريمالدو التقدم بركلة حرة وأدرك دانجوما التعادل قبل الاستراحة، ليصبح رابع لقاء بلا فوز للفريق ويبتعد 13 نقطة عن برشلونة.",
-   "at": "2026-12-13T14:58:17.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262530/cronica-atletico-madrid-valencia.html",
    "comp": "الدوري الإسباني"
   }
  ]
