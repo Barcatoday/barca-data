@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:22:30Z",
+ "updated": "2026-12-14T04:40:51Z",
  "teams": [
   {
    "id": "real",
@@ -31,6 +31,16 @@
    "at": "2026-12-13T22:44:38.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262731/mensaje-vinicius-gol-osasuna.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-d4e7e447",
+   "team": "real",
+   "title": "ميندي يعود للعب مع ريال مدريد بعد غياب سبعة أشهر وعشرة أيام",
+   "summary": "شارك الفرنسي فيرلاند ميندي بديلًا في الدقيقة 82 أمام أوساسونا، ليعود إلى الملاعب بعد غياب سبعة أشهر وعشرة أيام، في أول دقائق له تحت قيادة مورينيو.",
+   "at": "2026-12-13T22:21:42.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262719/ferland-mendy-vuelve-jugar-siete-meses.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -154,6 +164,16 @@
    "comp": "الدوري الإسباني"
   },
   {
+   "id": "atletico-d4966e35",
+   "team": "atletico",
+   "title": "أليماني: تجديد سيميوني سيُحل بشكل طبيعي عندما تجلس الأطراف",
+   "summary": "قال ماتيو أليماني، مدير كرة القدم الاحترافية في أتلتيكو مدريد، إن تجديد سيميوني سيُحل بشكل طبيعي عندما تجلس الأطراف، مشيرًا إلى علاقة تتجاوز الجانب المهني.",
+   "at": "2026-12-13T14:02:07.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262531/alemany-renovacion-simeone-resolvera-dos-partes-sienten.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
    "id": "atletico-56fd13c6",
    "team": "atletico",
    "title": "غريزمان ضيف مفاجئ في متروبوليتانو لمتابعة أتلتيكو مدريد أمام فالنسيا",
@@ -161,6 +181,16 @@
    "at": "2026-12-13T13:19:41.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262508/griezmann-invitado-sorpresa-atletico-valencia.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-ca592966",
+   "team": "real",
+   "title": "مدرب كاستيا: إصابة هوغو دي ليانوس في الركبة أسوأ خبر في يوم الخسارة أمام سرقسطة",
+   "summary": "وصف مدرب ريال مدريد كاستيا إصابة هوغو دي ليانوس في الركبة بأنها أسوأ ما في يوم الخسارة 0-2 أمام ريال سرقسطة، بعد أن سمع اللاعب طقطقة في ركبته.",
+   "at": "2026-12-13T13:19:10.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262512/peor-noticia-podido-escuchar-crujido.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -204,26 +234,6 @@
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-470533c2",
-   "team": "real",
-   "title": "ريال مدريد يستقبل أوساسونا بغياب رودريغو وأسينسيو وتشواميني الموقوف",
-   "summary": "أعلن جوزيه مورينيو قائمة ريال مدريد لمواجهة أوساسونا مساء الأحد في سانتياغو برنابيو، بغياب رودريغو وأسينسيو للإصابة وتشواميني للإيقاف، مع ضم حارس الأكاديمية ميستري كحارس ثالث.",
-   "at": "2026-12-12T13:12:54.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262182/convocatoria-real-madrid-osasuna.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-c5d38512",
-   "team": "real",
-   "title": "مورينيو يدافع عن سلوك فينيسيوس: «لا مثيل له» ويؤكد أنه سيلعب أمام أوساسونا لأنه يستحق",
-   "summary": "قال جوزيه مورينيو إن سلوك فينيسيوس جونيور «لا مثيل له» منذ وصوله إلى ريال مدريد، وإن البرازيلي سيعود إلى التشكيل أمام أوساسونا غدًا لأنه يستحق ذلك وليس مجاملة، بعد أن لم يشارك في أي دقيقة أمام أرسنال.",
-   "at": "2026-12-12T11:52:00.000Z",
-   "source": "ESPN",
-   "href": "https://www.espn.com/soccer/story/_/id/50759204/jose-mourinho-defends-vinicius-junior-behaviour-real-madrid",
-   "comp": "الدوري الإسباني"
-  },
-  {
    "id": "atletico-ce44d6fa",
    "team": "atletico",
    "title": "خوليان ألفاريز يتدرب منفردًا مرة أخرى ويصبح موضع شك كبير أمام فالنسيا",
@@ -242,16 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261898/atletico-vuelve-trabajo-julian-alvarez-trabajando-solitario.html",
    "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-a7648ff0",
-   "team": "atletico",
-   "title": "أتلتيكو مدريد يعلن إصابة باينا العضلية: يغيب عن فالنسيا وأروسا وسيلتا",
-   "summary": "أعلن أتلتيكو مدريد إصابة أليكس باينا العضلية التي تعرض لها في الشوط الأول أمام PSV، ليغيب عن مواجهات فالنسيا وأروسا في الكأس وسيلتا، مع احتمال عودته أمام رايو فاليكانو في 2 يناير.",
-   "at": "2026-12-11T16:01:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261897/confirma-lesion-baena-no-jugara-2027.html",
-   "comp": "الدوري الإسباني وكأس الملك"
   }
  ]
 }
