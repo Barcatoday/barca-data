@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:40:51Z",
+ "updated": "2026-12-14T16:40:17Z",
  "teams": [
   {
    "id": "real",
@@ -14,83 +14,183 @@
  ],
  "items": [
   {
-   "id": "real-df5c8386",
+   "id": "real-26fb1e0b",
    "team": "real",
-   "title": "مورينيو عن لقب الليجا: «لا أراه مستحيلًا ولا ممكنًا» ويصف المتصدر بفريق كبير بمدرب كبير",
-   "summary": "قال جوزيه مورينيو بعد فوز ريال مدريد 5-0 على أوساسونا إنه لا يرى التتويج بالليجا مستحيلًا ولا ممكنًا، وإن الفريق المتصدر فريق كبير بمدرب كبير ولاعبين كبار، وأشار إلى أن فريقه وصل إلى 100 انتصار في 131 مباراة.",
-   "at": "2026-12-13T22:56:18.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/13/jose-mourinho-ganar-liga-barca-gran-equipo-ver-resto.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-458752c0",
-   "team": "real",
-   "title": "فينيسيوس بعد هدفه في أوساسونا: «بعدنا سنكون نحن من جديد»",
-   "summary": "نشر فينيسيوس رسالة على إنستغرام بعد هدفه الرائع في مرمى أوساسونا قائلًا «بعدنا سنكون نحن من جديد»، في مباراة عاد فيها أساسيًا بعد استبعاده من مواجهة أرسنال وصفق له البرنابيو.",
-   "at": "2026-12-13T22:44:38.000Z",
+   "title": "لقطة مبابي بعد استبداله أمام أوساسونا تلفت الأنظار",
+   "summary": "أجرى مورينيو تبديلًا ثلاثيًا في الدقيقة 78 أمام أوساسونا، وكان كيليان مبابي أحد اللاعبين الخارجين، في لقطة أثارت انتباه المتابعين.",
+   "at": "2026-12-14T14:57:00.000Z",
    "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262731/mensaje-vinicius-gol-osasuna.html",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262962/ojo-gesto-mbappe-mourinho-le-quito-campo.html",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-d4e7e447",
+   "id": "real-6af56f41",
    "team": "real",
-   "title": "ميندي يعود للعب مع ريال مدريد بعد غياب سبعة أشهر وعشرة أيام",
-   "summary": "شارك الفرنسي فيرلاند ميندي بديلًا في الدقيقة 82 أمام أوساسونا، ليعود إلى الملاعب بعد غياب سبعة أشهر وعشرة أيام، في أول دقائق له تحت قيادة مورينيو.",
-   "at": "2026-12-13T22:21:42.000Z",
+   "title": "إسبي يصبح رابع هدافي ريال مدريد بعد هدفه في أوساسونا",
+   "summary": "استغل كارلوس إسبي، 21 عامًا، الدقائق التي منحه إياها مورينيو أمام أوساسونا وسجل هدف 5-0 في الدقيقة 87، ليصبح رابع هدافي ريال مدريد هذا الموسم.",
+   "at": "2026-12-14T14:12:00.000Z",
    "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262719/ferland-mendy-vuelve-jugar-siete-meses.html",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262946/espi-cuarto-maximo-goleador-real-madrid.html",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-d6fc54c9",
+   "id": "real-81c785a1",
    "team": "real",
-   "title": "مورينيو يكسر رقم غوارديولا: 100 انتصار في الليجا خلال 131 مباراة فقط",
-   "summary": "جوزي مورينيو أصبح أسرع مدرب يصل إلى 100 انتصار في الليجا بعد فوز ريال مدريد 5-0 على أوساسونا، في 131 مباراة مقابل 132 لغوارديولا عام 2012.",
-   "at": "2026-12-13T22:07:00.000Z",
-   "source": "ماركا",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/13/mou-bate-record-guardiola-tres-lustros.html",
+   "title": "مورينيو يطلب من الجمهور ترك فينيسيوس «في هدوء» بعد هدفه الرائع",
+   "summary": "قال جوزيه مورينيو إن الوقت حان لترك فينيسيوس جونيور «في هدوء» بعد أن سجل البرازيلي هدفًا رائعًا في فوز ريال مدريد 5-0 على أوساسونا.",
+   "at": "2026-12-14T14:00:00.000Z",
+   "source": "ESPN",
+   "href": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-59bf6a63",
+   "id": "real-ab93b5e5",
    "team": "real",
-   "title": "ريال مدريد يختم 2026 بفوز 5-0 على أوساسونا ويبقى ثماني نقاط خلف برشلونة",
-   "summary": "ريال مدريد فاز على أوساسونا 5-0 في الجولة 16 من الليجا، بأهداف مبابي من ركلة جزاء مشكوك فيها وبرناردو سيلفا وأردا غولر وفينيسيوس وإسبي.",
-   "at": "2026-12-13T21:59:00.000Z",
-   "source": "موندو ديبورتيفو",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html",
+   "title": "ريال مدريد ينهي 2026 بتدريب مفتوح للأعضاء في دي ستيفانو",
+   "summary": "أبلغ ريال مدريد أعضاءه بأن 31 ديسمبر سيشهد التدريب المفتوح التقليدي في ملعب ألفريدو دي ستيفانو، ليكون آخر نشاط للفريق في العام.",
+   "at": "2026-12-14T13:42:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262940/real-madrid-acabara-ano-entrenamiento-abierto-socios.html",
+   "comp": "النادي"
+  },
+  {
+   "id": "real-93e9fe5e",
+   "team": "real",
+   "title": "فينيسيوس وديونه تجاه جمهور ريال مدريد",
+   "summary": "يعد فينيسيوس من أكثر اللاعبين إثارة للجدل داخل جمهور ريال مدريد في السنوات الأخيرة، بين ما قدمه للفريق وما ينتظره الجمهور منه.",
+   "at": "2026-12-14T13:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262882/vinicius-deuda-madridismo.html",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-bd89653c",
+   "id": "real-70e28ef6",
    "team": "real",
-   "title": "برناردو سيلفا يضاعف تقدم ريال مدريد إلى 2-0 أمام أوساسونا",
-   "summary": "سجل البرتغالي برناردو سيلفا الهدف الثاني لريال مدريد في الدقيقة 50 أمام أوساسونا، بعد كرة مشتركة مع مبابي وأردا غولر داخل المنطقة.",
-   "at": "2026-12-13T21:15:00.000Z",
-   "source": "موندو ديبورتيفو",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262693/bernardo-silva-pone-tierra-medio.html",
+   "title": "البرنابيو في 2026: 22 فوزًا وتعادل واحد وثلاث خسائر",
+   "summary": "خاض ريال مدريد أمام أوساسونا آخر مبارياته في البرنابيو عام 2026، بمحصلة 22 فوزًا وتعادل واحد وثلاث خسائر في الليجا على ملعبه.",
+   "at": "2026-12-14T12:30:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262895/montana-rusa-real-madrid-bernabeu-2026.html",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-84c43203",
+   "id": "atletico-019da12c",
+   "team": "atletico",
+   "title": "ماريو سواريز يشير إلى أحد أكبر عيوب أتلتيكو مدريد",
+   "summary": "بعد التعادل 2-2 مع فالنسيا في الميتروبوليتانو، أشار ماريو سواريز إلى أحد أكبر عيوب أتلتيكو مدريد الحالي في صراع الليجا.",
+   "at": "2026-12-14T12:30:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262856/mario-suarez-subraya-grandes-carencias-atletico.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-bfbbcfd1",
    "team": "real",
-   "title": "مبابي يفتتح التسجيل لريال مدريد من ركلة جزاء ويصل إلى هدفه 23 في 23 مباراة",
-   "summary": "احتسب الحكم كينتيرو ركلة جزاء لريال مدريد في الدقيقة 23 بعد دفع من هيراندو على مبابي، نفذها الفرنسي بنفسه مسجلًا هدفه الـ23 في 23 مباراة هذا الموسم مع الفريق بين الليجا ودوري الأبطال.",
-   "at": "2026-12-13T20:35:00.000Z",
+   "title": "«دائمًا نفس الشيء»: رد فعل أراتيساتي على ركلة جزاء البرنابيو",
+   "summary": "بدأ ريال مدريد فوزه 5-0 على أوساسونا بركلة جزاء نفذها مبابي بعد خطأ على نفسه، وعلق مدرب أوساسونا أراتيساتي على القرار بعبارة «دائمًا نفس الشيء».",
+   "at": "2026-12-14T12:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262870/siempre-igual-reaccion-arrasate-penalty-bernabeu.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-25f2eb9f",
+   "team": "real",
+   "title": "مورينيو يغلق باب خروج تياغو من ريال مدريد",
+   "summary": "شارك تياغو في الدقائق الأخيرة من مباراة أوساسونا، وبعد اللقاء أوضح مورينيو موقفه بخصوص مستقبل اللاعب الشاب وبقائه في الفريق.",
+   "at": "2026-12-14T11:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262829/mourinho-le-cierra-puerta-salida-thiago.html",
+   "comp": "انتقالات"
+  },
+  {
+   "id": "atletico-3562a29e",
+   "team": "atletico",
+   "title": "أتلتيكو بلا خوليان يستعد للكأس كمنقذ للموسم",
+   "summary": "بعد أقل من 24 ساعة من التعادل مع فالنسيا، تدرب أتلتيكو مدريد في ماجاداهوندا لبدء التحضير لمباراة الكأس، في وقت يغيب فيه خوليان ألفاريز.",
+   "at": "2026-12-14T10:56:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262848/atletico-julian-mira-copa-revulsivo.html",
+   "comp": "كأس الملك"
+  },
+  {
+   "id": "atletico-721cbe4b",
+   "team": "atletico",
+   "title": "أغيري يعيش لحظة مؤثرة في عودته إلى جمهور أتلتيكو",
+   "summary": "عاش خافيير أغيري، مدرب فالنسيا، لحظة مؤثرة عند لقاء جمهور أتلتيكو مدريد، وهو النادي الذي دربه بين 2006 و2009.",
+   "at": "2026-12-14T10:41:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262835/emocion-aguirre-reencontrarse-aficion-atletico.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-190b3acd",
+   "team": "atletico",
+   "title": "أتلتيكو وسيميوني: قرار وشيك مع استمرار السقوط",
+   "summary": "يعيش أتلتيكو مدريد أيامًا صعبة بعد خروجه المبكر من صراع الليجا في ديسمبر، والأنظار تتجه إلى قرار محتمل بشأن مستقبل دييغو سيميوني.",
+   "at": "2026-12-14T10:31:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262818/atleti-simeone-decision-inminente.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-5b587efd",
+   "team": "real",
+   "title": "موهبة ريال مدريد سيرخيو كاستيلون تبدأ بالانفجار بعد رفضها برشلونة",
+   "summary": "عاش سيرخيو كاستيلون، 18 عامًا، نهاية أسبوع خاصة بمشاركته الأولى مع كاستيا، بعد أن رفض في الصيف الماضي عرض برشلونة وأندية من البريميرليغ والسيري آ.",
+   "at": "2026-12-14T10:24:00.000Z",
    "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/13/mbappe-penaltito-gol-23-23-partidos.html",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
+   "comp": "انتقالات"
+  },
+  {
+   "id": "real-4065f6a0",
+   "team": "real",
+   "title": "هويخسن: إذا حافظنا على نظافة شباكنا فلدينا فرص كبيرة للفوز",
+   "summary": "قال دين هويخسن إن ريال مدريد يملك فرصًا كبيرة للفوز إذا حافظ على نظافة شباكه، بعد الفوز 5-0 على أوساسونا.",
+   "at": "2026-12-14T10:16:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262821/huijsen-mantenemos-porteria-cero-muchas-posibilidades-ganar.html",
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-101dfa09",
+   "id": "real-8a0d3186",
    "team": "real",
-   "title": "محلل تحكيمي: ركلة جزاء مبابي أمام أوساسونا «أقل من أن تُحتسب»",
-   "summary": "قال غونزاليس فويرتس، محلل التحكيم في راديو ماركا، إن الدفع الذي تعرض له مبابي داخل المنطقة أمام أوساسونا «قليل جدًا» لاحتساب ركلة جزاء، وإنه يستبعد أن يُسقط مثل هذا التلامس لاعبًا بحجم الفرنسي.",
-   "at": "2026-12-13T20:29:00.000Z",
-   "source": "ماركا",
-   "href": "https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
+   "title": "JJ غابرييل في البرنابيو وصفقة ريال مدريد متوقفة على موافقة فيفا",
+   "summary": "حضر JJ غابرييل، 16 عامًا، إلى البرنابيو، بعد أن توقفت صفقة انتقاله إلى ريال مدريد في اللحظات الأخيرة بانتظار موافقة الاتحاد الدولي لكرة القدم.",
+   "at": "2026-12-14T10:05:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262817/jj-gabriel-bernabeu.html",
+   "comp": "انتقالات"
+  },
+  {
+   "id": "real-cf3db45f",
+   "team": "real",
+   "title": "مشاكل «برنابيو ماركت» مستمرة مع ريال مدريد",
+   "summary": "تتواصل المشاكل بين ريال مدريد ومشروع «برنابيو ماركت» المتعلق باستغلال مساحات الملعب، بعد أن كانت الصحافة قد كشفت عنها في مارس الماضي.",
+   "at": "2026-12-14T10:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262787/problemas-real-madrid-bernabeu-market.html",
+   "comp": "النادي"
+  },
+  {
+   "id": "atletico-830b29ee",
+   "team": "atletico",
+   "title": "الميتروبوليتانو: من حصن أتلتيكو إلى نقطة ضعفه",
+   "summary": "كان الميتروبوليتانو حصنًا لأتلتيكو مدريد في السنوات الأخيرة، لكنه تحول هذا الموسم إلى نقطة ضعف بعد سلسلة نتائج سلبية على أرضه.",
+   "at": "2026-12-14T09:32:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262799/metropolitano-fortin-punto-debil.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-acf05df0",
+   "team": "atletico",
+   "title": "وداع مبكر جديد لصراع الليجا في أتلتيكو مدريد",
+   "summary": "واصل أتلتيكو مدريد سقوطه بتعادل 2-2 مع فالنسيا في الميتروبوليتانو، ليبتعد مجددًا عن صراع الليجا قبل منتصف الموسم.",
+   "at": "2026-12-14T08:53:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262784/adios-prematuro-pelea-laliga.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -111,16 +211,6 @@
    "at": "2026-12-13T19:19:00.000Z",
    "source": "موندو ديبورتيفو",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262650/kang-in-jodidos-hay-mirar-hemos-hecho-mal.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-4c3e18a0",
-   "team": "real",
-   "title": "تشكيل ريال مدريد أمام أوساسونا: فينيسيوس وبرناردو أساسيان وديوماندي على البدلاء",
-   "summary": "يعود فينيسيوس جونيور وبرناردو سيلفا إلى التشكيل الأساسي لريال مدريد أمام أوساسونا في سانتياغو برنابيو، مع جلوس يان ديوماندي على البدلاء ودخول كارييراس وروديغر في الدفاع.",
-   "at": "2026-12-13T18:48:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262638/once-real-madrid-osasuna-vinicius-diomande.html",
    "comp": "الدوري الإسباني"
   },
   {
@@ -161,96 +251,6 @@
    "at": "2026-12-13T14:58:17.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262530/cronica-atletico-madrid-valencia.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-d4966e35",
-   "team": "atletico",
-   "title": "أليماني: تجديد سيميوني سيُحل بشكل طبيعي عندما تجلس الأطراف",
-   "summary": "قال ماتيو أليماني، مدير كرة القدم الاحترافية في أتلتيكو مدريد، إن تجديد سيميوني سيُحل بشكل طبيعي عندما تجلس الأطراف، مشيرًا إلى علاقة تتجاوز الجانب المهني.",
-   "at": "2026-12-13T14:02:07.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262531/alemany-renovacion-simeone-resolvera-dos-partes-sienten.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-56fd13c6",
-   "team": "atletico",
-   "title": "غريزمان ضيف مفاجئ في متروبوليتانو لمتابعة أتلتيكو مدريد أمام فالنسيا",
-   "summary": "عاد أنطوان غريزمان إلى ملعب متروبوليتانو لمتابعة أتلتيكو مدريد أمام فالنسيا من المدرجات، مستغلًا توقف الدوري الأميركي، فاستقبلته الجماهير بتحية خاصة بعد مسيرة انتهت في مايو 2026 كأفضل هداف في تاريخ النادي.",
-   "at": "2026-12-13T13:19:41.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262508/griezmann-invitado-sorpresa-atletico-valencia.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-ca592966",
-   "team": "real",
-   "title": "مدرب كاستيا: إصابة هوغو دي ليانوس في الركبة أسوأ خبر في يوم الخسارة أمام سرقسطة",
-   "summary": "وصف مدرب ريال مدريد كاستيا إصابة هوغو دي ليانوس في الركبة بأنها أسوأ ما في يوم الخسارة 0-2 أمام ريال سرقسطة، بعد أن سمع اللاعب طقطقة في ركبته.",
-   "at": "2026-12-13T13:19:10.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262512/peor-noticia-podido-escuchar-crujido.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-9ee01de5",
-   "team": "atletico",
-   "title": "«كوتي» روميرو يعود إلى تشكيل أتلتيكو مدريد أمام فالنسيا بعد غياب 11 مباراة",
-   "summary": "أعلن أتلتيكو مدريد تشكيله لمواجهة فالنسيا بمشاركة المدافع كريستيان «كوتي» روميرو من البداية بعد غياب 11 مباراة، فيما بدأ خافيير أغيري مدرب فالنسيا بفيليبي أوغرينيتش ولويس ريوهو.",
-   "at": "2026-12-13T12:44:07.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262493/cuti-romero-vuelve-once-simeone-aguirre-sale-inicio-ugrinic-rioja.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-cec7e9b8",
-   "team": "real",
-   "title": "«ماركا»: محيط فينيسيوس يدفعه للرحيل عن ريال مدريد وأرسنال وباريس يترقبان",
-   "summary": "ذكرت صحيفة «ماركا» أن المقربين من فينيسيوس جونيور يحاولون إقناعه بفتح باب الرحيل عن ريال مدريد رغم تمسكه بالنجاح مع الفريق، في وقت يفضّل فيه مورينيو يان ديوماندي عليه ويفقد فيه اللاعب دعم فلورنتينو بيريز.",
-   "at": "2026-12-13T09:59:40.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262456/no-quiere-entorno-le-recomienda-salir.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-4d779904",
-   "team": "atletico",
-   "title": "أتلتيكو مدريد يفقد خوليان ألفاريز وباينا ولوكمان وسورلوث أمام فالنسيا ويعود كوتي روميرو إلى القائمة",
-   "summary": "أعلن أتلتيكو مدريد قائمة مباراة فالنسيا غدًا في الميتروبوليتانو بغياب خوليان ألفاريز وأليكس باينا وأدي مولا لوكمان وألكسندر سورلوث، في وقت عاد فيه المدافع كريستيان روميرو «كوتي» إلى القائمة.",
-   "at": "2026-12-12T19:17:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261212/1004262312/atletico-confirma-cuatro-bajas-sensibles-medirse-valencia-regreso.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-7a89b4d2",
-   "team": "real",
-   "title": "مورينيو يؤكد عودة برناردو سيلفا إلى تشكيل ريال مدريد أمام أوساسونا",
-   "summary": "أكد جوزيه مورينيو أن برناردو سيلفا سيعود إلى التشكيل الأساسي لريال مدريد في مواجهة أوساسونا، بعد أن غاب عن المشاركة الأساسية منذ مباراة ألافيس رغم دوره في سلسلة الانتصارات العشرة.",
-   "at": "2026-12-12T14:49:45.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262215/regreso-bernardo-silva.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-ce44d6fa",
-   "team": "atletico",
-   "title": "خوليان ألفاريز يتدرب منفردًا مرة أخرى ويصبح موضع شك كبير أمام فالنسيا",
-   "summary": "تدرب خوليان ألفاريز منفردًا للمرة الثانية على التوالي بسبب كدمة في القدم، وأصبح موضع شك كبير للمشاركة مع أتلتيكو مدريد أمام فالنسيا غدًا، في وقت يغيب فيه سورلوث ولوكمان وباينا.",
-   "at": "2026-12-12T10:37:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261212/1004262130/julian-alvarez-sigue-trabajo-solitario-seria-duda-valencia.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-0bbe1c09",
-   "team": "atletico",
-   "title": "خوليان ألفاريز يتدرب منفردًا في الصالة وأتلتيكو يستعيد كوتي روميرو",
-   "summary": "عاد أتلتيكو مدريد إلى التدريبات بعد مواجهة PSV، وغاب خوليان ألفاريز عن العشب ليعمل منفردًا في الصالة الرياضية من دون إعلان عن مشكلة بدنية، بينما شارك كوتي روميرو مع المجموعة ويُنتظر أن يبدأ أمام فالنسيا.",
-   "at": "2026-12-11T16:11:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261211/1004261898/atletico-vuelve-trabajo-julian-alvarez-trabajando-solitario.html",
    "comp": "الدوري الإسباني"
   }
  ]
