@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:01:21Z",
+ "updated": "2026-12-14T19:08:07Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-a4b6f06c",
+   "team": "real",
+   "title": "الكأس فرصة للاعبين البدلاء في ريال مدريد",
+   "summary": "يدخل ريال مدريد مشواره في كأس الملك بعد ثلث الموسم، ويرى «موندو ديبورتيفو» أن البطولة تمنح اللاعبين الأقل مشاركة فرصة حقيقية للعب مع الفريق الأول.",
+   "at": "2026-12-14T18:40:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263049/copa-oportunidad-gregarios.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "atletico-f3eff3e0",
    "team": "atletico",
@@ -182,16 +192,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262817/jj-gabriel-bernabeu.html",
    "comp": "انتقالات"
-  },
-  {
-   "id": "real-cf3db45f",
-   "team": "real",
-   "title": "مشاكل «برنابيو ماركت» مستمرة مع ريال مدريد",
-   "summary": "تتواصل المشاكل بين ريال مدريد ومشروع «برنابيو ماركت» المتعلق باستغلال مساحات الملعب، بعد أن كانت الصحافة قد كشفت عنها في مارس الماضي.",
-   "at": "2026-12-14T10:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262787/problemas-real-madrid-bernabeu-market.html",
-   "comp": "النادي"
   },
   {
    "id": "atletico-830b29ee",
