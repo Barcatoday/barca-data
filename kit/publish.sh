@@ -87,7 +87,7 @@ PY
     stamp "publish: pushed $(git -C "$D" rev-parse --short HEAD)"
   fi
 
-  python3 - "$D" "$T" <<'PY' && exit 0
+  if python3 - "$D" "$T" <<'PY'
 import sys, os, json, time, urllib.request
 d, t = sys.argv[1:3]
 tok = open(t).read().strip()
@@ -142,15 +142,60 @@ print('pages build: %s' % state)
 
 ids = newest_ids(2)
 urls = [SITE, SITE + 'content.json'] + [SITE + 'article/%s.html' % i for i in ids]
+
+
+def all_live():
+    return not [u for u in urls if not http_ok(u, tries=1, pause=0)]
+
+
+def pages_run():
+    """The Pages workflow run for this commit, so a failed deploy can be re-run."""
+    try:
+        rs = call('/actions/runs?head_sha=%s&per_page=10' % sha).get('workflow_runs') or []
+    except Exception:
+        return None
+    runs = [r for r in rs if 'pages' in (r.get('name') or '').lower()]
+    return runs[0] if runs else None
+
+
+def rerun_failed(run):
+    req = urllib.request.Request(
+        API + '/actions/runs/%s/rerun-failed-jobs' % run['id'],
+        data=b'{}', headers=H, method='POST')
+    urllib.request.urlopen(req, timeout=30).read()
+
+
 bad = [u for u in urls if not http_ok(u)]
+run = None
+if bad or state == 'errored':
+    # A GitHub-side deploy failure (queue timeout, image pull, runner hiccup) is
+    # not fixed by pushing the same content again: re-run the failed Pages job
+    # on this very commit instead, then give it five minutes to go live.
+    run = pages_run()
+    if run:
+        print('publish: pages run %s finished %s (%s)' % (run['id'], run.get('conclusion'), run.get('html_url')))
+    if run and run.get('conclusion') == 'failure':
+        try:
+            rerun_failed(run)
+            print('publish: re-ran the failed Pages job on run %s: %s' % (run['id'], run.get('html_url')))
+        except Exception as e:
+            print('publish: could not re-run run %s (%s): %s' % (run['id'], run.get('html_url'), e))
+    deadline = time.time() + 300
+    while time.time() < deadline and not all_live():
+        time.sleep(10)
+    bad = [u for u in urls if not http_ok(u, tries=1, pause=0)]
+
 if bad:
-    print('publish: WARNING pushed %s but these URLs are not 200: %s' % (sha[:7], ', '.join(bad)))
+    where = (' — run %s: %s' % (run['id'], run.get('html_url'))) if run else ''
+    print('publish: FAILED — pushed %s but these URLs are not 200%s: %s' % (sha[:7], where, ', '.join(bad)))
     sys.exit(2)
 print('verified 200: ' + ', '.join(u.replace(SITE, '/') or '/' for u in urls))
 PY
-  stamp "publish: attempt $n failed verification; retrying the whole publish"
-  n=$((n + 1))
-  sleep 5
+  then
+    exit 0
+  fi
+  stamp "publish: deploy never reached the live site; not re-pushing (see the run URL above)"
+  exit 2
 done
 echo "publish: gave up after 3 attempts" >&2
 exit 1
