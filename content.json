@@ -18,6 +18,51 @@
  ],
  "news": [
   {
+   "id": "311",
+   "category": "الفريق",
+   "date": "الثلاثاء 15 ديسمبر 2026",
+   "at": "2026-12-15T13:48:27Z",
+   "photo": "yam311",
+   "source": "ترانسفير ماركت",
+   "href": "https://www.transfermarkt.com/laliga-market-values-lamine-yamal-hits-world-record-jude-bellingham-hits-euro-200m/view/news/492371",
+   "title": "قيمة لامين يامال تصل إلى 250 مليون يورو في تقدير قياسي من ترانسفير ماركت",
+   "summary": "رفع ترانسفير ماركت تقديره لقيمة جناح برشلونة من 220 إلى 250 مليون يورو، وهو أعلى رقم سجله الموقع لأي لاعب.",
+   "body": [
+    "رفع ترانسفير ماركت تقديره للقيمة السوقية للامين يامال بمقدار 30 مليون يورو، من 220 إلى 250 مليونًا، في تحديثه لقيم لاعبي الدوري الإسباني. وقال الموقع إن هذا أعلى تقدير نشره لأي لاعب.",
+    "هذا الرقم تقدير من الموقع، وليس سعر انتقال أو عرضًا من نادٍ. وشمل التحديث عددًا من لاعبي برشلونة الآخرين: ارتفع تقدير فيرمين لوبيز إلى 120 مليون يورو، ومارك بيرنال إلى 50 مليونًا، وتشافي إسبارت إلى 45 مليونًا."
+   ],
+   "title_en": "Lamine Yamal valued at a record €250m by Transfermarkt",
+   "summary_en": "Transfermarkt raised its estimate for the Barcelona winger from €220m to €250m, the highest valuation the site has published for any player.",
+   "body_en": [
+    "Transfermarkt raised Lamine Yamal’s estimated market value by €30 million from €220m to €250m in its LaLiga update. The site said no player has received a higher valuation in its database.",
+    "This is an estimate, not a transfer fee or an offer from a club. Transfermarkt also raised its estimates for Barcelona’s Fermín López to €120m, Marc Bernal to €50m and Xavi Espart to €45m."
+   ],
+   "title_fr": "Lamine Yamal estimé à 250 millions d’euros, un record pour Transfermarkt",
+   "summary_fr": "Transfermarkt a relevé l’estimation de l’ailier du Barça de 220 à 250 millions d’euros, la plus haute jamais publiée par le site pour un joueur.",
+   "body_fr": [
+    "Lors de sa mise à jour des valeurs de Liga, Transfermarkt a relevé l’estimation de Lamine Yamal de 30 millions d’euros, de 220 à 250 millions. Le site indique qu’aucun joueur n’avait fait l’objet d’une estimation plus élevée.",
+    "Ce chiffre est une estimation, pas un prix de transfert ni une offre. Le site a aussi relevé les estimations de Fermín López à 120 millions d’euros, de Marc Bernal à 50 millions et de Xavi Espart à 45 millions."
+   ],
+   "title_arz": "قيمة لامين يامال وصلت 250 مليون يورو في تقييم قياسي من ترانسفير ماركت",
+   "summary_arz": "ترانسفير ماركت رفع تقييم جناح برشلونة من 220 لـ250 مليون يورو، وده أعلى رقم الموقع سجله لأي لاعب.",
+   "body_arz": [
+    "ترانسفير ماركت رفع القيمة السوقية التقديرية للامين يامال 30 مليون يورو، من 220 لـ250 مليون، في تحديث تقييمات لاعيبة الدوري الإسباني. وقال إن ده أعلى تقييم نشره لأي لاعب.",
+    "الرقم ده تقييم من الموقع، مش سعر انتقال ولا عرض من نادي. ورفع كمان تقييم فيرمين لوبيز لـ120 مليون يورو، ومارك بيرنال لـ50 مليون، وتشافي إسبارت لـ45 مليون."
+   ],
+   "title_ary": "قيمة لامين يامال وصلات لـ250 مليون يورو ف تقييم قياسي من ترانسفير ماركت",
+   "summary_ary": "ترانسفير ماركت طلع التقييم ديال جناح برشلونة من 220 لـ250 مليون يورو، وهو أكبر رقم سجلو الموقع لأي لاعب.",
+   "body_ary": [
+    "ترانسفير ماركت زاد 30 مليون يورو ف القيمة السوقية التقديرية ديال لامين يامال، من 220 لـ250 مليون، ف تحديث ديالو للاعبي الدوري الإسباني. الموقع قال إن هادا أكبر تقييم نشره لأي لاعب.",
+    "هاد الرقم غير تقدير ديال الموقع، ماشي ثمن انتقال ولا عرض من نادي. وزاد حتى ف تقييم فيرمين لوبيز لـ120 مليون يورو، ومارك بيرنال لـ50 مليون، وتشافي إسبارت لـ45 مليون."
+   ],
+   "title_arq": "قيمة لامين يامال وصلت لـ250 مليون يورو في تقييم قياسي من ترانسفير ماركت",
+   "summary_arq": "ترانسفير ماركت رفع تقييم جناح برشلونة من 220 لـ250 مليون يورو، وهو أعلى رقم سجلو الموقع لأي لاعب.",
+   "body_arq": [
+    "ترانسفير ماركت زاد 30 مليون يورو في القيمة السوقية التقديرية تاع لامين يامال، من 220 لـ250 مليون، في تحديث تقييمات لاعبي الدوري الإسباني. وقال باللي هذا أعلى تقييم نشرو لأي لاعب.",
+    "هذا الرقم تقدير تاع الموقع، ماشي سعر انتقال ولا عرض من نادي. ورفع ثاني تقييم فيرمين لوبيز لـ120 مليون يورو، ومارك بيرنال لـ50 مليون، وتشافي إسبارت لـ45 مليون."
+   ]
+  },
+  {
    "id": "310",
    "category": "مباريات",
    "date": "الثلاثاء 15 ديسمبر 2026",
@@ -22059,9 +22104,21 @@
    "author_en": "Willtron",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Ibercaja_Estadio%2C_Zaragoza.jpg"
+  },
+  "yam311": {
+   "src": "photos/yam311.jpg",
+   "alt": "لامين يامال بقميص إسبانيا أمام أليكسيس ماك أليستر",
+   "pos": "50% 50%",
+   "who": "لامين يامال وأليكسيس ماك أليستر في نهائي مونديال 2026، صورة مقتصة",
+   "who_en": "Lamine Yamal and Alexis Mac Allister in the 2026 World Cup final (cropped)",
+   "who_fr": "Lamine Yamal et Alexis Mac Allister en finale du Mondial 2026 (recadrée)",
+   "author": "Bryan Berlin / WikiPortraits",
+   "author_en": "Bryan Berlin / WikiPortraits",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-129.jpg"
   }
  },
- "updatedAt": "2026-12-15T13:08:40Z",
+ "updatedAt": "2026-12-15T14:06:47Z",
  "stories": [
   {
    "id": 1,
