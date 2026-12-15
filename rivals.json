@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:33:00Z",
+ "updated": "2026-12-15T20:06:03Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,36 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-efdb93f7",
+   "team": "atletico",
+   "title": "مدرب راسينغ: دييغو سيميوني أفضل مدرب في تاريخ الليغا",
+   "summary": "قال خوسيه ألبرتو لوبيز، مدرب راسينغ دي سانتاندير، إن دييغو سيميوني أفضل مدرب في تاريخ الليغا، في وقت يمر فيه أتلتيكو مدريد بفترة صعبة.",
+   "at": "2026-12-15T19:54:24.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263544/simeone-mejor-entrenador-historia-laliga.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-0b01bb15",
+   "team": "real",
+   "title": "القيمة السوقية لفينيسيوس تهبط إلى 110 ملايين يورو وفق «ترانسفير ماركت»",
+   "summary": "انخفضت القيمة السوقية لفينيسيوس جونيور 20 مليون يورو أخرى لتصل إلى 110 ملايين يورو، بعد أن كانت 200 مليون يورو في 2024، بحسب «ترانسفير ماركت».",
+   "at": "2026-12-15T19:52:41.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263540/mercado-confirma-desplome-vini.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-613dee28",
+   "team": "atletico",
+   "title": "لو نورماند أول لاعب في أتلتيكو مدريد يبلغ 100 مباراة دون لوحة في ممر المئويين",
+   "summary": "تسلّم روبن لو نورماند لوحة تذكارية بمناسبة مباراته رقم 100 مع أتلتيكو مدريد من رئيس النادي إنريكي سيريزو، ليكون أول لاعب يبلغ هذا الرقم دون وضع لوحته في ممر المئويين.",
+   "at": "2026-12-15T19:39:59.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263542/le-normand-tendra-placa-centenario-paseo.html",
+   "comp": "النادي"
+  },
   {
    "id": "atletico-bae5edf6",
    "team": "atletico",
@@ -222,36 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263049/copa-oportunidad-gregarios.html",
    "comp": "كأس الملك"
-  },
-  {
-   "id": "atletico-f3eff3e0",
-   "team": "atletico",
-   "title": "أتلتيكو يفقد قدرته على الرد في شهر صعب",
-   "summary": "يعيش أتلتيكو مدريد ديسمبر صعبًا وسط سلسلة إصابات غيّرت شكل الفريق، وفقد أحد أبرز ما ميزه في سنوات سيميوني: القدرة على الرد بعد التأخر.",
-   "at": "2026-12-14T17:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262863/atletico-queda-reaccion.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-ab0b3fd8",
-   "team": "atletico",
-   "title": "سيريزو: سنواصل القتال على الليجا مهما قالوا",
-   "summary": "رفض إنريكي سيريزو، رئيس أتلتيكو مدريد، اعتبار صراع الليجا منتهيًا بعد سلسلة النتائج السيئة، وقال إن الفريق سيواصل القتال «مهما قالوا».",
-   "at": "2026-12-14T16:31:03.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263033/cerezo-seguiremos-peleando-laliga-digan-digan.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-26fb1e0b",
-   "team": "real",
-   "title": "لقطة مبابي بعد استبداله أمام أوساسونا تلفت الأنظار",
-   "summary": "أجرى مورينيو تبديلًا ثلاثيًا في الدقيقة 78 أمام أوساسونا، وكان كيليان مبابي أحد اللاعبين الخارجين، في لقطة أثارت انتباه المتابعين.",
-   "at": "2026-12-14T14:57:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262962/ojo-gesto-mbappe-mourinho-le-quito-campo.html",
-   "comp": "الدوري الإسباني"
   }
  ]
 }
