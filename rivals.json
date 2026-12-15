@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:05:40Z",
+ "updated": "2026-12-15T18:40:11Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-0b03e3c4",
+   "team": "real",
+   "title": "ريال مدريد يرسل ممثلين إلى هونغ كونغ لاحتواء تداعيات إعلان قديم لمبابي مع الصين",
+   "summary": "ذكرت «ماركا» أن ممثلين لريال مدريد عقدوا لقاءات تجارية في هونغ كونغ مع شركات صينية وجهات حكومية، وطرحوا فيها ما جرى بعد إعادة نشر إعلان قديم لمبابي أثار غضب بكين، وأن النادي يعتبر الأزمة متجاوزة.",
+   "at": "2026-12-15T18:30:28.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/real-madrid-viaja-china-cerrar-caso-mbappe.html",
+   "comp": "النادي"
+  },
   {
    "id": "atletico-4ed95b53",
    "team": "atletico",
@@ -231,16 +241,6 @@
    "at": "2026-12-14T14:12:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262946/espi-cuarto-maximo-goleador-real-madrid.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-81c785a1",
-   "team": "real",
-   "title": "مورينيو يطلب من الجمهور ترك فينيسيوس «في هدوء» بعد هدفه الرائع",
-   "summary": "قال جوزيه مورينيو إن الوقت حان لترك فينيسيوس جونيور «في هدوء» بعد أن سجل البرازيلي هدفًا رائعًا في فوز ريال مدريد 5-0 على أوساسونا.",
-   "at": "2026-12-14T14:00:00.000Z",
-   "source": "ESPN",
-   "href": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
    "comp": "الدوري الإسباني"
   },
   {
