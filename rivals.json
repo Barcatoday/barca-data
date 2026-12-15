@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:08:07Z",
+ "updated": "2026-12-15T00:20:34Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-08253ec0",
+   "team": "real",
+   "title": "انفجار موهبة غولر مع ريال مدريد يصل إلى ستة أهداف",
+   "summary": "عادل أردا غولر عدد أهداف مواسمه الثلاثة السابقة مع ريال مدريد في موسم واحد، بعد أن وجد مورينيو الصيغة التي تُبرز موهبة التركي، بحسب «ماركا».",
+   "at": "2026-12-14T23:00:53.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/explosion-gueler-limites.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-a4b6f06c",
    "team": "real",
@@ -182,16 +192,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262821/huijsen-mantenemos-porteria-cero-muchas-posibilidades-ganar.html",
    "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-8a0d3186",
-   "team": "real",
-   "title": "JJ غابرييل في البرنابيو وصفقة ريال مدريد متوقفة على موافقة فيفا",
-   "summary": "حضر JJ غابرييل، 16 عامًا، إلى البرنابيو، بعد أن توقفت صفقة انتقاله إلى ريال مدريد في اللحظات الأخيرة بانتظار موافقة الاتحاد الدولي لكرة القدم.",
-   "at": "2026-12-14T10:05:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262817/jj-gabriel-bernabeu.html",
-   "comp": "انتقالات"
   },
   {
    "id": "atletico-830b29ee",
