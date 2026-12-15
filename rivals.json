@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:02:38Z",
+ "updated": "2026-12-15T16:05:40Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-4ed95b53",
+   "team": "atletico",
+   "title": "مدرب أروسا قبل مواجهة أتلتيكو: علينا استغلال فرصنا في مباراة واحدة",
+   "summary": "قال غونزالو فرنانديز إن دعم الجمهور في ملعب أ لومبا قد يساعد أروسا على تقديم أفضل أداء أمام أتلتيكو مدريد في كأس الملك.",
+   "at": "2026-12-15T15:31:05.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263460/gonza-avisa-atletico-hay-jugar-partido-bazas-no.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "real-059828ad",
    "team": "real",
@@ -242,16 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262856/mario-suarez-subraya-grandes-carencias-atletico.html",
    "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-3562a29e",
-   "team": "atletico",
-   "title": "أتلتيكو بلا خوليان يستعد للكأس كمنقذ للموسم",
-   "summary": "بعد أقل من 24 ساعة من التعادل مع فالنسيا، تدرب أتلتيكو مدريد في ماجاداهوندا لبدء التحضير لمباراة الكأس، في وقت يغيب فيه خوليان ألفاريز.",
-   "at": "2026-12-14T10:56:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262848/atletico-julian-mira-copa-revulsivo.html",
-   "comp": "كأس الملك"
   }
  ]
 }
