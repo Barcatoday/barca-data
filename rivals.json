@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:37:32Z",
+ "updated": "2026-12-15T22:06:55Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-f43925de",
+   "team": "real",
+   "title": "الليغا تعلن كسبها معركة قضائية جديدة ضد ريال مدريد",
+   "summary": "أعلنت رابطة الليغا أن القضاء رفض استئناف ريال مدريد في نزاع يعود إلى جمعية عمومية عُقدت في دبي عام 2022، وأن النادي سيتحمل تكاليف التقاضي.",
+   "at": "2026-12-15T21:35:16.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263578/laliga-apunta-batalla-real-madrid.html",
+   "comp": "النادي"
+  },
   {
    "id": "real-34ed8a9c",
    "team": "real",
@@ -211,16 +221,6 @@
    "at": "2026-12-15T05:12:28.000Z",
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-08253ec0",
-   "team": "real",
-   "title": "انفجار موهبة غولر مع ريال مدريد يصل إلى ستة أهداف",
-   "summary": "عادل أردا غولر عدد أهداف مواسمه الثلاثة السابقة مع ريال مدريد في موسم واحد، بعد أن وجد مورينيو الصيغة التي تُبرز موهبة التركي، بحسب «ماركا».",
-   "at": "2026-12-14T23:00:53.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/explosion-gueler-limites.html",
    "comp": "الدوري الإسباني"
   },
   {
