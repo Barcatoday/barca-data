@@ -18,6 +18,75 @@
  ],
  "news": [
   {
+   "id": "300",
+   "category": "مباريات",
+   "date": "الثلاثاء 15 ديسمبر 2026",
+   "at": "2026-12-15T07:40:00Z",
+   "photo": "rom300",
+   "source": "موندو ديبورتيفو",
+   "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263244/alejandro-quintero-arbitro-real-madrid-osasuna-pita-barca-zaragoza.html",
+   "title": "كوينتيرو يدير مواجهة برشلونة وسرقسطة بعد يوم من إدارته مباراة ريال مدريد وأوساسونا",
+   "summary": "أسندت لجنة الحكام الإسبانية مواجهة برشلونة وسرقسطة اليوم في كأس الملك إلى أليخاندرو كوينتيرو، الذي أدار ليلة أمس مباراة ريال مدريد وأوساسونا، في مباراة لن يعتمد فيها على الفيديو المساعد.",
+   "body": [
+    "أسندت لجنة الحكام الإسبانية مواجهة برشلونة وريال سرقسطة اليوم الثلاثاء في الحادية عشرة مساءً بتوقيت مكة على ملعب إيبيركاخا إلى الحكم الأندلسي أليخاندرو كوينتيرو، بحسب «موندو ديبورتيفو».",
+    "وكان كوينتيرو هو الحكم المكلف بمباراة ريال مدريد وأوساسونا في البرنابيو ليلة أمس، والتي شهدت جدلًا حول ركلة جزاء احتُسبت للملكي.",
+    "وسيصبح كوينتيرو حكمًا دوليًا اعتبارًا من الأول من يناير المقبل إلى جانب الكتالوني فيكتور غارسيا فيردورا، وهي الثانية له مع برشلونة هذا الموسم بعد الفوز 5-0 على إلتشي في 23 أغسطس.",
+    "وهذه هي المرة الخامسة التي يدير فيها مباراة لبرشلونة منذ صعوده إلى الدرجة الأولى في موسم 2024-25، ورصيده ثلاثة انتصارات وخسارة واحدة، كانت 0-1 أمام ليغانيس في مونتجويك، ثم فوز 4-0 على ريال سوسييداد في مارس 2025 وفوز 3-0 على مايوركا الموسم الماضي.",
+    "أما مع سرقسطة فقد أدار ست مباريات، بينها مباراتان في موسم 2023-24 انتهتا بفوز بلد الوليد 2-0 وخسارة سرقسطة 0-2 أمام ألكوركون في لا روماريدا.",
+    "وذكرت الصحيفة أن هذه المباراة ستُدار من دون الفيديو المساعد «VAR» لأنه لا يُستخدم بعد في هذا الدور من المسابقة."
+   ],
+   "title_en": "Quintero to referee Barcelona-Zaragoza a day after handling Real Madrid-Osasuna",
+   "summary_en": "Spain's refereeing committee has appointed Andalusian official Alejandro Quintero to tonight's Copa del Rey tie between Barcelona and Real Zaragoza, a day after he took charge of Real Madrid against Osasuna, in a round without VAR.",
+   "body_en": [
+    "Spain's refereeing committee has appointed Andalusian referee Alejandro Quintero to tonight's Barcelona-Real Zaragoza Copa del Rey tie at the Ibercaja Stadium, which kicks off at 11 pm Mecca time, according to Mundo Deportivo.",
+    "Quintero was the referee for Real Madrid against Osasuna at the Bernabeu last night, a game that brought controversy over a penalty awarded to Madrid.",
+    "Quintero becomes an international referee from 1 January alongside Catalonia's Victor Garcia Verdura. It will be his second Barcelona game this season after the 5-0 win at Elche on 23 August.",
+    "It is the fifth time he has refereed Barcelona since his promotion to the top flight in 2024-25, with a record of three wins and one defeat: the 0-1 loss to Leganes at Montjuic, then a 4-0 win over Real Sociedad in March 2025 and a 3-0 win over Mallorca last season.",
+    "He has refereed Zaragoza six times, including two games in 2023-24 that ended in a 2-0 win for Real Valladolid and a 0-2 defeat for Zaragoza against Alcorcon at La Romareda.",
+    "The newspaper notes the tie will be played without VAR, which is not yet used in this round of the competition."
+   ],
+   "title_fr": "Quintero arbitrera Barça-Saragosse un jour après Real Madrid-Osasuna",
+   "summary_fr": "La commission des arbitres espagnole a désigné l'Andalou Alejandro Quintero pour le match de Coupe du Roi entre le Barça et Saragosse, un jour après avoir dirigé Real Madrid-Osasuna, lors d'un tour sans VAR.",
+   "body_fr": [
+    "La commission des arbitres espagnole a désigné l'arbitre andalou Alejandro Quintero pour le seizième de finale de Coupe du Roi entre le Barça et le Real Saragosse ce mardi au stade Ibercaja, coup d'envoi à 23 heures, heure de La Mecque, selon Mundo Deportivo.",
+    "Quintero avait arbitré Real Madrid-Osasuna au Bernabeu la veille, un match marqué par la polémique autour d'un penalty accordé au club madrilène.",
+    "Quintero deviendra arbitre international à partir du 1er janvier, aux côtés du Catalan Victor Garcia Verdura. Ce sera son deuxième match du Barça cette saison après le 5-0 à Elche le 23 août.",
+    "C'est la cinquième fois qu'il arbitre le Barça depuis son accession à l'élite en 2024-25, avec un bilan de trois victoires et une défaite : le 0-1 contre Leganes à Montjuic, puis un 4-0 contre la Real Sociedad en mars 2025 et un 3-0 contre Majorque la saison dernière.",
+    "Il a arbitré six matches de Saragosse, dont deux en 2023-24 conclus par un 2-0 du Real Valladolid et une défaite 0-2 de Saragosse contre Alcorcon à La Romareda.",
+    "Le journal précise que la rencontre se jouera sans VAR, encore non utilisé à ce tour de la compétition."
+   ],
+   "title_arz": "كوينتيرو بيدير ماتش برشلونة وسرقسطة بعد يوم من إدارته ماتش ريال مدريد وأوساسونا",
+   "summary_arz": "لجنة الحكام الإسبانية أسندت ماتش برشلونة وسرقسطة النهارده في كأس الملك لأليخاندرو كوينتيرو، اللي أدار إمبارح ماتش ريال مدريد وأوساسونا، في ماتش بدون فيديو مساعد.",
+   "body_arz": [
+    "لجنة الحكام الإسبانية أسندت ماتش برشلونة وريال سرقسطة النهارده التلات الساعة 11 بالليل بتوقيت مكة على ملعب إيبيركاخا للحكم الأندلسي أليخاندرو كوينتيرو، حسب «موندو ديبورتيفو».",
+    "وكوينتيرو كان الحكم المكلف بماتش ريال مدريد وأوساسونا في البرنابيو إمبارح، اللي شهد جدل حول ركلة جزاء اتحسبت للملكي.",
+    "وكوينتيرو هيبقى حكم دولي من أول يناير الجاي مع الكتالوني فيكتور غارسيا فيردورا، ودي التانية ليه مع برشلونة الموسم ده بعد الفوز 5-0 على إلتشي في 23 أغسطس.",
+    "ودي خامس مرة يدير ماتش لبرشلونة من بعد صعوده للدرجة الأولى في موسم 2024-25، ورصيده تلات انتصارات وخسارة واحدة، كانت 0-1 قدام ليغانيس في مونتجويك، وبعدها فوز 4-0 على ريال سوسييداد في مارس 2025 وفوز 3-0 على مايوركا الموسم اللي فات.",
+    "أما مع سرقسطة فأدار ست ماتشات، منها اتنين في موسم 2023-24 خلصوا بفوز بلد الوليد 2-0 وخسارة سرقسطة 0-2 قدام ألكوركون في لا روماريدا.",
+    "والصحيفة ذكرت إن الماتش ده هيتدار من غير الفيديو المساعد «VAR» لأنه لسه مش مستخدم في الدور ده من البطولة."
+   ],
+   "title_ary": "كوينتيرو غادي يدير ماتش برشلونة وسرقسطة من بعد نهار من إدارتو ماتش ريال مدريد وأوساسونا",
+   "summary_ary": "لجنة الحكام الإسبانية عيّنات ماتش برشلونة وسرقسطة اليوم ف كأس الملك لأليخاندرو كوينتيرو، اللي دار البارح ماتش ريال مدريد وأوساسونا، ف ماتش بلا فيديو مساعد.",
+   "body_ary": [
+    "لجنة الحكام الإسبانية عيّنات ماتش برشلونة وريال سرقسطة اليوم الثلاثاء ف 11 ديال الليل بتوقيت مكة ف ملعب إيبيركاخا للحكم الأندلسي أليخاندرو كوينتيرو، حسب «موندو ديبورتيفو».",
+    "وكوينتيرو كان الحكم المكلف بماتش ريال مدريد وأوساسونا ف البرنابيو البارح، اللي شهد جدل على ركلة جزاء تحسبات للملكي.",
+    "وكوينتيرو غادي يولي حكم دولي من أول يناير الجاي مع الكتالوني فيكتور غارسيا فيردورا، وهادي هي التانية ليه مع برشلونة هاد الموسم من بعد الفوز 5-0 على إلتشي ف 23 غشت.",
+    "وهادي هي خامس مرة كيدير ماتش لبرشلونة من بعد صعودو للدرجة الأولى ف موسم 2024-25، ورصيدو تلات انتصارات وخسارة واحدة، كانت 0-1 قدام ليغانيس ف مونتجويك، ومن بعد فوز 4-0 على ريال سوسييداد ف مارس 2025 وفوز 3-0 على مايوركا الموسم اللي فات.",
+    "أما مع سرقسطة فدار ست ماتشات، منها جوج ف موسم 2023-24 سالاو بفوز بلد الوليد 2-0 وخسارة سرقسطة 0-2 قدام ألكوركون ف لا روماريدا.",
+    "والجورنال ذكرات أن الماتش غادي يتدار بلا الفيديو المساعد «VAR» حيت مازال ما مستعملش ف هاد الدور من البطولة."
+   ],
+   "title_arq": "كوينتيرو غادي يدير ماتش برشلونة وسرقسطة من بعد نهار من إدارتو ماتش ريال مدريد وأوساسونا",
+   "summary_arq": "لجنة الحكام الإسبانية عيّنات ماتش برشلونة وسرقسطة اليوم في كأس الملك لأليخاندرو كوينتيرو، اللي دار البارح ماتش ريال مدريد وأوساسونا، في ماتش بلا فيديو مساعد.",
+   "body_arq": [
+    "لجنة الحكام الإسبانية عيّنات ماتش برشلونة وريال سرقسطة اليوم الثلاثاء في 11 ديال الليل بتوقيت مكة في ملعب إيبيركاخا للحكم الأندلسي أليخاندرو كوينتيرو، حسب «موندو ديبورتيفو».",
+    "وكوينتيرو كان الحكم المكلف بماتش ريال مدريد وأوساسونا في البرنابيو البارح، اللي شهد جدل على ركلة جزاء تحسبات للملكي.",
+    "وكوينتيرو غادي يولي حكم دولي من أول يناير الجاي مع الكتالوني فيكتور غارسيا فيردورا، وهادي هي التانية ليه مع برشلونة هذا الموسم من بعد الفوز 5-0 على إلتشي في 23 غشت.",
+    "وهادي هي خامس مرة يدير ماتش لبرشلونة من بعد صعودو للدرجة الأولى في موسم 2024-25، ورصيدو تلات انتصارات وخسارة واحدة، كانت 0-1 قدام ليغانيس في مونتجويك، ومن بعد فوز 4-0 على ريال سوسييداد في مارس 2025 وفوز 3-0 على مايوركا الموسم اللي فات.",
+    "أما مع سرقسطة فدار ست ماتشات، منها جوج في موسم 2023-24 سالاو بفوز بلد الوليد 2-0 وخسارة سرقسطة 0-2 قدام ألكوركون في لا روماريدا.",
+    "والجورنال ذكرات أن الماتش غادي يتدار بلا الفيديو المساعد «VAR» حيت مازال ما مستعملش في هاد الدور من البطولة."
+   ]
+  },
+  {
    "id": "299",
    "category": "الفريق",
    "date": "الثلاثاء 15 ديسمبر 2026",
@@ -21270,9 +21339,21 @@
    "author_en": "Bryan Berlin / WikiPortraits",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_France_v_Spain_7.24.26-082.jpg"
+  },
+  "rom300": {
+   "src": "photos/rom300.jpg",
+   "alt": "الواجهة الخارجية لملعب لا روماريدا في سرقسطة — صورة توضيحية",
+   "pos": "50% 45%",
+   "who": "ملعب لا روماريدا في سرقسطة — صورة توضيحية",
+   "who_en": "La Romareda stadium in Zaragoza (illustrative image)",
+   "who_fr": "Le stade de La Romareda à Saragosse (image d'illustration)",
+   "author": "Zarateman",
+   "author_en": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zaragoza_-_Estadio_de_La_Romareda_1.jpg"
   }
  },
- "updatedAt": "2026-12-15T07:22:00Z",
+ "updatedAt": "2026-12-15T07:42:00Z",
  "stories": [
   {
    "id": 1,
