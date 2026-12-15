@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:40:11Z",
+ "updated": "2026-12-15T18:51:48Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-d0e651c8",
+   "team": "real",
+   "title": "صحافي في «ماركا»: على فينيسيوس الرحيل لاستعادة مستواه لكنه لن يتنازل عن راتبه",
+   "summary": "قال ديفيد سانشيز في برنامج «أوترا روندا» على «ماركا» إن فينيسيوس قد يكون بحاجة إلى الرحيل عن ريال مدريد لاستعادة أفضل مستوياته، لكنه شكك في استعداد اللاعب للتخلي عن جزء من مستحقاته لتسهيل انتقاله.",
+   "at": "2026-12-15T18:48:04.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/radio/2026/12/15/vinicius-sombra-hazard-bale-jugador-renuncia-pasta.html",
+   "comp": "النادي"
+  },
   {
    "id": "real-0b03e3c4",
    "team": "real",
@@ -231,16 +241,6 @@
    "at": "2026-12-14T14:57:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262962/ojo-gesto-mbappe-mourinho-le-quito-campo.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-6af56f41",
-   "team": "real",
-   "title": "إسبي يصبح رابع هدافي ريال مدريد بعد هدفه في أوساسونا",
-   "summary": "استغل كارلوس إسبي، 21 عامًا، الدقائق التي منحه إياها مورينيو أمام أوساسونا وسجل هدف 5-0 في الدقيقة 87، ليصبح رابع هدافي ريال مدريد هذا الموسم.",
-   "at": "2026-12-14T14:12:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262946/espi-cuarto-maximo-goleador-real-madrid.html",
    "comp": "الدوري الإسباني"
   },
   {
