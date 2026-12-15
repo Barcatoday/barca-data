@@ -18,6 +18,57 @@
  ],
  "news": [
   {
+   "id": "314",
+   "category": "الفريق",
+   "date": "الثلاثاء 15 ديسمبر 2026",
+   "at": "2026-12-15T18:15:28Z",
+   "photo": "cn314",
+   "source": "ماركا",
+   "href": "https://www.marca.com/futbol/barcelona/2026/12/15/barca-supera-ingresos-audiovisuales-madrid.html",
+   "title": "برشلونة يتصدر توزيع عائدات البث في الليغا بـ167.51 مليون يورو",
+   "summary": "حصل برشلونة على 167.51 مليون يورو من عائدات البث لموسم 2025-26، متقدمًا بفارق 90 ألف يورو على ريال مدريد.",
+   "body": [
+    "تصدر برشلونة توزيع عائدات البث للدوري الإسباني في موسم 2025-26 بعد أن حصل على 167.51 مليون يورو، وفقًا لجدول رابطة الليغا الذي نقلته «ماركا».",
+    "وجاء ريال مدريد ثانيًا بـ167.42 مليون يورو، بفارق 90 ألف يورو عن برشلونة. وحلّ أتلتيكو مدريد ثالثًا بـ116.03 مليون يورو.",
+    "وتخص هذه الأرقام حصة الأندية من عائدات البث التي وزعتها الرابطة، ولا تمثل إجمالي إيرادات الأندية خلال الموسم."
+   ],
+   "title_en": "Barcelona top LaLiga’s broadcast revenue distribution with €167.51m",
+   "summary_en": "Barcelona received €167.51m from the 2025–26 broadcast revenue distribution, €90,000 more than Real Madrid.",
+   "body_en": [
+    "Barcelona received the largest share of LaLiga’s broadcast revenue for 2025–26, at €167.51m, according to the league figures reported by Marca.",
+    "Real Madrid were second with €167.42m, €90,000 behind Barcelona. Atlético Madrid were third with €116.03m.",
+    "The figures cover the league’s broadcast revenue distribution, not each club’s total revenue for the season."
+   ],
+   "title_fr": "Le Barça en tête du partage des droits TV de la Liga avec 167,51 millions d’euros",
+   "summary_fr": "Le Barça a reçu 167,51 millions d’euros au titre des droits TV pour la saison 2025-26, soit 90 000 euros de plus que le Real Madrid.",
+   "body_fr": [
+    "Le FC Barcelone a obtenu la plus grande part des recettes audiovisuelles de la Liga pour 2025-26 : 167,51 millions d’euros, selon les chiffres de la ligue relayés par Marca.",
+    "Le Real Madrid arrive deuxième avec 167,42 millions d’euros, à 90 000 euros du Barça. L’Atlético de Madrid est troisième avec 116,03 millions.",
+    "Ces chiffres couvrent la répartition des recettes audiovisuelles par la ligue, et non les revenus totaux des clubs pour la saison."
+   ],
+   "title_arz": "برشلونة أول الليغا في عائدات البث بـ167.51 مليون يورو",
+   "summary_arz": "برشلونة خد 167.51 مليون يورو من عائدات البث لموسم 2025-26، بفرق 90 ألف يورو عن ريال مدريد.",
+   "body_arz": [
+    "برشلونة خد أكبر حصة من عائدات بث الدوري الإسباني لموسم 2025-26، بقيمة 167.51 مليون يورو، حسب أرقام رابطة الليغا اللي نشرتها «ماركا».",
+    "ريال مدريد جه تاني بـ167.42 مليون يورو، أقل من برشلونة بـ90 ألف يورو. أتلتيكو مدريد جه تالت بـ116.03 مليون.",
+    "الأرقام دي لحصة الأندية من عائدات البث اللي وزعتها الرابطة، مش إجمالي إيرادات كل نادي في الموسم."
+   ],
+   "title_ary": "برشلونة الأول ف توزيع مداخيل البث فالليغا بـ167.51 مليون يورو",
+   "summary_ary": "برشلونة خدا 167.51 مليون يورو من مداخيل البث ف موسم 2025-26، بفرق 90 ألف يورو على ريال مدريد.",
+   "body_ary": [
+    "برشلونة خدا أكبر حصة من مداخيل البث ف الدوري الإسباني ف موسم 2025-26، وهي 167.51 مليون يورو، حسب أرقام الليغا اللي نقلات «ماركا».",
+    "ريال مدريد جا الثاني بـ167.42 مليون يورو، ناقص 90 ألف يورو على برشلونة. أتلتيكو مدريد جا الثالث بـ116.03 مليون.",
+    "هاد الأرقام كتخص الحصة من مداخيل البث اللي وزعاتها الرابطة، ماشي مجموع مداخيل كل نادي ف الموسم."
+   ],
+   "title_arq": "برشلونة الأول في توزيع مداخيل البث في الليغا بـ167.51 مليون يورو",
+   "summary_arq": "برشلونة خذا 167.51 مليون يورو من مداخيل البث في موسم 2025-26، بفارق 90 ألف يورو على ريال مدريد.",
+   "body_arq": [
+    "برشلونة خذا أكبر حصة من مداخيل بث الدوري الإسباني في موسم 2025-26، بقيمة 167.51 مليون يورو، حسب أرقام الليغا اللي نقلتها «ماركا».",
+    "ريال مدريد جا الثاني بـ167.42 مليون يورو، أقل من برشلونة بـ90 ألف يورو. أتلتيكو مدريد جا الثالث بـ116.03 مليون.",
+    "هاذ الأرقام تخص الحصة من مداخيل البث اللي وزعتها الرابطة، ماشي كامل المداخيل تاع كل نادي في الموسم."
+   ]
+  },
+  {
    "id": "302",
    "category": "انتقالات (إشاعة)",
    "date": "الثلاثاء 15 ديسمبر 2026",
@@ -22218,9 +22269,21 @@
    "author_en": "Bryan Berlin / WikiPortraits",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-166.jpg"
+  },
+  "cn314": {
+   "src": "photos/cn314.jpg",
+   "alt": "مدرجات كامب نو من داخل الملعب، صورة أرشيفية توضيحية",
+   "pos": "50% 50%",
+   "who": "كامب نو، صورة أرشيفية توضيحية مقتصة",
+   "who_en": "Camp Nou (illustrative archive photo, cropped)",
+   "who_fr": "Camp Nou (photo d’archives illustrative, recadrée)",
+   "author": "Niels Elgaard Larsen",
+   "author_en": "Niels Elgaard Larsen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CampNou_Barcelona.jpg"
   }
  },
- "updatedAt": "2026-12-15T17:54:57Z",
+ "updatedAt": "2026-12-15T18:18:12Z",
  "stories": [
   {
    "id": 1,
