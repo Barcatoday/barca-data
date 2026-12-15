@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:14:17Z",
+ "updated": "2026-12-15T11:37:40Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-7ea4ea1a",
+   "team": "atletico",
+   "title": "غريزمان يزور تدريبات أتلتيكو مدريد قبل مواجهة أروسا",
+   "summary": "زار أنطوان غريزمان، مهاجم أورلاندو سيتي والهداف التاريخي لأتلتيكو مدريد، تدريبات فريقه السابق في ماخاداوندا قبل مباراة الكأس.",
+   "at": "2026-12-15T11:21:53.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263328/griezmann-arropa-equipo-majadahonda.html",
+   "comp": "كأس الملك"
+  },
+  {
+   "id": "atletico-8b04e583",
+   "team": "atletico",
+   "title": "سورلوث يبدأ الركض على العشب ضمن برنامجه التأهيلي مع أتلتيكو",
+   "summary": "أجرى ألكسندر سورلوث تدريبات ركض خفيفة بعيدًا عن المجموعة ضمن برنامج التعافي، بحسب تقرير الحصة التدريبية.",
+   "at": "2026-12-15T11:07:13.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263323/sorloth-trabaja-cesped.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "real-de6cba2f",
    "team": "real",
@@ -231,26 +251,6 @@
    "at": "2026-12-14T10:41:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262835/emocion-aguirre-reencontrarse-aficion-atletico.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-190b3acd",
-   "team": "atletico",
-   "title": "أتلتيكو وسيميوني: قرار وشيك مع استمرار السقوط",
-   "summary": "يعيش أتلتيكو مدريد أيامًا صعبة بعد خروجه المبكر من صراع الليجا في ديسمبر، والأنظار تتجه إلى قرار محتمل بشأن مستقبل دييغو سيميوني.",
-   "at": "2026-12-14T10:31:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262818/atleti-simeone-decision-inminente.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-830b29ee",
-   "team": "atletico",
-   "title": "الميتروبوليتانو: من حصن أتلتيكو إلى نقطة ضعفه",
-   "summary": "كان الميتروبوليتانو حصنًا لأتلتيكو مدريد في السنوات الأخيرة، لكنه تحول هذا الموسم إلى نقطة ضعف بعد سلسلة نتائج سلبية على أرضه.",
-   "at": "2026-12-14T09:32:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262799/metropolitano-fortin-punto-debil.html",
    "comp": "الدوري الإسباني"
   }
  ]
