@@ -18,6 +18,75 @@
  ],
  "news": [
   {
+   "id": "321",
+   "category": "مباريات",
+   "date": "الثلاثاء 15 ديسمبر 2026",
+   "at": "2026-12-15T21:55:00Z",
+   "photo": "cn321",
+   "source": "أنتينا 3",
+   "href": "https://www.antena3.com/noticias/deportes/futbol/barcelona-impone-zaragoza-03-sella-pase-octavos-copa-rey_202612156b21b66c240ec7200c5ab855.html",
+   "title": "برشلونة يفوز على ريال سرقسطة 3-0 ويبلغ دور الـ16 رغم طرد كانسيلو",
+   "summary": "فاز برشلونة على ريال سرقسطة 3-0 في دور الـ32 لكأس الملك على ملعب إيبيركاخا، بهدفين لغابرييل جيسوس وهدف لكريم أدييمي، رغم طرد جواو كانسيلو في الدقيقة 66.",
+   "body": [
+    "فاز برشلونة على ريال سرقسطة 3-0 في دور الـ32 لكأس الملك على ملعب إيبيركاخا، ليبلغ دور الـ16، في مباراة شهدت طرد الظهير جواو كانسيلو في الدقيقة 66.",
+    "وسجّل غابرييل جيسوس الهدف الأول في الدقيقة السابعة بعد عرضية من كانسيلو، وأضاف كريم أدييمي الثاني في الدقيقة 12 برأسية من عرضية أخرى لكانسيلو، قبل أن يعود جيسوس ويسجل الثالث في الدقيقة 43.",
+    "وكان كانسيلو نجم الشوط الأول بثلاث تمريرات حاسمة، لكنه نال بطاقة حمراء مباشرة من الحكم أليخاندرو كينتيرو غونثاليث بعد احتجاجه على خطأ لغافي، إذ فسّر الحكم إشارة اللاعب بأنها مطالبة له بارتداء نظارة، فأشهر البطاقة الحمراء وأعاد الإشارة نفسها.",
+    "ولعب برشلونة الدقائق الأخيرة بعشرة لاعبين، لكن ريال سرقسطة لم ينجح في تقليص الفارق، بينما أشرك هانسي فليك أورييان غورين (رقم 32) بدلًا من داني أولمو في الشوط الثاني، وأنطوني غوردون بدلًا من أدييمي.",
+    "وهذا أول هدف لأدييمي في كأس الملك وهدفه السابع هذا الموسم، بينها ثلاثة في الليغا وثلاثة في دوري أبطال أوروبا، إضافة إلى ست تمريرات حاسمة، بحسب «موندو ديبورتيفو».",
+    "ويبلغ برشلونة دور الـ16، على أن تُجرى قرعة هذا الدور يوم الجمعة."
+   ],
+   "title_en": "Barcelona beat Real Zaragoza 3-0 to reach the Copa del Rey last 16 despite Cancelo’s red card",
+   "summary_en": "Barcelona won 3-0 at Real Zaragoza in the Copa del Rey round of 32, with two goals from Gabriel Jesus and one from Karim Adeyemi, despite João Cancelo’s 66th-minute red card.",
+   "body_en": [
+    "Barcelona beat Real Zaragoza 3-0 at the Ibercaja Estadio in the Copa del Rey round of 32 to reach the last 16, in a match that saw full-back João Cancelo sent off in the 66th minute.",
+    "Gabriel Jesus scored the opener in the seventh minute from a Cancelo cross, Karim Adeyemi headed the second in the 12th from another Cancelo ball, and Gabriel Jesus added the third in the 43rd.",
+    "Cancelo had been the standout of the first half with three assists, but referee Alejandro Quintero González showed him a direct red card after he protested a foul on Gavi: the referee read the player’s gesture as telling him to put glasses on, and repeated the gesture as he sent him off.",
+    "Barcelona played the closing stages with 10 men, but Zaragoza could not pull a goal back, while Hansi Flick brought on Orian Goren (number 32) for Dani Olmo at half-time and Anthony Gordon for Adeyemi.",
+    "It was Adeyemi’s first Copa del Rey goal and his seventh of the season, three in LaLiga and three in the Champions League, plus six assists, according to Mundo Deportivo.",
+    "Barcelona go into the last-16 draw, which takes place on Friday."
+   ],
+   "title_fr": "Le Barça bat Saragosse 3-0 et file en huitièmes malgré l’expulsion de Cancelo",
+   "summary_fr": "Le Barça s’est imposé 3-0 à Saragosse en seizième de finale de Coupe du Roi, avec un doublé de Gabriel Jesus et un but de Karim Adeyemi, malgré l’expulsion de João Cancelo à la 66e minute.",
+   "body_fr": [
+    "Le FC Barcelone a battu le Real Saragosse 3-0 à l’Ibercaja Estadio en seizième de finale de Coupe du Roi et file en huitièmes, dans un match marqué par l’expulsion du latéral João Cancelo à la 66e minute.",
+    "Gabriel Jesus a ouvert le score à la 7e sur un centre de Cancelo, Karim Adeyemi a inscrit le deuxième de la tête à la 12e sur un nouveau centre du Portugais, et Gabriel Jesus a ajouté le troisième à la 43e.",
+    "Cancelo avait été le meilleur joueur de la première période avec trois passes décisives, mais l’arbitre Alejandro Quintero González lui a montré un carton rouge direct après une protestation sur une faute sur Gavi : l’arbitre a interprété son geste comme une invitation à mettre des lunettes et a répété le geste en l’expulsant.",
+    "Le Barça a terminé avec dix joueurs, mais Saragosse n’a pas réduit l’écart, tandis que Hansi Flick a lancé Orian Goren (numéro 32) à la place de Dani Olmo à la pause et Anthony Gordon à la place d’Adeyemi.",
+    "Il s’agit du premier but d’Adeyemi en Coupe du Roi et de son septième de la saison, trois en Liga et trois en Ligue des champions, auxquels s’ajoutent six passes décisives, selon Mundo Deportivo.",
+    "Le tirage des huitièmes de finale aura lieu vendredi."
+   ],
+   "title_arz": "برشلونة كسب ريال سرقسطة 3-0 وطلع لدور الـ16 رغم طرد كانسيلو",
+   "summary_arz": "برشلونة كسب ريال سرقسطة 3-0 في دور الـ32 لكأس الملك على ملعب إيبيركاخا، بهدفين لجابرييل جيسوس وهدف لكريم أدييمي، رغم طرد جواو كانسيلو في الدقيقة 66.",
+   "body_arz": [
+    "برشلونة كسب ريال سرقسطة 3-0 في دور الـ32 لكأس الملك على ملعب إيبيركاخا وطلع لدور الـ16، في ماتش شاف طرد الظهير جواو كانسيلو في الدقيقة 66.",
+    "جابرييل جيسوس سجّل الأول في الدقيقة 7 بعد عرضية من كانسيلو، وكريم أدييمي ضاف التاني في الدقيقة 12 براسية من عرضية تانية لكانسيلو، وبعدها رجع جيسوس وسجّل التالت في الدقيقة 43.",
+    "كانسيلو كان نجم الشوط الأول بتلات تمريرات حاسمة، بس خد كارت أحمر مباشر من الحكم أليخاندرو كينتيرو غونثاليث بعد ما احتج على خطأ لغافي، والحكم فهم إشارة اللاعب إنه بيقوله يلبس نظارة، فطلّع الأحمر وعمل نفس الإشارة.",
+    "برشلونة لعب آخر الدقايق بعشرة لاعبين، بس ريال سرقسطة مجابش هدف، وفليك دخّل أورييان غورين (رقم 32) بدل داني أولمو في الشوط التاني، وأنطوني غوردون بدل أدييمي.",
+    "ده أول هدف لأدييمي في كأس الملك وسابعه الموسم ده، منهم تلاتة في الليغا وتلاتة في دوري الأبطال، وكمان ست تمريرات حاسمة، حسب «موندو ديبورتيفو».",
+    "وبرشلونة طلع لدور الـ16، والقرعة بتاعته يوم الجمعة."
+   ],
+   "title_ary": "برشلونة ربح ريال سرقسطة 3-0 وطلع لدور الـ16 بالرغم من طرد كانسيلو",
+   "summary_ary": "برشلونة ربح ريال سرقسطة 3-0 ف دور الـ32 ديال كأس الملك ف ملعب إيبيركاخا، بجوج أهداف لغابرييل جيسوس وهدف لكريم أدييمي، بالرغم من طرد جواو كانسيلو ف الدقيقة 66.",
+   "body_ary": [
+    "برشلونة ربح ريال سرقسطة 3-0 ف دور الـ32 ديال كأس الملك ف ملعب إيبيركاخا وطلع لدور الـ16، ف ماتش شاف طرد الظهير جواو كانسيلو ف الدقيقة 66.",
+    "غابرييل جيسوس ماركا الأول ف الدقيقة 7 من عرضية ديال كانسيلو، وكريم أدييمي زاد التاني ف الدقيقة 12 براسية من عرضية أخرى ديال كانسيلو، ومن بعد رجع جيسوس وماركا التالت ف الدقيقة 43.",
+    "كانسيلو كان نجم الشوط الأول بتلاتة تمريرات حاسمة، ولكن خدا كارت أحمر مباشر من الحكم أليخاندرو كينتيرو غونثاليث من بعد ما احتج على خطأ على غافي، والحكم فهم إشارة اللاعب بلي كيقولو دير نظاظر، فطلع ليه الأحمر وعاود نفس الإشارة.",
+    "برشلونة لعب آخر الدقايق بعشرة لاعبين، ولكن ريال سرقسطة ما قدرش ينقص الفارق، وفليك دخّل أورييان غورين (رقم 32) بلاصة داني أولمو ف الشوط الثاني، وأنطوني غوردون بلاصة أدييمي.",
+    "هادشي أول هدف لأدييمي ف كأس الملك وسابعه هاد الموسم، منهم تلاتة ف الليغا وتلاتة ف دوري الأبطال، وكمان ستة تمريرات حاسمة، حسب «موندو ديبورتيفو».",
+    "وبرشلونة طلع لدور الـ16، والقرعة غادي تكون نهار الجمعة."
+   ],
+   "title_arq": "برشلونة ربح ريال سرقسطة 3-0 وطلع لدور الـ16 رغم طرد كانسيلو",
+   "summary_arq": "برشلونة ربح ريال سرقسطة 3-0 في دور الـ32 تاع كأس الملك في ملعب إيبيركاخا، بزوج أهداف لغابرييل جيسوس وهدف لكريم أدييمي، رغم طرد جواو كانسيلو في الدقيقة 66.",
+   "body_arq": [
+    "برشلونة ربح ريال سرقسطة 3-0 في دور الـ32 تاع كأس الملك في ملعب إيبيركاخا وطلع لدور الـ16، في ماتش شاف طرد الظهير جواو كانسيلو في الدقيقة 66.",
+    "غابرييل جيسوس سجل الأول في الدقيقة 7 من عرضية تاع كانسيلو، وكريم أدييمي زاد الثاني في الدقيقة 12 براسية من عرضية أخرى تاع كانسيلو، ومن بعد رجع جيسوس وسجل الثالث في الدقيقة 43.",
+    "كانسيلو كان نجم الشوط الأول بتلاتة تمريرات حاسمة، بصح خدا كارت أحمر مباشر من الحكم أليخاندرو كينتيرو غونثاليث من بعد ما احتج على خطأ على غافي، والحكم فهم إشارة اللاعب بلي يقولو دير نظاظر، فطلع ليه الأحمر وعاود نفس الإشارة.",
+    "برشلونة لعب آخر الدقايق بعشرة لاعبين، بصح ريال سرقسطة ما قدرش ينقص الفارق، وفليك دخّل أورييان غورين (رقم 32) بلاصة داني أولمو في الشوط الثاني، وأنطوني غوردون بلاصة أدييمي.",
+    "هاد الشي أول هدف لأدييمي في كأس الملك وسابعه هاد الموسم، منهم تلاتة في الليغا وتلاتة في دوري الأبطال، وكمان ستة تمريرات حاسمة، حسب «موندو ديبورتيفو».",
+    "وبرشلونة طلع لدور الـ16، والقرعة غادي تكون نهار الجمعة."
+   ]
+  },
+  {
    "id": "320",
    "category": "انتقالات (إشاعة)",
    "date": "الثلاثاء 15 ديسمبر 2026",
@@ -22732,9 +22801,21 @@
    "author_en": "Felix König",
    "license": "CC BY 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Estadi_Ol%C3%ADmpic_Llu%C3%ADs_Companys_Mai_2013.jpg"
+  },
+  "cn321": {
+   "src": "photos/cn321.jpg",
+   "alt": "جواو كانسيلو بقميص منتخب البرتغال، صورة أرشيفية",
+   "pos": "50% 35%",
+   "who": "جواو كانسيلو مع منتخب البرتغال، صورة أرشيفية مقتصة",
+   "who_en": "João Cancelo with Portugal (archive photo, cropped)",
+   "who_fr": "João Cancelo avec le Portugal (photo d’archives, recadrée)",
+   "author": "Catherine Kõrtsmik",
+   "author_en": "Catherine Kõrtsmik",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Cancelo_(7).jpg"
   }
  },
- "updatedAt": "2026-12-15T20:51:46Z",
+ "updatedAt": "2026-12-15T21:55:26Z",
  "stories": [
   {
    "id": 1,
