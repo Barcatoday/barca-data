@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:20:34Z",
+ "updated": "2026-12-15T05:18:53Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-70ae967a",
+   "team": "real",
+   "title": "لاعب برشلونة السابق جيرارد لوبيز: لاعبو ريال مدريد يميلون إلى التمثيل",
+   "summary": "قال جيرارد لوبيز، لاعب برشلونة السابق، إن ميل لاعبي ريال مدريد إلى السقوط والتمثيل ليس جديدًا هذا الموسم مع مبابي ولا مع فينيسيوس ولا بيلينغهام.",
+   "at": "2026-12-15T05:13:25.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-3bc8e6e3",
+   "team": "real",
+   "title": "«اختفاء» مهاجم المليون يورو في كاستيا",
+   "summary": "يعيش المغربي رشاد فتال، صفقة كاستيا البارزة الموسم الماضي، وضعًا غامضًا في فالدبيباس بعد تراجع مشاركاته، بحسب «ماركا».",
+   "at": "2026-12-15T05:12:28.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-08253ec0",
    "team": "real",
@@ -171,26 +191,6 @@
    "at": "2026-12-14T10:31:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262818/atleti-simeone-decision-inminente.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-5b587efd",
-   "team": "real",
-   "title": "موهبة ريال مدريد سيرخيو كاستيلون تبدأ بالانفجار بعد رفضها برشلونة",
-   "summary": "عاش سيرخيو كاستيلون، 18 عامًا، نهاية أسبوع خاصة بمشاركته الأولى مع كاستيا، بعد أن رفض في الصيف الماضي عرض برشلونة وأندية من البريميرليغ والسيري آ.",
-   "at": "2026-12-14T10:24:00.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
-   "comp": "انتقالات"
-  },
-  {
-   "id": "real-4065f6a0",
-   "team": "real",
-   "title": "هويخسن: إذا حافظنا على نظافة شباكنا فلدينا فرص كبيرة للفوز",
-   "summary": "قال دين هويخسن إن ريال مدريد يملك فرصًا كبيرة للفوز إذا حافظ على نظافة شباكه، بعد الفوز 5-0 على أوساسونا.",
-   "at": "2026-12-14T10:16:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262821/huijsen-mantenemos-porteria-cero-muchas-posibilidades-ganar.html",
    "comp": "الدوري الإسباني"
   },
   {
