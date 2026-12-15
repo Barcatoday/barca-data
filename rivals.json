@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:05:36Z",
+ "updated": "2026-12-15T15:02:38Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-059828ad",
+   "team": "real",
+   "title": "مدرب ريال آبيلا: سنتدرب على ركلات الترجيح قبل مواجهة ريال مدريد",
+   "summary": "قال مانيل مينينديز إن ريال آبيلا سيستعد لمواجهة ريال مدريد في كأس الملك بطريقته المعتادة، مع التدرب على ركلات الترجيح تحسبًا لوصول المباراة إليها.",
+   "at": "2026-12-15T14:51:30.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/trabajaremos-tema-penaltis-da-casualidad.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "real-8a318233",
    "team": "real",
@@ -222,16 +232,6 @@
    "source": "ESPN",
    "href": "https://www.espn.com/soccer/story/_/id/50774596/mourinho-vincius-junior-real-madrid",
    "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-ab93b5e5",
-   "team": "real",
-   "title": "ريال مدريد ينهي 2026 بتدريب مفتوح للأعضاء في دي ستيفانو",
-   "summary": "أبلغ ريال مدريد أعضاءه بأن 31 ديسمبر سيشهد التدريب المفتوح التقليدي في ملعب ألفريدو دي ستيفانو، ليكون آخر نشاط للفريق في العام.",
-   "at": "2026-12-14T13:42:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262940/real-madrid-acabara-ano-entrenamiento-abierto-socios.html",
-   "comp": "النادي"
   },
   {
    "id": "atletico-019da12c",
