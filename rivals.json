@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:18:53Z",
+ "updated": "2026-12-15T07:39:30Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-2e67f57a",
+   "team": "real",
+   "title": "عمدة آبيلا: المدينة تعيش «الحدث الرياضي القرن» قبل زيارة ريال مدريد في الكأس",
+   "summary": "قال خيسوس مانويل سانشيز كابريرا، عمدة آبيلا، إن المدينة تستعد بحماس كبير لاستقبال ريال مدريد في دور الـ16 من كأس الملك، وإن كل التذاكر نُفدت وسط طلبات كثيرة من الأصدقاء.",
+   "at": "2026-12-15T07:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004262919/jesus-manuel-sanchez-alcalde-avila-gol-koeman-rompi-sofa.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "real-70ae967a",
    "team": "real",
@@ -42,6 +52,46 @@
    "source": "Marca",
    "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/explosion-gueler-limites.html",
    "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-e2e057c3",
+   "team": "atletico",
+   "title": "«أثر كوتي»: أرقام تحسّن دفاعي لأتلتيكو لكنه لم يمنع التعادل مع فالنسيا",
+   "summary": "عاد كريستيان روميرو «كوتي» إلى تشكيلة أتلتيكو بعد غياب نحو شهرين، وتزامن وجوده مع تراجع واضح في تسديدات الخصم، لكن خطأين حاسمين أبقيا التعادل 2-2 أمام فالنسيا.",
+   "at": "2026-12-14T21:15:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263121/efecto-cuti-numeros-hablan-mejora-defensiva-aun-insuficiente.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-f798bc1c",
+   "team": "real",
+   "title": "تيباس: فلورنتينو غيّر استراتيجيته ويحاول إغلاق نموذج جديد لأندية قليلة",
+   "summary": "قال رئيس رابطة الدوري الإسباني خافيير تيباس إن فلورنتينو بيريز غيّر استراتيجيته عبر نموذج إصلاح «يفترض» أنه يخطط له مع رئيس ريال سوسييداد، ووصفه بأنه نسخة بطيئة من السوبرليغ.",
+   "at": "2026-12-14T20:15:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263132/tebas-vengo-diciendo-florentino-cambiado-estrategia.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "atletico-809b7e21",
+   "team": "atletico",
+   "title": "ثلاثة من أكاديمية أتلتيكو يعودون بفضية مونديال تحت 17 وتروخيّانو بالحذاء الفضي",
+   "summary": "عاد ثلاثة لاعبين من أكاديمية أتلتيكو مدريد، غييرمو تروخيّانو وخورخي دومينغيث ودييغو بيكيراس، بفضية مونديال قطر تحت 17 بعد خسارة إسبانيا 1-3 أمام إيطاليا، وحصل تروخيّانو على الحذاء الفضي بسبعة أهداف.",
+   "at": "2026-12-14T20:15:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263118/atletico-presume-tres-subcampeones-mundo-bota-plata.html",
+   "comp": "المونديال"
+  },
+  {
+   "id": "atletico-906787e1",
+   "team": "atletico",
+   "title": "أروسا يبيع كل تذاكر مواجهة أتلتيكو ويستعد لليلة تاريخية في «أ لومبا»",
+   "summary": "أعلن نادي أروسا نفاد كل تذاكر مواجهة أتلتيكو مدريد في كأس الملك بعد نفاد أكثر من ألفي تذكرة بين الأعضاء و600 تذكرة على الإنترنت في نصف ساعة، وسط حضور يتجاوز 3800 مشجع.",
+   "at": "2026-12-14T19:06:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263098/atletico-obliga-arosa-exprimir-ultimo-rincon-lomba.html",
+   "comp": "كأس الملك"
   },
   {
    "id": "real-a4b6f06c",
@@ -144,26 +194,6 @@
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-bfbbcfd1",
-   "team": "real",
-   "title": "«دائمًا نفس الشيء»: رد فعل أراتيساتي على ركلة جزاء البرنابيو",
-   "summary": "بدأ ريال مدريد فوزه 5-0 على أوساسونا بركلة جزاء نفذها مبابي بعد خطأ على نفسه، وعلق مدرب أوساسونا أراتيساتي على القرار بعبارة «دائمًا نفس الشيء».",
-   "at": "2026-12-14T12:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262870/siempre-igual-reaccion-arrasate-penalty-bernabeu.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-25f2eb9f",
-   "team": "real",
-   "title": "مورينيو يغلق باب خروج تياغو من ريال مدريد",
-   "summary": "شارك تياغو في الدقائق الأخيرة من مباراة أوساسونا، وبعد اللقاء أوضح مورينيو موقفه بخصوص مستقبل اللاعب الشاب وبقائه في الفريق.",
-   "at": "2026-12-14T11:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262829/mourinho-le-cierra-puerta-salida-thiago.html",
-   "comp": "انتقالات"
-  },
-  {
    "id": "atletico-3562a29e",
    "team": "atletico",
    "title": "أتلتيكو بلا خوليان يستعد للكأس كمنقذ للموسم",
@@ -221,36 +251,6 @@
    "at": "2026-12-13T20:04:00.000Z",
    "source": "موندو ديبورتيفو",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262661/motivo-detras-marcha-parte-fondo-sur-atletico-valencia.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-d5abfdf6",
-   "team": "atletico",
-   "title": "كانغ إن: نعاني نفسيًا بعد تعادل أتلتيكو مع فالنسيا ونبحث عن أخطائنا",
-   "summary": "اعترف الكوري الجنوبي كانغ إن بأن غرفة ملابس أتلتيكو مدريد ليست سعيدة بعد التعادل 2-2 مع فالنسيا، مؤكدًا أن الفريق يجب أن ينظر إلى أخطائه قبل المباراة القادمة.",
-   "at": "2026-12-13T19:19:00.000Z",
-   "source": "موندو ديبورتيفو",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262650/kang-in-jodidos-hay-mirar-hemos-hecho-mal.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-4a898a33",
-   "team": "atletico",
-   "title": "غريمالدو يسجل أول هدف له من ركلة حرة مع أتلتيكو مدريد في تعادل فالنسيا",
-   "summary": "سجل أليخاندرو غريمالدو أول هدف له من ركلة حرة مباشرة بقميص أتلتيكو مدريد في تعادل فريقه 2-2 مع فالنسيا، ليرفع رصيده إلى 22 هدفًا من الركلات الحرة في مسيرته، ويبقى هداف الفريق هذا الموسم بتسعة أهداف.",
-   "at": "2026-12-13T18:04:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262621/grimaldo-marco-primer-gol-falta-atletico-secretos-detras-talento.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-e8f7f037",
-   "team": "atletico",
-   "title": "سيميوني: «أنا قلق مثل الجماهير والنادي والمحيط» ويطالب أتلتيكو بنقد ذاتي",
-   "summary": "اعترف دييغو سيميوني بعد تعادل أتلتيكو مدريد 2-2 مع فالنسيا بأنه قلق على وضع الفريق مثل الجماهير والنادي، وطالب بنقد ذاتي يبدأ منه شخصيًا، مشيرًا إلى تكرار فقدان التقدم في النتيجة.",
-   "at": "2026-12-13T16:30:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262586/simeone-preocupado-igual-gente-club-ambiente.html",
    "comp": "الدوري الإسباني"
   }
  ]
