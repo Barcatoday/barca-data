@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:39:30Z",
+ "updated": "2026-12-15T09:36:47Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-bd4ad589",
+   "team": "atletico",
+   "title": "أوبلاك يستقبل سبعة أهداف من آخر ثماني تسديدات على مرماه",
+   "summary": "استقبل يان أوبلاك سبعة أهداف من آخر ثماني تسديدات على مرماه، وهو نفس عدد الأهداف التي استقبلها من التسديدات الـ33 السابقة في المسابقة، بحسب أرقام أوبتا التي نقلتها «موندو ديبورتيفو».",
+   "at": "2026-12-15T09:08:51.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263269/oblak-vuelve-transparente.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-2e67f57a",
    "team": "real",
@@ -241,16 +251,6 @@
    "at": "2026-12-14T08:53:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262784/adios-prematuro-pelea-laliga.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-ea56ad13",
-   "team": "atletico",
-   "title": "لماذا غاب جزء من مدرجات أتلتيكو في مباراة فالنسيا؟ 27 مشجعًا مُنعوا من الدخول",
-   "summary": "أوقف «فرينتي أتلتيكو» التشجيع وترك جزءًا من مدرج الجنوب فارغًا في مباراة أتلتيكو وفالنسيا احتجاجًا على منع 27 عضوًا من دخول الملعب.",
-   "at": "2026-12-13T20:04:00.000Z",
-   "source": "موندو ديبورتيفو",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262661/motivo-detras-marcha-parte-fondo-sur-atletico-valencia.html",
    "comp": "الدوري الإسباني"
   }
  ]
