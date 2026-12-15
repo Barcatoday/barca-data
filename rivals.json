@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:57:17Z",
+ "updated": "2026-12-15T19:33:00Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "atletico-bae5edf6",
+   "team": "atletico",
+   "title": "أتلتيكو مدريد يحصل على 116.03 مليون يورو من عائدات البث ويقل بنحو 50 مليونًا عن برشلونة وريال مدريد",
+   "summary": "حصل أتلتيكو مدريد على 116.03 مليون يورو من عائدات البث في الليغا لموسم 2025-26، أي أقل بنحو 50 مليون يورو من برشلونة (167.51) وريال مدريد (167.42).",
+   "at": "2026-12-15T19:25:29.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263537/atletico-ingresara-50-millones-euros-barca-madrid-derechos-television.html",
+   "comp": "النادي"
+  },
   {
    "id": "real-d0e651c8",
    "team": "real",
@@ -241,16 +251,6 @@
    "at": "2026-12-14T14:57:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262962/ojo-gesto-mbappe-mourinho-le-quito-campo.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "atletico-019da12c",
-   "team": "atletico",
-   "title": "ماريو سواريز يشير إلى أحد أكبر عيوب أتلتيكو مدريد",
-   "summary": "بعد التعادل 2-2 مع فالنسيا في الميتروبوليتانو، أشار ماريو سواريز إلى أحد أكبر عيوب أتلتيكو مدريد الحالي في صراع الليجا.",
-   "at": "2026-12-14T12:30:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262856/mario-suarez-subraya-grandes-carencias-atletico.html",
    "comp": "الدوري الإسباني"
   }
  ]
