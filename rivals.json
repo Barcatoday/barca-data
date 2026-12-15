@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:06:03Z",
+ "updated": "2026-12-15T21:37:32Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-34ed8a9c",
+   "team": "real",
+   "title": "صحافي في «ماركا»: آخر أربع ركلات جزاء لمبابي «مضحكة»",
+   "summary": "قال ديفيد سانشيز في برنامج «أوترا روندا» على «ماركا» إن آخر أربع ركلات جزاء احتُسبت لكيليان مبابي «مضحكة»، ووصف إحداها بأنها من النوع الذي «لم يُحتسب قط لداني كارفاخال».",
+   "at": "2026-12-15T21:33:59.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/radio/2026/12/15/penalti-mbappe-sigue-incendiando-debate-penaltitos-carvajal-nunca-le-pitaron.html",
+   "comp": "الدوري الإسباني"
+  },
+  {
+   "id": "real-69e666a0",
+   "team": "real",
+   "title": "«كأس مورينيو»: البرتغالي يعود إلى البطولة التي فاز بها بأول ألقابه مع ريال مدريد",
+   "summary": "يبدأ ريال مدريد مشواره في كأس الملك في آبلة، ويعود جوزيه مورينيو إلى البطولة التي فاز بها بأول ألقابه في إسبانيا عام 2011، في وقت لم يتوّج فيه الفريق بالكأس منذ موسم 2022-23.",
+   "at": "2026-12-15T21:30:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263547/copa-mourinho.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "atletico-efdb93f7",
    "team": "atletico",
@@ -214,16 +234,6 @@
    "comp": "الدوري الإسباني"
   },
   {
-   "id": "real-f798bc1c",
-   "team": "real",
-   "title": "تيباس: فلورنتينو غيّر استراتيجيته ويحاول إغلاق نموذج جديد لأندية قليلة",
-   "summary": "قال رئيس رابطة الدوري الإسباني خافيير تيباس إن فلورنتينو بيريز غيّر استراتيجيته عبر نموذج إصلاح «يفترض» أنه يخطط له مع رئيس ريال سوسييداد، ووصفه بأنه نسخة بطيئة من السوبرليغ.",
-   "at": "2026-12-14T20:15:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263132/tebas-vengo-diciendo-florentino-cambiado-estrategia.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
    "id": "atletico-809b7e21",
    "team": "atletico",
    "title": "ثلاثة من أكاديمية أتلتيكو يعودون بفضية مونديال تحت 17 وتروخيّانو بالحذاء الفضي",
@@ -241,16 +251,6 @@
    "at": "2026-12-14T19:06:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263098/atletico-obliga-arosa-exprimir-ultimo-rincon-lomba.html",
-   "comp": "كأس الملك"
-  },
-  {
-   "id": "real-a4b6f06c",
-   "team": "real",
-   "title": "الكأس فرصة للاعبين البدلاء في ريال مدريد",
-   "summary": "يدخل ريال مدريد مشواره في كأس الملك بعد ثلث الموسم، ويرى «موندو ديبورتيفو» أن البطولة تمنح اللاعبين الأقل مشاركة فرصة حقيقية للعب مع الفريق الأول.",
-   "at": "2026-12-14T18:40:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263049/copa-oportunidad-gregarios.html",
    "comp": "كأس الملك"
   }
  ]
