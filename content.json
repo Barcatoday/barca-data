@@ -18239,16 +18239,6 @@
  ],
  "fixtures": [
   {
-   "id": 6,
-   "home": "ريال سرقسطة",
-   "away": "برشلونة",
-   "comp": "دور الـ32 من كأس الملك",
-   "date": "الثلاثاء 15 ديسمبر",
-   "cairo": "22:00",
-   "venue": "إيبيركاخا إستاديوم",
-   "mecca": "23:00"
-  },
-  {
    "id": 5,
    "home": "برشلونة",
    "away": "ريال سوسيداد",
@@ -18262,6 +18252,34 @@
  "copaNote": "كأس الملك: يبدأ الفريق مشواره يومي 15 و16 ديسمبر، والخصم والموعد غير معروفين بعد (القرعة يوم 11 ديسمبر).",
  "januaryNote": "يناير: مواجهة إسبانيول خارج الأرض يوم الأحد 3 يناير، وموعد المباراة لم يحدد بعد.",
  "results": [
+  {
+   "id": 13,
+   "home": "ريال سرقسطة",
+   "away": "برشلونة",
+   "score": "0 - 3",
+   "comp": "دور الـ32 من كأس الملك",
+   "date": "الثلاثاء 15 ديسمبر",
+   "outcome": "فوز",
+   "detail": {
+    "venue": "إيبيركاخا إستاديوم",
+    "summary": "فاز برشلونة 3-0 على ريال سرقسطة في دور الـ32 لكأس الملك بهدفين لغابرييل جيسوس وهدف لكريم أدييمي، رغم طرد جواو كانسيلو في الدقيقة 66.",
+    "scorers": [
+     "سجل غابرييل جيسوس الهدف الأول في الدقيقة 7 بعد عرضية من جواو كانسيلو.",
+     "سجل كريم أدييمي الهدف الثاني في الدقيقة 12 برأسية من عرضية لكانسيلو.",
+     "سجل غابرييل جيسوس الهدف الثالث في الدقيقة 43."
+    ],
+    "reports": [
+     {
+      "source": "Antena 3",
+      "href": "https://www.antena3.com/noticias/deportes/futbol/barcelona-impone-zaragoza-03-sella-pase-octavos-copa-rey_202612156b21b66c240ec7200c5ab855.html"
+     },
+     {
+      "source": "Mundo Deportivo",
+      "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.html"
+     }
+    ]
+   }
+  },
   {
    "id": 12,
    "home": "مالقة",
@@ -22884,7 +22902,7 @@
    "page": "https://commons.wikimedia.org/wiki/File:Barcelona,_Spain_-_Estadi_Ol%C3%ADmpic_de_Montju%C3%AFc_(_Estadi_Ol%C3%ADmpic_Llu%C3%ADs_Companys_)_Ank_Kumar_Infosys_Limited_04.jpg"
   }
  },
- "updatedAt": "2026-12-15T22:06:55Z",
+ "updatedAt": "2026-12-15T22:23:24Z",
  "stories": [
   {
    "id": 1,
