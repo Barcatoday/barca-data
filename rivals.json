@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:02:37Z",
+ "updated": "2026-12-15T11:14:17Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-de6cba2f",
+   "team": "real",
+   "title": "رئيس كومو: عودة نيكو باز تتوقف على قرار ريال مدريد واللاعب",
+   "summary": "قال ميروان سوارسو إن ريال مدريد يملك حق إعادة شراء نيكو باز، وإن مستقبل اللاعب مرهون بقرار النادي الإسباني ورغبة اللاعب نفسه.",
+   "at": "2026-12-15T11:06:03.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
+   "comp": "انتقالات"
+  },
   {
    "id": "atletico-33b69ae1",
    "team": "atletico",
@@ -191,16 +201,6 @@
    "at": "2026-12-14T13:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262882/vinicius-deuda-madridismo.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-70e28ef6",
-   "team": "real",
-   "title": "البرنابيو في 2026: 22 فوزًا وتعادل واحد وثلاث خسائر",
-   "summary": "خاض ريال مدريد أمام أوساسونا آخر مبارياته في البرنابيو عام 2026، بمحصلة 22 فوزًا وتعادل واحد وثلاث خسائر في الليجا على ملعبه.",
-   "at": "2026-12-14T12:30:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262895/montana-rusa-real-madrid-bernabeu-2026.html",
    "comp": "الدوري الإسباني"
   },
   {
