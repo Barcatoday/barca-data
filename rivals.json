@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:37:40Z",
+ "updated": "2026-12-15T12:05:36Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-8a318233",
+   "team": "real",
+   "title": "راؤول أسينسيو يشارك في تدريبات ريال مدريد الجماعية قبل مواجهة آبيلا",
+   "summary": "شارك مدافع ريال مدريد راؤول أسينسيو في التدريب الجماعي بعد جراحة خضع لها في سبتمبر، لكن مشاركته في مباراة الكأس لم تُحسم.",
+   "at": "2026-12-15T12:02:59.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/asencio-vuelta.html",
+   "comp": "كأس الملك"
+  },
+  {
+   "id": "atletico-09cb93e2",
+   "team": "atletico",
+   "title": "سيميوني قبل مواجهة أروسا: علينا احترام المنافس ومراجعة أدائنا",
+   "summary": "قال دييغو سيميوني إن أتلتيكو مدريد لن يغيّر نهجه في بداية كأس الملك، وإن الجهاز الفني يراجع أداء الفريق لمساعدة لاعبيه على التحسن.",
+   "at": "2026-12-15T11:49:04.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263336/mi-renovacion-le-importa-gente-equipo-gane-juegue-tenga-buenos-futbolistas.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "atletico-7ea4ea1a",
    "team": "atletico",
@@ -214,16 +234,6 @@
    "comp": "النادي"
   },
   {
-   "id": "real-93e9fe5e",
-   "team": "real",
-   "title": "فينيسيوس وديونه تجاه جمهور ريال مدريد",
-   "summary": "يعد فينيسيوس من أكثر اللاعبين إثارة للجدل داخل جمهور ريال مدريد في السنوات الأخيرة، بين ما قدمه للفريق وما ينتظره الجمهور منه.",
-   "at": "2026-12-14T13:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262882/vinicius-deuda-madridismo.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
    "id": "atletico-019da12c",
    "team": "atletico",
    "title": "ماريو سواريز يشير إلى أحد أكبر عيوب أتلتيكو مدريد",
@@ -242,16 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262848/atletico-julian-mira-copa-revulsivo.html",
    "comp": "كأس الملك"
-  },
-  {
-   "id": "atletico-721cbe4b",
-   "team": "atletico",
-   "title": "أغيري يعيش لحظة مؤثرة في عودته إلى جمهور أتلتيكو",
-   "summary": "عاش خافيير أغيري، مدرب فالنسيا، لحظة مؤثرة عند لقاء جمهور أتلتيكو مدريد، وهو النادي الذي دربه بين 2006 و2009.",
-   "at": "2026-12-14T10:41:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262835/emocion-aguirre-reencontrarse-aficion-atletico.html",
-   "comp": "الدوري الإسباني"
   }
  ]
 }
