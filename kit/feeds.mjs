@@ -2,7 +2,11 @@
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)); const site = path.resolve(process.argv[2] || path.join(here, '..')); const hours = +(process.argv[3] || 48);
 const feeds = JSON.parse(fs.readFileSync(path.join(here, 'feeds.json'), 'utf8'));
-let have = new Set(); try { const c = JSON.parse(fs.readFileSync(path.join(site, 'content.json'), 'utf8')); have = new Set((c.news || []).map((n) => n.href)); } catch {}
+let have = new Set();
+// content.json no longer stores source hrefs (no outbound links on the site);
+// kit/feed-seen.json is the record of links already published or judged.
+try { const c = JSON.parse(fs.readFileSync(path.join(site, 'content.json'), 'utf8')); for (const n of (c.news || [])) if (n.href) have.add(n.href); } catch {}
+try { const s2 = JSON.parse(fs.readFileSync(path.join(here, 'feed-seen.json'), 'utf8')); for (const h of s2) have.add(h); } catch {}
 const KW = /برشلونة|برشلونه|برشا|بارسا|فليك|ليفاندوفسكي|رافينيا|يامال|بيدري|غافي|تير شتيغن|دي يونغ|Barcelona|Barça|Barca\b|Flick|Lewandowski|Raphinha|Lamine|Yamal|Pedri|Gavi|ter Stegen|De Jong|Camp Nou|Blaugrana/i;
 const dec = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/\s+/g, ' ').trim();
 const tag = (b, t) => { const m = b.match(new RegExp('<' + t + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + t + '>', 'i')); return m ? dec(m[1]) : ''; };
