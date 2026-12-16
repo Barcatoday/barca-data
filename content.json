@@ -18,6 +18,68 @@
  ],
  "news": [
   {
+   "id": "333",
+   "category": "الفريق",
+   "date": "الأربعاء 16 ديسمبر 2026",
+   "at": "2026-12-16T07:58:00Z",
+   "photo": "cn333",
+   "source": "بارسا يونيفرسال عن «سبورت»",
+   "title": "لابورتا يدافع عن بالدي: «أثق أنه يريد البقاء» ويؤكد قدرة النادي على استعادته",
+   "summary": "قال خوان لابورتا بعد الفوز 3-0 على سرقسطة إن برشلونة يستطيع إعادة بالدي إلى مستواه وإنه واثق من رغبة الظهير في البقاء، وعلّق على أداء الفريق في الضباب وعلى الاعتداء على الحافلة.",
+   "body": [
+    "خرج خوان لابورتا من مباراة سرقسطة برسالة واضحة عن أليخاندرو بالدي: النادي لا يفكر في التخلي عنه، ويرى أن الظهير الشاب قادر على استعادة مكانه في التشكيل. حديث الرئيس جاء بعد الفوز 3-0 في دور الـ32 لكأس الملك، وبعد أيام من تصريحات وكيله خورخي مينديز التي تركت باب الرحيل مفتوحًا.",
+    "وقال لابورتا: «نستطيع إعادة بالدي إلى طريقه؛ قدم مباراة جيدة اليوم. لاعب موهوب جدًا، تخرج من لا ماسيا، وأنا واثق أنه يريد البقاء في برشلونة. هناك فرق كثيرة تتمنى وجوده». وأضاف: «أحيانًا يكون اللاعب بعيدًا عن مستواه، لكنني أراه مقتنعًا بأنه يستطيع أن يؤدي دورًا مهمًا في برشلونة»، بحسب ما نقلته بارسا يونيفرسال عن «سبورت».",
+    "موقف بالدي نفسه كان أكثر حذرًا. اللاعب شدد على أنه مركز على برشلونة ويملك عقدًا ساريًا، لكنه لم يغلق باب يناير، وقال إن «ما كان مكتوبًا سيحدث»، وهو ما ترك تفسير الرئيس هو الأكثر حسمًا حتى الآن.",
+    "وتوقف لابورتا عند المباراة نفسها، إذ قال: «هذه المباريات صعبة. ضباب وبرد ومنافس مثل سرقسطة بمجلس إدارة جديد وحماس كبير. يعجبني سلوك الفريق، وأنا واثق أن فليك سعيد بكل من نزل إلى الملعب».",
+    "وعن الاعتداء على حافلة الفريق قبل انطلاق المباراة قال الرئيس: «كرة القدم شغف وحماس وهوية. أحيانًا يدفع الأبرياء ثمن أخطاء غيرهم. هناك من لا يعرف كيف يتصرف، لكنها كانت مباراة جيدة بين فريقين»."
+   ],
+   "title_en": "Laporta backs Balde: “I am sure he wants to stay”, and believes Barcelona can get him back on track",
+   "summary_en": "After the 3-0 win at Zaragoza, Joan Laporta said Barcelona can get Balde back to his level and that he is sure the full-back wants to stay, and he also spoke about the foggy night and the attack on the team bus.",
+   "body_en": [
+    "Joan Laporta came out of the Zaragoza match with a clear message about Alejandro Balde: the club is not thinking about letting him go, and the young full-back can win his place back. The president spoke after the 3-0 Copa del Rey round-of-32 win, days after his agent Jorge Mendes left the door open to a departure.",
+    "“We can get Balde back on track; he did very well today. He is a very talented player, he came through La Masia, and I am sure he wants to stay at Barça. There are plenty of teams who would love to have him,” Laporta said. He added: “There are times when a player is a bit down on his game, but I see him convinced he can play an important role at Barça,” according to Barca Universal, citing SPORT.",
+    "Balde’s own position was more cautious. The player stressed that he is focused on Barcelona and under contract, but did not close the door on January, saying “whatever is meant to happen will happen”, which leaves the president’s reading as the firmest so far.",
+    "Laporta also stopped on the match itself: “These games are tricky. Fog, cold, an opponent like Zaragoza with a new board and a lot of enthusiasm. I really like the team’s attitude, and I am sure Flick is very pleased with everyone who took to the pitch.”",
+    "On the attack on the team bus before kick-off, the president said: “Football is passion, excitement, identity. Sometimes the innocent pay for the sins of others. There are people who do not know how to behave, but it was a good match between two football teams.”"
+   ],
+   "title_fr": "Laporta défend Balde : « je suis sûr qu’il veut rester » et croit que le Barça peut le relancer",
+   "summary_fr": "Après la victoire 3-0 à Saragosse, Joan Laporta a déclaré que le Barça peut remettre Balde sur les rails et qu’il est sûr que le latéral veut rester, en revenant aussi sur le brouillard et sur l’attaque du bus de l’équipe.",
+   "body_fr": [
+    "Joan Laporta est sorti du match de Saragosse avec un message clair sur Alejandro Balde : le club ne pense pas à le laisser partir et le jeune latéral peut reconquérir sa place. Le président s’exprimait après la victoire 3-0 en 32es de finale de Coupe du Roi, quelques jours après les propos de son agent Jorge Mendes qui laissaient la porte ouverte à un départ.",
+    "« On peut remettre Balde sur les rails ; il a été très bon aujourd’hui. C’est un joueur très talentueux, formé à La Masia, et je suis sûr qu’il veut rester au Barça. Beaucoup d’équipes aimeraient l’avoir », a déclaré Laporta. Il a ajouté : « Parfois un joueur traverse une période moins bonne, mais je le vois convaincu qu’il peut jouer un rôle important au Barça », selon Barca Universal, citant SPORT.",
+    "La position de Balde lui-même était plus prudente. Le joueur a souligné qu’il est concentré sur le Barça et sous contrat, sans fermer la porte à janvier, avec un « ce qui doit arriver arrivera » qui laisse la lecture du président comme la plus ferme à ce jour.",
+    "Laporta s’est aussi arrêté sur le match : « Ces rencontres sont piégeuses. Du brouillard, du froid, un adversaire comme Saragosse avec un nouveau conseil d’administration et beaucoup d’enthousiasme. J’aime beaucoup l’attitude de l’équipe, et je suis sûr que Flick est très content de tous ceux qui sont entrés sur le terrain. »",
+    "Sur l’attaque du bus de l’équipe avant le coup d’envoi, le président a déclaré : « Le football, c’est de la passion, de l’émotion, une identité. Parfois les innocents paient pour les fautes des autres. Il y a des gens qui ne savent pas se comporter, mais c’était un bon match entre deux équipes de football. »"
+   ],
+   "title_arz": "لابورتا بيدافع عن بالدي: «متأكد إنه عايز يفضل» وإن النادي يقدر يرجّعه لمستواه",
+   "summary_arz": "خوان لابورتا قال بعد الفوز 3-0 على سرقسطة إن برشلونة يقدر يرجّع بالدي لمستواه وإنه متأكد إن الظهير عايز يفضل، وعلّق كمان على الماتش في الضباب وعلى الاعتداء على الحافلة.",
+   "body_arz": [
+    "خوان لابورتا خرج من ماتش سرقسطة برسالة واضحة عن أليخاندرو بالدي: النادي مش بيفكر يتخلى عنه، والظهير الشاب يقدر يرجّع مكانه في التشكيل. كلام الرئيس جه بعد الفوز 3-0 في دور الـ32 لكأس الملك، وبعد أيام من كلام وكيله خورخي مينديز اللي ساب باب الرحيل مفتوح.",
+    "وقال لابورتا: «نقدر نرجّع بالدي لطريقه؛ لعب ماتش حلو النهارده. لاعب موهوب جدًا، طالع من لا ماسيا، وأنا متأكد إنه عايز يفضل في برشلونة. في فرق كتير نفسها تكون معاها». وضاف: «ساعات اللاعب بيبقى بعيد عن مستواه، بس أنا شايفه مقتنع إنه يقدر يلعب دور مهم في برشلونة»، حسب ما نقلته بارسا يونيفرسال عن «سبورت».",
+    "موقف بالدي نفسه كان أهدى. اللاعب شدد إنه مركز على برشلونة وعنده عقد ساري، بس ما قفلش باب يناير، وقال إن «اللي مكتوب هيحصل»، وده اللي خلى قراءة الرئيس هي الأوضح لحد دلوقتي.",
+    "ولابورتا وقف عند الماتش نفسه وقال: «الماتشات دي صعبة. ضباب وبرد ومنافس زي سرقسطة بمجلس إدارة جديد وحماس كبير. سلوك الفريق عاجبني، وأنا متأكد إن فليك مبسوط بكل اللي نزل الملعب».",
+    "وعن الاعتداء على حافلة الفريق قبل الماتش قال: «الكورة شغف وحماس وهوية. ساعات الأبرياء بيدفعوا تمن غلط غيرهم. في ناس ما بتعرفش تتصرف، بس كان ماتش حلو بين فريقين»."
+   ],
+   "title_ary": "لابورتا كايدافع على بالدي: «متأكد بلي بغا يبقى» وكايأكد بلي النادي قادر يرجّعو لمستواه",
+   "summary_ary": "خوان لابورتا قال بعد الفوز 3-0 على سرقسطة بلي برشلونة قادر يرجّع بالدي لمستواه وبلي متأكد بلي الظهير بغا يبقى، وعلّق حتى على الماتش ف الضباب وعلى الاعتداء على الحافلة.",
+   "body_ary": [
+    "خوان لابورتا خرج من ماتش سرقسطة برسالة واضحة على أليخاندرو بالدي: النادي ما كايفكرش يتخلى عليه، والظهير الشاب قادر يرجّع بلاصتو ف التشكيلة. كلام الرئيس جا بعد الفوز 3-0 ف دور الـ32 ديال كأس الملك، وبعد أيام من كلام الوكيل ديالو خورخي مينديز اللي خلا باب الرحيل مفتوح.",
+    "وقال لابورتا: «نقدرو نرجّعو بالدي لطريقو؛ لعب ماتش زوين اليوم. لاعب موهوب بزاف، طالع من لا ماسيا، وأنا متأكد بلي بغا يبقى ف برشلونة. كاينين بزاف ديال الفرق كاتمنى تكون معاه». وزاد: «بعض المرات اللاعب كايكون بعيد على مستواه، ولكن أنا كايبان ليا مقتنع بلي يقدر يلعب دور مهم ف برشلونة»، حسب ما نقلاتو بارسا يونيفرسال عن «سبورت».",
+    "موقف بالدي هو الآخر كان كثر حذر. اللاعب شدد بلي مركز على برشلونة وعندو عقد ساري، ولكن ما سدّاش باب يناير، وقال بلي «اللي مكتوب غادي يوقع»، وهاد الشي خلا قراية الرئيس هي الأوضح حتى دابا.",
+    "ولابورتا توقف عند الماتش نفسه وقال: «هاد الماتشات صعيبة. ضباب وبرد ومنافس بحال سرقسطة بمجلس إدارة جديد وحماس كبير. سلوك الفريق عاجبني، وأنا متأكد بلي فليك فرحان بكل واحد نزل للملعب».",
+    "وعلى الاعتداء على حافلة الفريق قبل الماتش قال: «الكورة شغف وحماس وهوية. بعض المرات الأبرياء كايدفعو تمن غلط الآخرين. كاينين ناس ما كايعرفوش يتصرفو، ولكن كان ماتش زوين بين جوج فرق»."
+   ],
+   "title_arq": "لابورتا يدافع عن بالدي: «متأكد إنه يريد البقاء» ويؤكد إن النادي يقدر يرجّعه لمستواه",
+   "summary_arq": "خوان لابورتا قال بعد الفوز 3-0 على سرقسطة إن برشلونة يقدر يرجّع بالدي لمستواه وإنه متأكد من رغبة الظهير بالبقاء، وتكلم هم عن المباراة بالضباب وعن الاعتداء على الحافلة.",
+   "body_arq": [
+    "خوان لابورتا طلع من مباراة سرقسطة برسالة واضحة عن أليخاندرو بالدي: النادي ما يفكر يتخلى عنه، والظهير الشاب يقدر يرجع مكانه بالتشكيلة. كلام الرئيس جاء بعد الفوز 3-0 بدور الـ32 لكأس الملك، وبعد أيام من كلام وكيله خورخي مينديز اللي خلا باب الرحيل مفتوح.",
+    "وقال لابورتا: «نقدر نرجّع بالدي لطريقه؛ لعب مباراة زينة اليوم. لاعب موهوب كلش، طالع من لا ماسيا، وأنا متأكد إنه يريد يبقى ببرشلونة. أكو فرق كثيرة تتمنى تكون وياه». وأضاف: «بعض المرات اللاعب يكون بعيد عن مستواه، بس أنا أشوفه مقتنع إنه يقدر يلعب دور مهم ببرشلونة»، حسب ما نقلته بارسا يونيفرسال عن «سبورت».",
+    "موقف بالدي نفسه كان أكثر حذر. اللاعب شدد إنه مركز على برشلونة وعنده عقد ساري، بس ما سدّ باب يناير، وقال إن «اللي مكتوب راح يصير»، وهذا خلى قراءة الرئيس هي الأوضح لحد الآن.",
+    "ولابورتا توقف عند المباراة نفسها وقال: «هالمباريات صعيبة. ضباب وبرد ومنافس مثل سرقسطة بمجلس إدارة جديد وحماس كبير. سلوك الفريق عاجبني، وأنا متأكد إن فليك مسرور بكل من نزل للملعب».",
+    "وعن الاعتداء على حافلة الفريق قبل المباراة قال: «الكرة شغف وحماس وهوية. بعض المرات الأبرياء يدفعون ثمن غلط غيرهم. أكو ناس ما يعرفون يتصرفون، بس كانت مباراة زينة بين فريقين»."
+   ]
+  },
+  {
    "id": "332",
    "category": "الفريق",
    "date": "الأربعاء 16 ديسمبر 2026",
@@ -23709,9 +23771,21 @@
    "author_en": "Enric",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:011_Ciutat_Esportiva_Joan_Gamper,_Futbol_Club_Barcelona_(Sant_Joan_Desp%C3%AD).jpg"
+  },
+  "cn333": {
+   "src": "photos/cn333.jpg",
+   "alt": "واجهة ملعب كامب نو في صورة توضيحية",
+   "pos": "50% 50%",
+   "who": "كامب نو، صورة توضيحية",
+   "who_en": "Camp Nou (illustrative photo)",
+   "who_fr": "Camp Nou (photo d’illustration)",
+   "author": "Berthold Werner",
+   "author_en": "Berthold Werner",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_BW_2019-10-07_10-48-36.jpg"
   }
  },
- "updatedAt": "2026-12-16T06:39:00Z",
+ "updatedAt": "2026-12-16T07:58:00Z",
  "stories": [
   {
    "id": 1,
