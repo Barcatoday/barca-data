@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:12:42Z",
+ "updated": "2026-12-16T06:29:33Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-10746427",
+   "team": "real",
+   "title": "نيكو باز عن مستقبله مع ريال مدريد: البقاء في كومو كان أفضل قرار",
+   "summary": "قال نيكو باز إن البقاء في كومو كان أفضل قرار في هذه المرحلة من مسيرته وأشاد بمدربه سيسك فابريغاس، بينما يملك ريال مدريد بند إعادة شرائه مقابل 80 مليون يورو.",
+   "at": "2026-12-16T06:23:00.000Z",
+   "source": "Marca",
+   "href": "https://www.marca.com/futbol/liga-italiana/2026/12/16/nico-paz-real-madrid-pendiente-habla-futuro-rinde-cesc-fabregas.html",
+   "comp": "انتقالات"
+  },
   {
    "id": "real-b2de9179",
    "team": "real",
@@ -212,16 +222,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261215/1004263269/oblak-vuelve-transparente.html",
    "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-2e67f57a",
-   "team": "real",
-   "title": "عمدة آبيلا: المدينة تعيش «الحدث الرياضي القرن» قبل زيارة ريال مدريد في الكأس",
-   "summary": "قال خيسوس مانويل سانشيز كابريرا، عمدة آبيلا، إن المدينة تستعد بحماس كبير لاستقبال ريال مدريد في دور الـ16 من كأس الملك، وإن كل التذاكر نُفدت وسط طلبات كثيرة من الأصدقاء.",
-   "at": "2026-12-15T07:00:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004262919/jesus-manuel-sanchez-alcalde-avila-gol-koeman-rompi-sofa.html",
-   "comp": "كأس الملك"
   },
   {
    "id": "atletico-e2e057c3",
