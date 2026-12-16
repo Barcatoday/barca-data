@@ -126,7 +126,7 @@ ${appDl()}
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة مع رابط كل خبر، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة بالاسم داخل كل تقرير، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script>try{var wu=navigator.userAgent||'';if(wu.indexOf('wv)')>-1||wu.indexOf('BarcaTodayApp')>-1||wu.indexOf('today.barca.app')>-1||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll('.appdl');for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -144,16 +144,15 @@ function articlePage(n, latest) {
     url: canon, isAccessibleForFree: true,
     author: { '@type': 'Organization', name: SITE, url: BASE },
     publisher: { '@type': 'Organization', name: SITE, url: BASE, logo: { '@type': 'ImageObject', url: BASE + 'icon-512.png', width: 512, height: 512 } },
-    isBasedOn: n.href || undefined
   };
   if (p) ld.image = [BASE + p.src];
-  const meta = [fmtDate(n.at), n.category, n.source && `<a href="${esc(n.href || '#')}" target="_blank" rel="noopener">${esc(n.source)}</a>`].filter(Boolean);
+  const meta = [fmtDate(n.at), n.category, n.source && esc(n.source)].filter(Boolean);
   const html = head({ title: n.title + ' | ' + SITE, desc: cut(n.summary || paras[0] || n.title, 155), canonical: canon, image: p ? BASE + p.src : '', css: '../static.css', home: '../index.html', newsHome: 'index.html', appHome: '../#/news', jsonld: ld })
     + `<article>\n<h1>${esc(n.title)}</h1>\n<p class="meta"><span>${esc(meta[0] || '')}</span>${meta[1] ? `<span>${esc(meta[1])}</span>` : ''}${meta[2] ? `<span>${meta[2]}</span>` : ''}</p>\n`
     + (p ? `<figure><img src="${/^https?:\/\//.test(p.src) ? esc(p.src) : '../' + esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${p.author ? `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>` : ''}</figure>\n` : '')
     + paras.map((x) => `<p>${esc(x)}</p>`).join('\n') + '\n'
     + ((n.context && n.context.length) ? `<aside class="key"><b>سياق وأرقام</b><ul>${n.context.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></aside>\n` : '')
-    + `<p class="src">المصدر: <bdi>${esc(n.source || '')}</bdi> · الصياغة لنا${n.href ? ` — <a href="${esc(n.href)}" target="_blank" rel="noopener">الخبر الأصلي لدى المصدر ↗</a>` : ''}</p>\n`
+    + `<p class="src">المصدر: <bdi>${esc(n.source || '')}</bdi> · الصياغة لنا</p>\n`
     + `<a class="app" href="../#/article/${esc(n.id)}">افتح في التطبيق</a>\n</article>\n`
     + `<aside><h2>أحدث الأخبار</h2><ul>` + latest.map((x) => `<li><a href="${esc(x.id)}.html">${esc(x.title)}</a></li>`).join('') + `</ul></aside>\n`
     + foot({});

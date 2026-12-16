@@ -44,7 +44,11 @@ async function scan() {
   let have = new Set();
   try {
     const j = JSON.parse(fs.readFileSync(path.join(site, 'rivals.json'), 'utf8'));
-    have = new Set((j.items || []).map((i) => i.href));
+    have = new Set((j.items || []).map((i) => i.href).filter(Boolean));
+    // rivals.json no longer carries source hrefs (no outbound links on the site);
+    // the drafts file keeps every href we have judged, so it is the dedupe record.
+    const dr = JSON.parse(fs.readFileSync(path.join(here, 'rivals-drafts.json'), 'utf8'));
+    for (const it of dr) if (it && it.href) have.add(it.href);
   } catch {}
   // Hrefs already judged: duplicates of a story we carry, opinion pieces,
   // or somebody else's story. Kept here so the scan stops resurfacing them.
@@ -92,10 +96,9 @@ function build() {
     if (!TEAMS.some((t) => t.id === it.team)) return false;
     if (isNaN(new Date(it.at))) return false;
     const clean = { id: it.id || idFor(it.team, it.href), team: it.team, title: String(it.title).trim(),
-      summary: String(it.summary).trim(), at: new Date(it.at).toISOString(), source: String(it.source).trim(),
-      href: String(it.href).trim() };
+      summary: String(it.summary).trim(), at: new Date(it.at).toISOString(), source: String(it.source).trim() };
     if (it.comp) clean.comp = String(it.comp).trim();
-    byHref.set(clean.href, clean);
+    byHref.set(String(it.href).trim(), clean);
     return true;
   };
   const dropped = [];
