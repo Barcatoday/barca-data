@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:29:33Z",
+ "updated": "2026-12-16T07:34:22Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,16 @@
   }
  ],
  "items": [
+  {
+   "id": "real-c8a3d235",
+   "team": "real",
+   "title": "جيرارد لوبيز: الحكام متأثرون جدًا من مدريد والضغط يحوّل الأنظار عن نقص الفريق",
+   "summary": "قال جيرارد لوبيز، لاعب برشلونة السابق، إن هناك ضغطًا كبيرًا من مدريد على الحكام منذ أسابيع، وإنه يغطي على المشاكل الرياضية لريال مدريد ويحوّل الأنظار إلى الجانب التحكيمي.",
+   "at": "2026-12-16T07:10:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263676/sale-tema-comento-tapujos-arbitros-super-influenciados-madrid.html",
+   "comp": "الدوري الإسباني"
+  },
   {
    "id": "real-10746427",
    "team": "real",
@@ -41,6 +51,16 @@
    "at": "2026-12-16T06:00:00.000Z",
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263558/espi-primera-titularidad.html",
+   "comp": "كأس الملك"
+  },
+  {
+   "id": "atletico-e912a1e0",
+   "team": "atletico",
+   "title": "أتلتيكو مدريد في كأس الملك: ضغط الأزمة أمام حلم أروسا بمفاجأة جديدة",
+   "summary": "يلعب أتلتيكو مدريد الليلة في دور الـ32 لكأس الملك على ملعب أروسا، وسط أزمة لعب ونتائج وضغط لتفادي الخروج أمام فريق أطاح بسلتا فيغو في الدور الماضي.",
+   "at": "2026-12-16T06:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261216/1004263530/presion-atletico-agravar-crisis-ilusion-arosa-milagro.html",
    "comp": "كأس الملك"
   },
   {
@@ -194,16 +214,6 @@
    "comp": "كأس الملك"
   },
   {
-   "id": "real-de6cba2f",
-   "team": "real",
-   "title": "رئيس كومو: عودة نيكو باز تتوقف على قرار ريال مدريد واللاعب",
-   "summary": "قال ميروان سوارسو إن ريال مدريد يملك حق إعادة شراء نيكو باز، وإن مستقبل اللاعب مرهون بقرار النادي الإسباني ورغبة اللاعب نفسه.",
-   "at": "2026-12-15T11:06:03.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
-   "comp": "انتقالات"
-  },
-  {
    "id": "atletico-33b69ae1",
    "team": "atletico",
    "title": "خورخي دومينغيث يتدرب مع أتلتيكو قبل مواجهة أروسا في كأس الملك",
@@ -242,16 +252,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263118/atletico-presume-tres-subcampeones-mundo-bota-plata.html",
    "comp": "المونديال"
-  },
-  {
-   "id": "atletico-906787e1",
-   "team": "atletico",
-   "title": "أروسا يبيع كل تذاكر مواجهة أتلتيكو ويستعد لليلة تاريخية في «أ لومبا»",
-   "summary": "أعلن نادي أروسا نفاد كل تذاكر مواجهة أتلتيكو مدريد في كأس الملك بعد نفاد أكثر من ألفي تذكرة بين الأعضاء و600 تذكرة على الإنترنت في نصف ساعة، وسط حضور يتجاوز 3800 مشجع.",
-   "at": "2026-12-14T19:06:00.000Z",
-   "source": "Mundo Deportivo",
-   "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004263098/atletico-obliga-arosa-exprimir-ultimo-rincon-lomba.html",
-   "comp": "كأس الملك"
   }
  ]
 }
