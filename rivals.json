@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:06:55Z",
+ "updated": "2026-12-16T06:08:27Z",
  "teams": [
   {
    "id": "real",
@@ -13,6 +13,26 @@
   }
  ],
  "items": [
+  {
+   "id": "real-b2de9179",
+   "team": "real",
+   "title": "ريال مدريد للسيدات يبحث في روما عن التأهل المباشر إلى ربع نهائي دوري الأبطال",
+   "summary": "يزور ريال مدريد للسيدات فريق روما في الجولة الأخيرة من دور المجموعات، وهو سادس بـ9 نقاط وبفارق نقطتين عن بايرن وتشيلسي صاحبي آخر بطاقتي التأهل المباشر.",
+   "at": "2026-12-16T06:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263494/real-madrid-busca-roma-pase-directo-cuartos.html",
+   "comp": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "real-d5ec1ea7",
+   "team": "real",
+   "title": "إسبي يبدأ أساسيًا لأول مرة مع ريال مدريد في كأس الملك أمام أفيلا",
+   "summary": "سيبدأ كارلوس إسبي أساسيًا لأول مرة هذا الموسم مع ريال مدريد في دور الـ32 لكأس الملك أمام أفيلا، وله خمسة أهداف في 113 دقيقة بعد دخوله بديلًا.",
+   "at": "2026-12-16T06:00:00.000Z",
+   "source": "Mundo Deportivo",
+   "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263558/espi-primera-titularidad.html",
+   "comp": "كأس الملك"
+  },
   {
    "id": "real-f43925de",
    "team": "real",
@@ -202,26 +222,6 @@
    "source": "Mundo Deportivo",
    "href": "https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004262919/jesus-manuel-sanchez-alcalde-avila-gol-koeman-rompi-sofa.html",
    "comp": "كأس الملك"
-  },
-  {
-   "id": "real-70ae967a",
-   "team": "real",
-   "title": "لاعب برشلونة السابق جيرارد لوبيز: لاعبو ريال مدريد يميلون إلى التمثيل",
-   "summary": "قال جيرارد لوبيز، لاعب برشلونة السابق، إن ميل لاعبي ريال مدريد إلى السقوط والتمثيل ليس جديدًا هذا الموسم مع مبابي ولا مع فينيسيوس ولا بيلينغهام.",
-   "at": "2026-12-15T05:13:25.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
-   "comp": "الدوري الإسباني"
-  },
-  {
-   "id": "real-3bc8e6e3",
-   "team": "real",
-   "title": "«اختفاء» مهاجم المليون يورو في كاستيا",
-   "summary": "يعيش المغربي رشاد فتال، صفقة كاستيا البارزة الموسم الماضي، وضعًا غامضًا في فالدبيباس بعد تراجع مشاركاته، بحسب «ماركا».",
-   "at": "2026-12-15T05:12:28.000Z",
-   "source": "Marca",
-   "href": "https://www.marca.com/futbol/real-madrid/2026/12/15/desaparicion-9-millon-euros.html",
-   "comp": "الدوري الإسباني"
   },
   {
    "id": "atletico-e2e057c3",
