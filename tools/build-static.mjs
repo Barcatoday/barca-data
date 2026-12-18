@@ -11,6 +11,8 @@ const ADS = 'ca-pub-9954386571014623';
 const PER_PAGE = 24;
 const FALLBACK_COUNT = 20;
 const SITE = 'برشلونة اليوم';
+const ARCHIVE = 'archive.html';
+const ARCHIVE_TITLE = 'أرشيف أخبار برشلونة';
 /* صورة المشاركة الافتراضية (بانر كامل 1200×587) للصفحات التي ليس لخبرها صورة */
 const OGIMG = BASE + 'og-banner.jpg';
 
@@ -126,7 +128,7 @@ ${appDl()}
 <main>
 `;
 const foot = (o) => `</main>
-<footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة بالاسم داخل كل تقرير، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a> · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
+<footer><div class="w">${appDl('ftr')}${esc(SITE)} — تطبيق مشجعين غير رسمي وغير تابع للنادي. الأخبار من مصادرها المذكورة بالاسم داخل كل تقرير، والصور من ويكيميديا كومنز بترخيصها المذكور أسفل كل صورة.<div class="fl"><a href="${BASE}fixtures.html">المباريات القادمة</a> · <a href="${BASE}article/">كل الأخبار</a>${o.archiveLink ? ` · <a href="${BASE}${ARCHIVE}">${ARCHIVE_TITLE}</a>` : ''} · <a href="${BASE}about.html">مين إحنا</a> · <a href="${BASE}contact.html">تواصل معانا</a> · <a href="${BASE}privacy.html">سياسة الخصوصية</a> · <a href="${BASE}data-rights.html">حقوق بياناتك</a></div></div></footer>
 <script>try{var wu=navigator.userAgent||'';if(wu.indexOf('wv)')>-1||wu.indexOf('BarcaTodayApp')>-1||wu.indexOf('today.barca.app')>-1||/[?&#]app=1/.test(location.href)){var z=document.querySelectorAll('.appdl');for(var i=0;i<z.length;i++)z[i].parentNode.removeChild(z[i])}}catch(e){}</script>
 <script data-goatcounter="https://barcatoday.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
@@ -155,8 +157,58 @@ function articlePage(n, latest) {
     + `<p class="src">المصدر: <bdi>${esc(n.source || '')}</bdi> · الصياغة لنا</p>\n`
     + `<a class="app" href="../#/article/${esc(n.id)}">افتح في التطبيق</a>\n</article>\n`
     + `<aside><h2>أحدث الأخبار</h2><ul>` + latest.map((x) => `<li><a href="${esc(x.id)}.html">${esc(x.title)}</a></li>`).join('') + `</ul></aside>\n`
-    + foot({});
+    + foot({archiveLink: true});
   return html;
+}
+
+function archivePage(items) {
+  // Four imported articles have a printed date but no timestamp. Match their
+  // printed date against the dated articles from the same import, without
+  // inventing a time of day or changing any of the original article fields.
+  const dayByLabel = new Map();
+  const dayFormat = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Riyadh', year: 'numeric', month: '2-digit', day: '2-digit'});
+  const localDay = (at) => dayFormat.format(new Date(at));
+  const dated = items.map((n) => {
+    const stamp = Date.parse(n.at);
+    if (Number.isFinite(stamp)) {
+      const day = localDay(stamp);
+      if (n.date) {
+        const printedDay = isoDay(n.at);
+        const first = dayByLabel.get(n.date);
+        if (!first || printedDay < first) dayByLabel.set(n.date, printedDay);
+      }
+      return {n, stamp, day};
+    }
+    return {n, stamp};
+  });
+  for (const x of dated) {
+    if (Number.isFinite(x.stamp)) continue;
+    x.day = dayByLabel.get(x.n.date);
+    if (!x.day) throw new Error(`Cannot place article ${x.n.id} in the archive: no dated match for its publication date`);
+  }
+  dated.sort((a, b) => b.day.localeCompare(a.day) || ((b.stamp || 0) - (a.stamp || 0)));
+  const list = dated.map(({n, stamp}) => `<li><a href="article/${esc(n.id)}.html"><b>${esc(n.title)}</b></a><small>${Number.isFinite(stamp) ? `<time datetime="${esc(n.at)}">${esc(fmtDate(n.at))}</time>` : esc(n.date)}</small></li>`).join('\n');
+  return `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${ARCHIVE_TITLE} | ${SITE}</title>
+<meta name="description" content="كل الأخبار المنشورة في برشلونة اليوم، مرتبة من الأحدث إلى الأقدم.">
+<link rel="canonical" href="${BASE}${ARCHIVE}">
+<link rel="stylesheet" href="static.css">
+<style>main .grid a b{text-decoration:underline;text-decoration-color:var(--mut);text-underline-offset:.16em}main .grid a:hover b,main .grid a:focus-visible b{color:var(--gold);text-decoration-color:currentColor}</style>
+</head>
+<body>
+<header class="sh"><div class="w"><b>${SITE}</b><nav aria-label="التنقل"><a href="./">الرئيسية</a></nav></div></header>
+<main>
+<h1>${ARCHIVE_TITLE}</h1>
+<p class="meta">من الأحدث إلى الأقدم · مواعيد النشر بتوقيت مكة</p>
+<ul class="grid">${list}</ul>
+</main>
+</body>
+</html>
+`;
 }
 
 function hubPage(items, pageNo, pages) {
@@ -240,6 +292,7 @@ for (let p = 1; p <= pages; p++) {
 }
 
 write('fixtures.html', fixturesPage((C.fixtures || []), latestFive));
+write(ARCHIVE, archivePage(news));
 
 // prune pages for ids that no longer exist
 let pruned = 0;
@@ -254,6 +307,7 @@ const urls = [{ loc: BASE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly
   { loc: BASE + '?lang=en', lastmod: isoDay(news[0] && news[0].at), freq: 'hourly', pr: '0.8', alt: true }];
 for (let p = 1; p <= pages; p++) urls.push({ loc: BASE + 'article/' + (p === 1 ? '' : 'page-' + p + '.html'), lastmod: isoDay(news[(p - 1) * PER_PAGE] && news[(p - 1) * PER_PAGE].at), freq: 'hourly', pr: p === 1 ? '0.9' : '0.4' });
 for (const n of news) urls.push({ loc: BASE + 'article/' + n.id + '.html', lastmod: isoDay(n.at), freq: 'weekly', pr: '0.8' });
+urls.push({ loc: BASE + ARCHIVE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly', pr: '0.9' });
 urls.push({ loc: BASE + 'fixtures.html', lastmod: isoDay(news[0] && news[0].at), freq: 'daily', pr: '0.7' });
 for (const s of ['about.html', 'contact.html', 'privacy.html', 'data-rights.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
 // the sitemap is rewritten at most once per UTC day: Google's reader keeps
@@ -281,6 +335,12 @@ const block = START + '\n<section id="seo-fallback" style="max-width:820px;margi
   + `\n</ul>\n<p style="font-size:14px;margin-top:14px"><a href="article/index.html" style="color:#A50044">كل الأخبار</a></p>\n</section>\n` + END;
 if (idx.includes(START)) idx = idx.replace(new RegExp(START + '[\\s\\S]*?' + END), block);
 else idx = idx.replace('<div id="app">', '<div id="app">\n' + block);
+
+// Keep the archive outside the SPA root so this anchor survives client rendering.
+const homeFooter = /<footer id="static-links"[^>]*>[\s\S]*?<\/footer>/;
+if (!homeFooter.test(idx)) throw new Error('index.html lost its static links footer');
+idx = idx.replace(homeFooter, (footer) => footer.includes(`href="${ARCHIVE}"`) ? footer :
+  footer.replace('</footer>', ` · <a href="${ARCHIVE}" style="color:#A50044;font-weight:600">${ARCHIVE_TITLE}</a></footer>`));
 
 // no-JS visitors must be able to reach those headlines: the fixed splash only
 // clears today because app.js hides it, so give it a pure-CSS exit as well.

@@ -58,7 +58,7 @@ import json, os, subprocess, sys
 d = sys.argv[1]
 c = json.load(open(os.path.join(d, 'content.json'), encoding='utf-8'))
 paths = ['content.json', 'data.js', 'breaking.json', 'rivals.json', 'matchstats.js',
-         'index.html', 'sitemap.xml', 'ads.js', 'static.css', 'style.css', 'app.js',
+         'index.html', 'archive.html', 'sitemap.xml', 'ads.js', 'static.css', 'style.css', 'app.js',
          'i18n.js', 'i18n2.js', 'i18n2.data.js', 'sw.js', 'manifest.webmanifest',
          'robots.txt', 'ads.txt', 'fixtures.html', 'about.html', 'contact.html',
          'privacy.html', 'data-rights.html', '748381d7d9da933d160ae3cdd4fcc882.txt',
