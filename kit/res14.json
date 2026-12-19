@@ -1,0 +1,56 @@
+{
+ "id": 14,
+ "home": "برشلونة",
+ "away": "ريال سوسيداد",
+ "score": "3 - 0",
+ "comp": "الجولة 17 من الليجا",
+ "date": "السبت 19 ديسمبر",
+ "outcome": "فوز",
+ "outcome_fr": "Victoire",
+ "outcome_arz": "فوز",
+ "outcome_ary": "رباحة",
+ "outcome_arq": "رباحة",
+ "detail": {
+  "venue": "سبوتيفاي كامب نو",
+  "summary": "فاز برشلونة 3-0 على ريال سوسيداد في الجولة 17 من الليغا، بثنائية لرافينيا في أول خمس دقائق وهدف لكانسيلو، رغم طرد جيرارد مارتن في الدقيقة 38 وإصابة خوان غارسيا في وجهه، ورفع رصيده إلى 51 نقطة بفارق 11 نقطة عن ريال مدريد.",
+  "scorers": [
+   "سجل رافينيا الهدف الأول في الثانية 33 بعد عرضية منخفضة من رودري.",
+   "سجل رافينيا الهدف الثاني من ركلة حرة مباشرة في الدقيقة الخامسة.",
+   "سجل جواو كانسيلو الهدف الثالث في الدقيقة 51 بتسديدة من خارج المنطقة بعد تمريرة من رافينيا."
+  ],
+  "reports": [
+   {"source": "Mundo Deportivo", "href": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265118/exhibicion-diez-cerrar-ano-barca-fisuras.html"},
+   {"source": "ESPN", "href": "https://www.espn.com/soccer/report/_/gameId/401882762"}
+  ],
+  "summary_en": "Barcelona beat Real Sociedad 3-0 on La Liga matchday 17 with a Raphinha double inside five minutes and a Cancelo goal, despite Gerard Martin's 38th-minute red card and a facial injury to Joan Garcia, moving to 51 points and 11 clear of Real Madrid.",
+  "scorers_en": [
+   "Raphinha scored the opener in the 33rd second from Rodri's low cross.",
+   "Raphinha scored the second from a direct free kick in the fifth minute.",
+   "Joao Cancelo scored the third in the 51st minute with a strike from outside the box after a Raphinha pass."
+  ],
+  "summary_fr": "Le Barça a battu la Real Sociedad 3-0 lors de la 17e journée de Liga, avec un doublé de Raphinha en cinq minutes et un but de Cancelo, malgré l'expulsion de Gerard Martin à la 38e et une blessure au visage de Joan Garcia : 51 points, 11 d'avance sur le Real Madrid.",
+  "scorers_fr": [
+   "Raphinha a ouvert le score à la 33e seconde sur un centre au sol de Rodri.",
+   "Raphinha a signé le deuxième sur coup franc direct à la 5e minute.",
+   "Joao Cancelo a marqué le troisième à la 51e d'une frappe de l'extérieur de la surface après une passe de Raphinha."
+  ],
+  "summary_arz": "برشلونة كسب ريال سوسيداد 3-0 في الجولة 17 من الليغا، بثنائية لرافينيا في أول خمس دقايق وهدف لكانسيلو، رغم طرد جيرارد مارتن في الدقيقة 38 وإصابة خوان غارسيا في وشه، ووصل لـ51 نقطة بفارق 11 نقطة عن ريال مدريد.",
+  "scorers_arz": [
+   "رافينيا سجل الهدف الأول في الثانية 33 من عرضية واطية من رودري.",
+   "رافينيا سجل الهدف التاني من ركلة حرة مباشرة في الدقيقة الخامسة.",
+   "جواو كانسيلو سجل الهدف التالت في الدقيقة 51 بتسديدة من بره المنطقة بعد تمريرة من رافينيا."
+  ],
+  "summary_ary": "برشلونة ربح ريال سوسيداد 3-0 فالجولة 17 ديال الليغا، بثنائية ديال رافينيا فأول خمس دقايق وهدف ديال كانسيلو، بالرغم من الطرد ديال جيرارد مارتن فالدقيقة 38 وإصابة خوان غارسيا فوجهو، ووصل ل51 نقطة بفارق 11 نقطة على ريال مدريد.",
+  "scorers_ary": [
+   "رافينيا سجل الهدف الأول فالثانية 33 من عرضية واطية ديال رودري.",
+   "رافينيا سجل الهدف الثاني من ضربة حرة مباشرة فالدقيقة الخامسة.",
+   "جواو كانسيلو سجل الهدف الثالث فالدقيقة 51 بتسديدة من بره المنطقة من بعد تمريرة ديال رافينيا."
+  ],
+  "summary_arq": "برشلونة ربح ريال سوسيداد 3-0 في الجولة 17 تاع الليغا، بثنائية تاع رافينيا في أول خمس دقايق وهدف تاع كانسيلو، بالرغم من الطرد تاع جيرارد مارتن في الدقيقة 38 وإصابة خوان غارسيا في وجهو، ووصل ل51 نقطة بفارق 11 نقطة على ريال مدريد.",
+  "scorers_arq": [
+   "رافينيا سجل الهدف الأول في الثانية 33 من عرضية واطية تاع رودري.",
+   "رافينيا سجل الهدف الثاني من ضربة حرة مباشرة في الدقيقة الخامسة.",
+   "جواو كانسيلو سجل الهدف الثالث في الدقيقة 51 بتسديدة من بره المنطقة من بعد تمريرة تاع رافينيا."
+  ]
+ }
+}
