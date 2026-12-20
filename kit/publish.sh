@@ -67,6 +67,8 @@ for ph in (c.get('photos') or {}).values():
     src = (ph or {}).get('src')
     if src and os.path.exists(os.path.join(d, src)):
         paths.append(src)
+import glob
+paths += [os.path.basename(x) for x in glob.glob(os.path.join(d, 'archive-*.html'))]
 paths = [p for p in paths if os.path.exists(os.path.join(d, p))]
 subprocess.check_call(['git', '-C', d, 'add', '-A', '--'] + paths)
 PY
