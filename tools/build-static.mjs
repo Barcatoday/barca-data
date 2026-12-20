@@ -13,6 +13,7 @@ const FALLBACK_COUNT = 20;
 const SITE = 'برشلونة اليوم';
 const ARCHIVE = 'archive.html';
 const ARCHIVE_TITLE = 'أرشيف أخبار برشلونة';
+const ARCHIVE_PER_PAGE = 100;
 /* صورة المشاركة الافتراضية (بانر كامل 1200×587) للصفحات التي ليس لخبرها صورة */
 const OGIMG = BASE + 'og-banner.jpg';
 
@@ -161,7 +162,9 @@ function articlePage(n, latest) {
   return html;
 }
 
-function archivePage(items) {
+function archivePage(items, pageNo, pages) {
+  const isFirst = pageNo === 1;
+  const canon = BASE + (isFirst ? ARCHIVE : 'archive-' + pageNo + '.html');
   // Four imported articles have a printed date but no timestamp. Match their
   // printed date against the dated articles from the same import, without
   // inventing a time of day or changing any of the original article fields.
@@ -187,25 +190,31 @@ function archivePage(items) {
     if (!x.day) throw new Error(`Cannot place article ${x.n.id} in the archive: no dated match for its publication date`);
   }
   dated.sort((a, b) => b.day.localeCompare(a.day) || ((b.stamp || 0) - (a.stamp || 0)));
-  const list = dated.map(({n, stamp}) => `<li><a href="article/${esc(n.id)}.html"><b>${esc(n.title)}</b></a><small>${Number.isFinite(stamp) ? `<time datetime="${esc(n.at)}">${esc(fmtDate(n.at))}</time>` : esc(n.date)}</small></li>`).join('\n');
+  const pageItems = dated.slice((pageNo - 1) * ARCHIVE_PER_PAGE, pageNo * ARCHIVE_PER_PAGE);
+  const list = pageItems.map(({n, stamp}) => `<li><a href="article/${esc(n.id)}.html"><b>${esc(n.title)}</b></a><small>${Number.isFinite(stamp) ? `<time datetime="${esc(n.at)}">${esc(fmtDate(n.at))}</time>` : esc(n.date)}</small></li>`).join('\n');
+  const pager = [];
+  for (let i = 1; i <= pages; i++) {
+    if (i === pageNo) continue;
+    pager.push(`<a href="${i === 1 ? ARCHIVE : 'archive-' + i + '.html'}">صفحة ${i}</a>`);
+  }
   return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${ARCHIVE_TITLE} | ${SITE}</title>
+<title>${(isFirst ? ARCHIVE_TITLE : ARCHIVE_TITLE + ' — صفحة ' + pageNo)} | ${SITE}</title>
 <meta name="description" content="كل الأخبار المنشورة في برشلونة اليوم، مرتبة من الأحدث إلى الأقدم.">
-<link rel="canonical" href="${BASE}${ARCHIVE}">
+<link rel="canonical" href="${canon}">
 <link rel="stylesheet" href="static.css">
 <style>main .grid a b{text-decoration:underline;text-decoration-color:var(--mut);text-underline-offset:.16em}main .grid a:hover b,main .grid a:focus-visible b{color:var(--gold);text-decoration-color:currentColor}</style>
 </head>
 <body>
 <header class="sh"><div class="w"><b>${SITE}</b><nav aria-label="التنقل"><a href="./">الرئيسية</a></nav></div></header>
 <main>
-<h1>${ARCHIVE_TITLE}</h1>
+<h1>${isFirst ? ARCHIVE_TITLE : ARCHIVE_TITLE + ' — صفحة ' + pageNo}</h1>
 <p class="meta">من الأحدث إلى الأقدم · مواعيد النشر بتوقيت مكة</p>
 <ul class="grid">${list}</ul>
-</main>
+${pages > 1 ? `<div class="pg">${pager.join(' ')}</div>\n` : ''}</main>
 </body>
 </html>
 `;
@@ -292,7 +301,15 @@ for (let p = 1; p <= pages; p++) {
 }
 
 write('fixtures.html', fixturesPage((C.fixtures || []), latestFive));
-write(ARCHIVE, archivePage(news));
+let archivePruned = 0;
+const archivePages = Math.max(1, Math.ceil(news.length / ARCHIVE_PER_PAGE));
+for (let p = 1; p <= archivePages; p++) {
+  write(p === 1 ? ARCHIVE : 'archive-' + p + '.html', archivePage(news, p, archivePages));
+}
+for (const f of fs.readdirSync(ROOT)) {
+  const m = /^archive-(\d+)\.html$/.exec(f);
+  if (m && Number(m[1]) > archivePages) { fs.unlinkSync(path.join(ROOT, f)); archivePruned++; }
+}
 
 // prune pages for ids that no longer exist
 let pruned = 0;
@@ -308,6 +325,7 @@ const urls = [{ loc: BASE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly
 for (let p = 1; p <= pages; p++) urls.push({ loc: BASE + 'article/' + (p === 1 ? '' : 'page-' + p + '.html'), lastmod: isoDay(news[(p - 1) * PER_PAGE] && news[(p - 1) * PER_PAGE].at), freq: 'hourly', pr: p === 1 ? '0.9' : '0.4' });
 for (const n of news) urls.push({ loc: BASE + 'article/' + n.id + '.html', lastmod: isoDay(n.at), freq: 'weekly', pr: '0.8' });
 urls.push({ loc: BASE + ARCHIVE, lastmod: isoDay(news[0] && news[0].at), freq: 'hourly', pr: '0.9' });
+for (let p = 2; p <= archivePages; p++) urls.push({ loc: BASE + 'archive-' + p + '.html', lastmod: isoDay(news[(p - 1) * ARCHIVE_PER_PAGE] && news[(p - 1) * ARCHIVE_PER_PAGE].at), freq: 'daily', pr: '0.5' });
 urls.push({ loc: BASE + 'fixtures.html', lastmod: isoDay(news[0] && news[0].at), freq: 'daily', pr: '0.7' });
 for (const s of ['about.html', 'contact.html', 'privacy.html', 'data-rights.html']) urls.push({ loc: BASE + s, freq: 'monthly', pr: '0.5' });
 // the sitemap is rewritten at most once per UTC day: Google's reader keeps
