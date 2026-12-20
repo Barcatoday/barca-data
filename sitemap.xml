@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <!-- sitemap-day: 2026-12-20 -->
-<url><loc>https://barcatoday.github.io/barca-data/</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="ar" href="https://barcatoday.github.io/barca-data/"/><xhtml:link rel="alternate" hreflang="en" href="https://barcatoday.github.io/barca-data/?lang=en"/><xhtml:link rel="alternate" hreflang="x-default" href="https://barcatoday.github.io/barca-data/"/></url>
-<url><loc>https://barcatoday.github.io/barca-data/?lang=en</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ar" href="https://barcatoday.github.io/barca-data/"/><xhtml:link rel="alternate" hreflang="en" href="https://barcatoday.github.io/barca-data/?lang=en"/><xhtml:link rel="alternate" hreflang="x-default" href="https://barcatoday.github.io/barca-data/"/></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="ar" href="https://barcatoday.github.io/barca-data/"/><xhtml:link rel="alternate" hreflang="en" href="https://barcatoday.github.io/barca-data/?lang=en"/><xhtml:link rel="alternate" hreflang="x-default" href="https://barcatoday.github.io/barca-data/"/></url>
+<url><loc>https://barcatoday.github.io/barca-data/?lang=en</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ar" href="https://barcatoday.github.io/barca-data/"/><xhtml:link rel="alternate" hreflang="en" href="https://barcatoday.github.io/barca-data/?lang=en"/><xhtml:link rel="alternate" hreflang="x-default" href="https://barcatoday.github.io/barca-data/"/></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-2.html</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-3.html</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/page-4.html</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-4.html</loc><lastmod>2026-12-18</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-5.html</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-6.html</loc><lastmod>2026-12-16</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-7.html</loc><lastmod>2026-12-15</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
@@ -17,11 +17,21 @@
 <url><loc>https://barcatoday.github.io/barca-data/article/page-12.html</loc><lastmod>2026-12-10</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-13.html</loc><lastmod>2026-12-08</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-14.html</loc><lastmod>2026-12-07</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/page-15.html</loc><lastmod>2026-12-05</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/page-16.html</loc><lastmod>2026-12-03</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-15.html</loc><lastmod>2026-12-06</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-16.html</loc><lastmod>2026-12-04</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/page-17.html</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/page-18.html</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/article/page-19.html</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-18.html</loc><lastmod>2026-12-02</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-19.html</loc><lastmod>2026-12-01</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/page-20.html</loc><lastmod>2026-11-25</lastmod><changefreq>hourly</changefreq><priority>0.4</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/463.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/462.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/461.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/460.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/459.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/458.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/457.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/456.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/article/455.html</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/454.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/453.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/452.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -476,8 +486,12 @@
 <url><loc>https://barcatoday.github.io/barca-data/article/4.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/3.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/article/2.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/archive.html</loc><lastmod>2026-12-19</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
-<url><loc>https://barcatoday.github.io/barca-data/fixtures.html</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/archive.html</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq><priority>0.9</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/archive-2.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/archive-3.html</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/archive-4.html</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/archive-5.html</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://barcatoday.github.io/barca-data/fixtures.html</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://barcatoday.github.io/barca-data/privacy.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
