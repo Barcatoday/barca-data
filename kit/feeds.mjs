@@ -23,10 +23,26 @@ async function get(url) {
   }
   return last;
 }
+// Publishers 403 us when the same feed is pulled every 5 minutes. Each feed's items are
+// cached for TTL minutes (and reused stale for up to STALE minutes when a fetch fails),
+// so the site still sees new items within one TTL window while request volume drops.
+const CACHE = path.join(here, 'feed-cache.json');
+const TTL = 10 * 60e3, STALE = 6 * 3600e3;
+let cache = {};
+try { cache = JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch {}
+const nowMs = Date.now();
+const fresh = (c) => c && (nowMs - c.at) < TTL;
 async function one(f) {
+  const c = cache[f.url];
+  if (fresh(c)) return { items: c.items };
   try {
     const r = await get(f.url);
-    if (!r.ok) return { err: f.name + ' ' + r.status, items: [] };
+    if (!r.ok) {
+      // remember the failure for one TTL window so a blocked publisher is not hammered every 5 minutes
+      cache[f.url] = { at: nowMs, items: (c && (nowMs - c.at) < STALE) ? c.items : [], fail: r.status };
+      if (c && (nowMs - c.at) < STALE) return { err: f.name + ' ' + r.status + ' (stale cache)', items: c.items };
+      return { err: f.name + ' ' + r.status, items: [] };
+    }
     const x = await r.text(); const out = [];
     for (const m of x.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi)) {
       const b = m[0]; const title = tag(b, 'title');
@@ -35,8 +51,14 @@ async function one(f) {
       const snippet = (tag(b, 'description') || tag(b, 'summary') || tag(b, 'content:encoded')).slice(0, 220);
       out.push({ source: f.name, title, link, date: (d && !isNaN(new Date(d))) ? new Date(d).toISOString() : '', snippet });
     }
+    cache[f.url] = { at: nowMs, items: out };
     return { items: out };
-  } catch (e) { return { err: f.name + ' ' + (e.message || e), items: [] }; }
+  } catch (e) {
+    const cc = cache[f.url];
+    cache[f.url] = { at: nowMs, items: (cc && (nowMs - cc.at) < STALE) ? cc.items : [], fail: String(e.message || e).slice(0, 40) };
+    if (cc && (nowMs - cc.at) < STALE) return { err: f.name + ' ' + (e.message || e) + ' (stale cache)', items: cc.items };
+    return { err: f.name + ' ' + (e.message || e), items: [] };
+  }
 }
 const res = await Promise.all(feeds.map(one)); const errs = res.map((r) => r.err).filter(Boolean);
 const cut = Date.now() - hours * 3600e3; const seen = new Set(); const cands = [];
@@ -47,4 +69,5 @@ for (const it of res.flatMap((r) => r.items)) {
   seen.add(it.link); cands.push(it);
 }
 cands.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+try { fs.writeFileSync(CACHE, JSON.stringify(cache)); } catch {}
 console.log(JSON.stringify({ checked_feeds: feeds.length, feed_errors: errs, count: cands.length, candidates: cands.slice(0, 200) }, null, 1));
