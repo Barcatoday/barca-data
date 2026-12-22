@@ -1,7 +1,9 @@
 // Usage: node feeds.mjs [siteDir] [hours]  -> prints JSON candidates (Barca-related, not yet in content.json). Context only: never copy text.
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)); const site = path.resolve(process.argv[2] || path.join(here, '..')); const hours = +(process.argv[3] || 48);
-const feeds = JSON.parse(fs.readFileSync(path.join(here, 'feeds.json'), 'utf8'));
+const allFeeds = JSON.parse(fs.readFileSync(path.join(here, 'feeds.json'), 'utf8'));
+// a feed can be parked with disabled:true plus a note (why) while its publisher fixes it; it stays in the file.
+const feeds = allFeeds.filter((f) => !f.disabled);
 let have = new Set();
 // content.json no longer stores source hrefs (no outbound links on the site);
 // kit/feed-seen.json is the record of links already published or judged.
