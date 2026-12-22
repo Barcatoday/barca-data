@@ -73,6 +73,7 @@ async function scan() {
         if (!link || !title) continue;
         if (at && +new Date(at) < cut) continue;
         if (have.has(link)) continue;
+        if (/\/opinion(es)?\//i.test(link)) continue; // opinion columns are not news items
         const team = teamOf(link, title);
         if (!team) continue;
         out.push({ team, source: f.name, title, href: link, at, snippet });
