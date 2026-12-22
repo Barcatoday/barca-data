@@ -11,7 +11,18 @@ for suf in spec['langs']:
     a['body'+suf]=spec['body'][suf]
 ph=spec['photoMeta']
 assert all(str(n['id'])!=a['id'] for n in d['news']), 'id already used'
-assert all(x.get('page')!=ph['page'] for x in d['photos'].values()), 'photo page already used'
+# 2026-12-23: صورة قديمة مسموح إعادة استخدامها بعد 30 يومًا على الأقل من آخر نشر (قاعدة أحمد عبر main)
+# أ: إطار غير مستخدم 1600x900، ب: إطار غير مستخدم لأي اتجاه يُقص، ج: إعادة استخدام الأقدم، د: شعار أو ملعب
+reused=[k for k,x in d['photos'].items() if x.get('page')==ph['page']]
+if reused:
+    last=''
+    for n in d['news']+d.get('analysis',[]):
+        if n.get('photo') in reused:
+            last=max(last,n.get('at',''))
+    if last:
+        import datetime as _dt
+        age=(_dt.datetime.now(_dt.timezone.utc)-_dt.datetime.strptime(last,'%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=_dt.timezone.utc)).days
+        assert age>=30, 'photo page reused within 30 days (last use %s)' % last
 assert ph['key']==spec['photo'], 'photo key mismatch'
 shutil.copyfile(spec['imgSrc'],str(site/ph['src']))
 d['photos'][ph['key']]={k:ph[k] for k in ('src','alt','pos','who','who_en','who_fr','author','author_en','license','page')}
