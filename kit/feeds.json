@@ -143,7 +143,9 @@
  },
  {
   "name": "اليوم السابع — كرة عالمية",
-  "url": "https://www.youm7.com/rss/SectionRss?SectionID=332"
+  "url": "https://www.youm7.com/rss/SectionRss?SectionID=332",
+  "disabled": true,
+  "note": "fetch failed / no items (tested 2026-12-24), re-test 2026-12-29 with the main youm7 feed"
  },
  {
   "name": "مصرياوي — رياضة",
