@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+import json
+
+s = {
+ "id": "610",
+ "category": "انتقالات (إشاعة)",
+ "date": "الجمعة 25 ديسمبر 2026",
+ "source": "«بارسا يونيفرسال» نقلًا عن «سبورت»",
+ "photo": "s610",
+ "photoMeta": {
+  "key": "s610", "src": "photos/s610.jpg",
+  "alt": "لاعبون شبان في مركز تدريب برشلونة — صورة توضيحية",
+  "pos": "50% 50%",
+  "who": "لاعبون شبان في مركز تدريب برشلونة — صورة توضيحية",
+  "who_en": "Young players at Barcelona's training ground - illustrative image",
+  "who_fr": "Jeunes joueurs au centre d'entrainement du Barca - image d'illustration",
+  "author": "Rocksnl", "author_en": "Rocksnl",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Barcelona_La_Masia_Ravi_Ryan_Mohanlal_Graduation_Experience_(22).jpg"
+ },
+ "imgSrc": "/downloads/s610_c.jpg",
+ "langs": ["", "_en", "_fr", "_arz", "_ary", "_arq"],
+ "title": {
+  "": "برشلونة يتقدم في ملف هيداوي… وأكاديمية محمد السادس تفتح باب الصيغ",
+  "_en": "Barcelona make progress on Hidaoui as Mohammed VI Academy opens door to alternatives",
+  "_fr": "Le Barca progresse sur Hidaoui, l'Academie Mohammed VI ouverte a d'autres formules",
+  "_arz": "برشلونة بيتقدم في ملف هيداوي… وأكاديمية محمد السادس بتفتح باب الصيغ",
+  "_ary": "برشلونة كيتقدم فملف هيداوي… وأكاديمية محمد السادس كتحل باب الصيغ",
+  "_arq": "برشلونة يتقدم في ملف هيداوي… وأكاديمية محمد السادس تفتح باب الصيغ"
+ },
+ "summary": {
+  "": "عادت مفاوضات برشلونة مع أكاديمية محمد السادس حول المدافع المغربي إلياس هيداوي (18 عامًا) إلى التقدم بعد أسابيع من الجمود، مع انفتاح الأكاديمية على صيغ بديلة لإتمام الانتقال في يناير، وسط منافسة من إشبيلية وإيفرتون وأياكس، بحسب «بارسا يونيفرسال» نقلًا عن «سبورت».",
+  "_en": "Barcelona's talks with the Mohammed VI Academy over Moroccan defender Ilyas Hidaoui, 18, have regained momentum after weeks of little progress, with the academy open to alternative structures for a January move amid competition from Sevilla, Everton and Ajax, according to Barca Universal, citing SPORT.",
+  "_fr": "Les discussions du Barca avec l'Academie Mohammed VI autour du defenseur marocain Ilyas Hidaoui, 18 ans, ont repris de l'elan apres des semaines de stagnation, l'academie etant ouverte a d'autres formules pour un depart en janvier face a Seville, Everton et l'Ajax, selon Barca Universal, citant SPORT.",
+  "_arz": "مفاوضات برشلونة مع أكاديمية محمد السادس على المدافع المغربي إلياس هيداوي (18 سنة) رجعت تتقدم بعد أسابيع من الجمود، والأكاديمية بقت منفتحة على صيغ بديلة عشان الانتقال يتم في يناير، وسط منافسة من إشبيلية وإيفرتون وأياكس، حسب «بارسا يونيفرسال» نقلًا عن «سبورت».",
+  "_ary": "المفاوضات ديال برشلونة مع أكاديمية محمد السادس على المدافع المغربي إلياس هيداوي (18 عام) رجعات كتقدم بعد أسابيع من الجمود، والأكاديمية ولات منفتحة على صيغ بديلة باش الانتقال يتم فيناير، وسط منافسة من إشبيلية وإيفرتون وأياكس، حسب «بارسا يونيفرسال» نقلًا عن «سبورت».",
+  "_arq": "مفاوضات برشلونة مع أكاديمية محمد السادس على المدافع المغربي إلياس هيداوي (18 سنة) رجعت تتقدم بعد أسابيع من الجمود، والأكاديمية بقت منفتحة على صيغ بديلة عشان الانتقال يتم في يناير، وسط منافسة من إشبيلية وإيفرتون وأياكس، حسب «بارسا يونيفرسال» نقلًا عن «سبورت»."
+ },
+ "body": {
+  "": "عادت مفاوضات برشلونة مع أكاديمية محمد السادس لكرة القدم بشأن المدافع المغربي إلياس هيداوي إلى التقدم، بعد أسابيع من التقدم المحدود، بحسب «بارسا يونيفرسال» نقلًا عن «سبورت».\n\nوقدّم برشلونة عرضين للاعب (18 عامًا) لم يحصلا في البداية على الرد الذي كان يأمله، لكن المحادثات الأخيرة خلقت أفقًا أكثر إيجابية، وفق التقرير.\n\nوتركز الخلاف على هيكل الصفقة، إذ يريد برشلونة إعارة مع خيار شراء، بينما تفضل الأكاديمية المغربية بيعًا نهائيًا يضمن لها نسبة كبيرة من أي انتقال مستقبلي.\n\nوتدرك الأكاديمية قيمة اللاعب وإمكان ارتفاع سعره إذا فرض نفسه في الكرة الأوروبية، ما جعلها مترددة في التخلي عن التحكم في مستقبله دون ترتيب مالي مناسب، بحسب المصدر.\n\nويشير التقرير إلى أن الأكاديمية باتت أكثر استعدادًا للنظر في صيغ بديلة تسمح لهيداوي بالانتقال إلى برشلونة في يناير.\n\nولن يكون الطريق مفتوحًا، إذ فتحت إشبيلية محادثات مع الأكاديمية، ويبقى إيفرتون وأياكس من المهتمين، وقد زار اللاعب منشآت النادي الإنجليزي في نهاية نوفمبر.\n\nويضع هيداوي الانتقال إلى برشلونة نصب عينيه، ويبقى العثور على صيغة يقبلها الطرفان المهمة الأساسية، وفق «بارسا يونيفرسال».",
+  "_en": "Barcelona's talks with the Mohammed VI Football Academy over Moroccan defender Ilyas Hidaoui have regained momentum after several weeks of limited progress, according to Barca Universal, citing SPORT.\n\nBarcelona have already submitted two proposals for the 18-year-old, neither of which drew the response they hoped for at first, but the latest round of talks has created a more positive outlook, the report says.\n\nThe disagreement has centred on the structure of the deal: Barcelona want a loan with an option to buy, while the Moroccan academy prefer a permanent sale that would also secure it a substantial share of any future transfer.\n\nThe academy know Hidaoui's value and how much it could rise if he establishes himself in European football, which has made them reluctant to give up control of his future without a suitable financial arrangement, according to the source.\n\nThe report suggests the academy are now more willing to consider alternative structures that would let Hidaoui join Barcelona in January.\n\nThe path is not clear: Sevilla have opened talks with the academy, Everton and Ajax remain interested, and the teenager visited the Premier League club's facilities at the end of November.\n\nHidaoui has his heart set on Barcelona, and finding a formula both sides accept remains the key task, according to Barca Universal.",
+  "_fr": "Les discussions du Barca avec l'Academie de football Mohammed VI autour du defenseur marocain Ilyas Hidaoui ont repris de l'elan apres plusieurs semaines de progres limite, selon Barca Universal, citant SPORT.\n\nLe Barca a deja soumis deux propositions pour le joueur de 18 ans, dont aucune n'a d'abord recu la reponse esperee, mais les derniers echanges ont cree une perspective plus positive, selon le rapport.\n\nLe desaccord porte sur la structure de l'operation : le Barca veut un pret avec option d'achat, tandis que l'academie marocaine prefere une vente seche qui lui garantirait aussi une part substantielle d'un futur transfert.\n\nL'academie connait la valeur du joueur et son potentiel de progression s'il s'impose en Europe, ce qui la rend reticente a ceder le controle de son avenir sans arrangement financier adapte, selon la source.\n\nLe rapport indique que l'academie est desormais plus disposee a envisager d'autres formules permettant a Hidaoui de rejoindre le Barca en janvier.\n\nLa voie n'est pas libre : Seville a ouvert des discussions avec l'academie, Everton et l'Ajax restent interesses, et l'adolescent a visite les installations du club anglais fin novembre.\n\nHidaoui veut rejoindre le Barca, et trouver une formule acceptee par les deux parties reste la tache essentielle, selon Barca Universal.",
+  "_arz": "مفاوضات برشلونة مع أكاديمية محمد السادس لكورة القدم على المدافع المغربي إلياس هيداوي رجعت تتقدم، بعد أسابيع من التقدم المحدود، حسب «بارسا يونيفرسال» نقلًا عن «سبورت».\n\nوبرشلونة قدّم عرضين للاعب (18 سنة) وما خدوش في الأول الرد اللي كان بيتمناه، لكن المحادثات الأخيرة عملت أفق أحسن، حسب التقرير.\n\nوالخلاف مركز على هيكل الصفقة، لأن برشلونة عايز إعارة مع خيار شراء، في وقت الأكاديمية المغربية بتفضّل بيع نهائي يضمن لها نسبة كبيرة من أي انتقال في المستقبل.\n\nوالأكاديمية عارفة قيمة اللاعب وإن سعره ممكن يعلى لو فرض نفسه في الكورة الأوروبية، وده اللي خلاها مترددة تسيب التحكم في مستقبله من غير ترتيب مالي مناسب، حسب المصدر.\n\nوالتقرير بيشير إن الأكاديمية بقت أكتر استعداد تنظر في صيغ بديلة تسمح لهيداوي يروح لبرشلونة في يناير.\n\nوالطريق مش مفتوح، لأن إشبيلية فتحت محادثات مع الأكاديمية، وإيفرتون وأياكس لسه مهتمين، واللاعب زار منشآت النادي الإنجليزي في نهاية نوفمبر.\n\nوهيداوي حاطط الانتقال لبرشلونة قدام عينيه، وفضل إن الطرفين يلاقوا صيغة يقبلوها هو المهمة الأساسية، حسب «بارسا يونيفرسال».",
+  "_ary": "المفاوضات ديال برشلونة مع أكاديمية محمد السادس لكورة القدم على المدافع المغربي إلياس هيداوي رجعات كتقدم، بعد أسابيع من التقدم المحدود، حسب «بارسا يونيفرسال» نقلًا عن «سبورت».\n\nوبرشلونة قدّم جوج عروض للاعب (18 عام) وما خداوش فالبداية الجواب اللي كان كيتمنى، ولكن المحادثات الأخيرة خلقت أفق أحسن، حسب التقرير.\n\nوالخلاف مركز على هيكل الصفقة، حيت برشلونة باغي إعارة مع خيار الشراء، فحين الأكاديمية المغربية كتفضل بيع نهائي كيضمن ليها نسبة كبيرة من أي انتقال فالمستقبل.\n\nوالأكاديمية عارفة قيمة اللاعب وإمكان يعلاش الثمن ديالو إلا فرض راسو فالكورة الأوروبية، وهادشي خلاها مترددة تسيب التحكم فمستقبلو بلا ترتيب مالي مناسب، حسب المصدر.\n\nوالتقرير كيشير بلي الأكاديمية ولات كثر مستعدة تنظر فصيغ بديلة كتسمح لهيداوي يمشي لبرشلونة فيناير.\n\nوالطريق ماشي محلول، حيت إشبيلية فتحات محادثات مع الأكاديمية، وإيفرتون وأياكس مازال مهتمين، واللاعب زار مرافق النادي الإنجليزي فآخر نونبر.\n\nوهيداوي حاطط الانتقال لبرشلونة قدام عينيه، وباقي على الطرفين يلقاو صيغة كيقبلوها، حسب «بارسا يونيفرسال».",
+  "_arq": "مفاوضات برشلونة مع أكاديمية محمد السادس لكورة القدم على المدافع المغربي إلياس هيداوي رجعت تتقدم، بعد أسابيع من التقدم المحدود، حسب «بارسا يونيفرسال» نقلًا عن «سبورت».\n\nوبرشلونة قدّم عرضين للاعب (18 سنة) وما خدوش في الأول الرد اللي كان بيتمناه، لكن المحادثات الأخيرة عملت أفق أحسن، حسب التقرير.\n\nوالخلاف مركز على هيكل الصفقة، لأن برشلونة عايز إعارة مع خيار شراء، في وقت الأكاديمية المغربية بتفضّل بيع نهائي يضمن لها نسبة كبيرة من أي انتقال في المستقبل.\n\nوالأكاديمية عارفة قيمة اللاعب وإن سعره ممكن يعلى لو فرض نفسه في الكورة الأوروبية، وهذا اللي خلاها مترددة تسيب التحكم في مستقبله من غير ترتيب مالي مناسب، حسب المصدر.\n\nوالتقرير بيشير إن الأكاديمية بقت أكتر استعداد تنظر في صيغ بديلة تسمح لهيداوي يروح لبرشلونة في يناير.\n\nوالطريق مش مفتوح، لأن إشبيلية فتحت محادثات مع الأكاديمية، وإيفرتون وأياكس لسه مهتمين، واللاعب زار منشآت النادي الإنجليزي في نهاية نوفمبر.\n\nوهيداوي حاطط الانتقال لبرشلونة قدام عينيه، وفضل إن الطرفين يلاقوا صيغة يقبلوها هو المهمة الأساسية، حسب «بارسا يونيفرسال»."
+ }
+}
+
+open('kit/art610.json', 'w', encoding='utf-8').write(json.dumps(s, ensure_ascii=False, indent=1))
+print('ok')
