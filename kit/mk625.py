@@ -15,8 +15,8 @@ s = {
   "who_en": "Identity card - Raphinha",
   "who_fr": "Carte d'identite - Raphinha",
   "author": "برشلونة اليوم", "author_en": "Barca Today",
-  "license": "بطاقة تعريفية",
-  "page": ""
+  "license": "تصميم داخلي",
+  "page": "card:625"
  },
  "imgSrc": "/downloads/s625.jpg",
  "langs": ["", "_en", "_fr", "_arz", "_ary", "_arq"],
