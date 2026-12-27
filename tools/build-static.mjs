@@ -257,7 +257,7 @@ function fixturesPage(fixtures, latest) {
     const iso = fxStartISO(f);
     return '<li class="fx"><b>' + esc(f.home) + ' ضد ' + esc(f.away) + '</b>'
       + '<small>' + esc(f.comp || '') + ' · ' + esc(f.date || '') + (f.mecca ? ' · ' + esc(f.mecca) + ' بتوقيت مكة' : '') + (f.venue ? ' · ' + esc(f.venue) : '') + '</small>'
-      + (iso ? '<small>موعد انطلاق المباراة: ' + esc(iso.replace('T', ' ').slice(0, 16)) + '</small>' : '') + '</li>';
+      + '</li>';
   }).join('\n');
   const events = fixtures.map((f) => {
     const ev = {
