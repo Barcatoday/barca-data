@@ -21,7 +21,11 @@ if reused:
             last=max(last,n.get('at',''))
     if last:
         import datetime as _dt
-        age=(_dt.datetime.now(_dt.timezone.utc)-_dt.datetime.strptime(last,'%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=_dt.timezone.utc)).days
+        _l=last.replace('Z','+00:00')
+        try: _t=_dt.datetime.fromisoformat(_l)
+        except ValueError: _t=_dt.datetime.strptime(last[:19],'%Y-%m-%dT%H:%M:%S').replace(tzinfo=_dt.timezone.utc)
+        if _t.tzinfo is None: _t=_t.replace(tzinfo=_dt.timezone.utc)
+        age=(_dt.datetime.now(_dt.timezone.utc)-_t).days
         assert age>=30, 'photo page reused within 30 days (last use %s)' % last
 assert ph['key']==spec['photo'], 'photo key mismatch'
 shutil.copyfile(spec['imgSrc'],str(site/ph['src']))
