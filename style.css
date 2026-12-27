@@ -145,7 +145,7 @@ img{max-width:100%}
 .teams b{font-weight:700}
 .teams i{font-style:normal;font-size:11px;font-weight:600;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);color:#cdd8ea;padding:3px 11px;border-radius:99px}
 .cd{margin:4px 0 2px}
-.cdt{display:grid;grid-template-columns:repeat(4,minmax(58px,auto));gap:8px;justify-content:center;direction:ltr}
+.cdt{display:grid;grid-template-columns:repeat(4,minmax(58px,auto));gap:8px;justify-content:center}
 .cdt div{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:3px;padding:9px 6px 7px;text-align:center;min-width:60px}
 .cdt b{display:block;font-size:23px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
 .cdt span{font-size:10px;color:#9aa9c2;letter-spacing:.2px}
