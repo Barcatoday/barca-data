@@ -71,7 +71,7 @@
   "name": "اليوم السابع",
   "url": "https://www.youm7.com/rss/SectionRss?SectionID=298",
   "disabled": true,
-  "note": "302-loop to m.youm7.com (tested 2026-12-22), re-test 2026-12-29"
+  "note": "302-loop to m.youm7.com (tested 2026-12-22), re-test 2027-01-05"
  },
  {
   "name": "Mundo Deportivo",
@@ -145,7 +145,7 @@
   "name": "اليوم السابع — كرة عالمية",
   "url": "https://www.youm7.com/rss/SectionRss?SectionID=332",
   "disabled": true,
-  "note": "fetch failed / no items (tested 2026-12-24), re-test 2026-12-29 with the main youm7 feed"
+  "note": "fetch failed / no items (tested 2026-12-24), re-test 2027-01-05"
  },
  {
   "name": "مصرياوي — رياضة",
