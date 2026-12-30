@@ -150,9 +150,13 @@ function articlePage(n, latest) {
   };
   if (p) ld.image = [BASE + p.src];
   const meta = [fmtDate(n.at), n.category, n.source && esc(n.source)].filter(Boolean);
+  const isCard = !!(p && p.page && String(p.page).indexOf('card:') === 0);
+  const figCap = !p || !p.author ? '' : isCard
+    ? `<figcaption>صورة: ${esc(p.who || '')}</figcaption>`
+    : `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>`;
   const html = head({ title: n.title + ' | ' + SITE, desc: cut(n.summary || paras[0] || n.title, 155), canonical: canon, image: p ? BASE + p.src : '', css: '../static.css', home: '../index.html', newsHome: 'index.html', appHome: '../#/news', jsonld: ld })
     + `<article>\n<h1>${esc(n.title)}</h1>\n<p class="meta"><span>${esc(meta[0] || '')}</span>${meta[1] ? `<span>${esc(meta[1])}</span>` : ''}${meta[2] ? `<span>${meta[2]}</span>` : ''}</p>\n`
-    + (p ? `<figure><img src="${/^https?:\/\//.test(p.src) ? esc(p.src) : '../' + esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${p.author ? `<figcaption>صورة: ${esc(p.who || '')}، ${esc(p.author)}${p.license ? ' · ' + esc(p.license) : ''}${p.page ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ويكيميديا</a>` : ''}</figcaption>` : ''}</figure>\n` : '')
+    + (p ? `<figure><img src="${/^https?:\/\//.test(p.src) ? esc(p.src) : '../' + esc(p.src)}" alt="${esc(p.alt || n.title)}" loading="eager">${figCap}</figure>\n` : '')
     + paras.map((x) => `<p>${esc(x)}</p>`).join('\n') + '\n'
     + ((n.context && n.context.length) ? `<aside class="key"><b>سياق وأرقام</b><ul>${n.context.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></aside>\n` : '')
     + `<p class="src">المصدر: <bdi>${esc(n.source || '')}</bdi> · الصياغة لنا</p>\n`
